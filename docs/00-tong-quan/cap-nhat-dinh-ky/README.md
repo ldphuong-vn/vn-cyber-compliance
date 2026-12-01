@@ -17,4 +17,5 @@ Nguyên tắc:
 | Phát hành | 24/09/2026 | Bản khung v0.1: Luật 116/2025/QH15; NĐ 330, 331, 333/2026/NĐ-CP; TCVN 14423:2026; Luật 91/2025/QH15, NĐ 356/2025/NĐ-CP, NQ 22/2026/NQ-CP. Rà soát trích dẫn 3 lượt; bộ mẫu Word/Excel; tài liệu kinh doanh dịch vụ xử lý DLCN | — |
 | 10/2026 | 01/10/2026 | Kỳ rà soát đầu tiên: không có Issue; phát hiện NĐ 329, NĐ 332, TT 47/2026/TT-BCA, CV 2656/BCA-A05, QĐ 778/QĐ-BCA-A05 (chưa có toàn văn, chưa sửa nội dung) | [`2026-10.md`](2026-10.md) |
 | 11/2026 | 01/11/2026 | Không có Issue; phát hiện thêm TT 152/2026/TT-BTC (phí, lệ phí ANM), TT 117/2026/TT-BCA, QĐ 1308/QĐ-TTg (chưa có toàn văn, chưa sửa nội dung); không thấy thông tư BCA thay các mục chờ ban hành | [`2026-11.md`](2026-11.md) |
-| 12/2026 | 01/12/2026 | *(dự kiến)* | `2026-12.md` |
+| 12/2026 | 01/12/2026 | Không có Issue mới từ người ngoài; phát hiện **Luật An ninh dữ liệu** (thông qua 20/11/2026, hiệu lực 01/7/2027 — chưa có toàn văn), NĐ 341, 343, 327/2026, QĐ 1964/QĐ-TTg; lưu Phụ lục QĐ 778/QĐ-BCA-A05 vào `sources/`; xác định QĐ 1308/QĐ-TTg (Chiến lược dữ liệu quốc gia); thêm điểm C20, bổ sung C9 | [`2026-12.md`](2026-12.md) |
+| 01/2027 | 01/01/2027 | *(dự kiến)* | `2027-01.md` |
