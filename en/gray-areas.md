@@ -1,6 +1,6 @@
 # Gray areas and points to verify
 
-> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026.
+> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026; C9, C20 and section E synced 01/12/2026.
 > **Vietnamese source:** [docs/00-tong-quan/diem-can-doi-chieu.md](../docs/00-tong-quan/diem-can-doi-chieu.md)
 
 This page lists the gray areas, gaps and conflicts between instruments found while building the toolkit (source texts checked on 24/09/2026). Each point is also marked **[TO VERIFY]** (*[CẦN ĐỐI CHIẾU]*) in the detailed page concerned. Use it as a list of questions for the competent authority or counsel, and as a watch list for the implementing circulars of the Ministry of Public Security (MPS). IDs match the Vietnamese page.
@@ -44,7 +44,7 @@ The Vietnamese page records these issues without a separate working-position col
 | C6 | Exercises (drills) | Art. 31.3 Decree 331: mandatory, no frequency · TCVN: Level 3 "periodic", Levels 4–5 ≥ once a year | At least once a year. | [03-requirements-by-level.md](03-requirements-by-level.md); [ke-hoach-dao-tao-dien-tap.md](../docs/04-chinh-sach-quy-trinh/ke-hoach-dao-tao-dien-tap.md) |
 | C7 | Penetration testing at Level 3 | TCVN clause 5.18 leaves the frequency to the organization | Recommend ≥ once a year. | [03-requirements-by-level.md](03-requirements-by-level.md) |
 | C8 | Duplicate penalty provisions in Decree 330 | Art. 23.1(b) duplicates Art. 24.1 · Art. 29.2(c) (VND 100–140 million, organization) duplicates Art. 33.1(a) (VND 60–100 million, organization) · Base for the 5% revenue fine: Art. 7.4(b) ("preceding year") differs from Art. 56.3 ("in the Vietnamese market") | Documented in the penalties page. | [05-penalties.md](05-penalties.md); [nd-330-muc-phat.md](../docs/05-nghia-vu-lien-quan/nd-330-muc-phat.md) |
-| C9 | Where to file the DPIA dossier | Art. 55.1(b) Decree 330 names A05; Resolution 22 Appendix I.7 has the MPS receive it and forward to provincial police | File via the National Public Service Portal as per Resolution 22. | [06-personal-data.md](06-personal-data.md); [dlcn-giao-thoa-anm.md](../docs/05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md) |
+| C9 | Where to file the DPIA dossier | Art. 55.1(b) Decree 330 names A05; Resolution 22 Appendix I.7 has the MPS receive it and forward to provincial police. **Added 01/12/2026:** MPS Decision 778/QĐ-BCA-A05 of 09/02/2026 (Appendix, items A.1–A.3), issued **before** Resolution 22, announces filing via the **MPS** public service portal, in person at A05 or by post; 15-day time limit; no fee | File via the National Public Service Portal as per Resolution 22 while it is in force. **After 01/3/2027** (Art. 6.1 Resolution 22 — in force until the end of 01/3/2027; Art. 4.1(b)–(c) require replacement texts), if no replacement text exists, the cautious reading is a return to the Decree 356 procedure as announced in Decision 778 (A05, MPS portal) [TO VERIFY] — check the portal before filing. | [06-personal-data.md](06-personal-data.md); [dlcn-giao-thoa-anm.md](../docs/05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md) |
 | C10 | Obligations penalized but not yet detailed: incident reception address, 24/7 contact point, incident response team, response plan | Art. 21 Decree 330 | Implement anyway (low cost) and keep evidence. | [05-penalties.md](05-penalties.md); [ho-so-luu-tru-bang-chung.md](../docs/06-kiem-tra-bao-cao/ho-so-luu-tru-bang-chung.md) |
 | C11 | **Personal data protection staff requirements differ**: Art. 13.2(b) Decree 356 requires ≥ **2 years** of experience; Art. 59.3(b) Decree 330 penalizes processing-service businesses whose staff lack ≥ **3 years** or **in-depth** training (wording identical to the conditions for individual personal data protection service providers, Art. 15.2 Decree 356), while Art. 22.2(c) Decree 356 refers only to Art. 13.2; the fields of experience also differ. Staff an ordinary organization appoints itself still need 2 years (fined under Art. 57.2(a) Decree 330). | Art. 13.2, 15.2, 22.2(c) Decree 356; Art. 57.2(a), 59.3(b) Decree 330 | Apply the higher bar (3 years, in-depth training) to staff of personal data processing service businesses. | [06-personal-data.md](06-personal-data.md); [dich-vu-xu-ly-dlcn.md](../docs/05-nghia-vu-lien-quan/dich-vu-xu-ly-dlcn.md) |
 | C12 | **Apparently wrong cross-reference in certificate revocation**: Art. 27.1(a) says "one of the conditions in clauses 1, 2 of **Art. 26**", but Art. 26 covers re-issue/replacement; business conditions are in **Art. 22**. | Art. 22, 26, 27.1(a) Decree 356 | Read as Art. 22; meet all Art. 22 conditions so the reading does not matter. | [06-personal-data.md](06-personal-data.md); [dich-vu-xu-ly-dlcn.md](../docs/05-nghia-vu-lien-quan/dich-vu-xu-ly-dlcn.md) |
@@ -75,6 +75,14 @@ Still pending: MPS guidance and forms (Art. 40.1). **Where handled:** [08-level-
 
 **Toolkit's position:** read literally, the exemption is **lost** [TO VERIFY]. Alternatively, stop keeping unnecessary sensitive data (record the ID number instead of an ID image; non-biometric attendance) to keep the exemption, and record the conclusion in writing. **Where handled:** [08-level-1-2-toolkit.md](08-level-1-2-toolkit.md) §10; Vietnamese analysis [bao-ve-du-lieu-ca-nhan-cap-1-2.md](../docs/08-bo-mau-cap-1-2/bao-ve-du-lieu-ca-nhan-cap-1-2.md).
 
+### C20. Law on Data Security (passed 20/11/2026) — full text not yet available
+
+**Status:** passed by the National Assembly on 20/11/2026; reported effective date **01/7/2027**; 6 chapters, 28 articles (police news portals — not the official text). Law number not yet known.
+
+**Issue:** reports describe **five data risk levels**, risk impact assessment and data security audits from level 3, and audit results sent to the competent agency at levels 4–5; data center and cloud providers are responsible within their technical control and contracts. Unclear: (i) the law number; (ii) how data risk levels relate to information system security levels (Art. 8 Law 116, Decree 331); (iii) how the data risk impact assessment relates to the personal data processing impact assessment (Art. 21 PDPL, Art. 19 Decree 356); (iv) whether it amends the PDPL, Law 116 or the Law on Data; (v) transition rules.
+
+**Toolkit's position:** no change to the procedures until the full text is available [TO VERIFY]; note **01/7/2027** in the 2027 compliance plan. **Where handled:** Vietnamese catalog [danh-muc-van-ban.md](../docs/00-tong-quan/danh-muc-van-ban.md) §4b.
+
 ## D. TCVN 14423:2026
 
 - The standard is copyrighted. The toolkit only summarizes it with clause numbers, so **buy the official copy from VSQI** before signing off a security plan.
@@ -85,6 +93,6 @@ Where handled: [03-requirements-by-level.md](03-requirements-by-level.md); [an-n
 
 ## E. Instruments not yet in the source set
 
-Decree 329/2026, Decree 332/2026; MPS implementing circulars. Law on Telecommunications 24/2023, Decree 163/2024 and Law 64/2025 have been added to `sources/` but not yet checked in detail in the `docs/` pages.
+Decree 329/2026, Decree 332/2026, Decree 327/2026, Decree 341/2026, Decree 343/2026; the Law on Data Security (passed 20/11/2026); MPS implementing circulars — see the Vietnamese catalog [danh-muc-van-ban.md](../docs/00-tong-quan/danh-muc-van-ban.md) §4b. The Appendix to Decision 778/QĐ-BCA-A05 was added to `sources/` on 01/12/2026. Law on Telecommunications 24/2023, Decree 163/2024 and Law 64/2025 have been added to `sources/` but not yet checked in detail in the `docs/` pages.
 
 See also: [01-overview.md](01-overview.md) · [README.md](README.md)

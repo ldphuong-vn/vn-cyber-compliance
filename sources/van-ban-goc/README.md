@@ -19,6 +19,7 @@ Các file ở bảng đầu là bản text trích từ trang nguồn nên có th
 | `toan-van/luat-134-2025-qh15-tri-tue-nhan-tao.txt` | **Luật Trí tuệ nhân tạo số 134/2025/QH15** (thông qua 10/12/2025, hiệu lực 01/3/2026) | PDF ký số datafiles.chinhphu.vn (vanban.chinhphu.vn docid 216334), tải 29/9/2026 qua bản sao GitHub có mã SHA-256 khớp; text đối chiếu với OCR bản ký số | 35 điều. Bãi bỏ Chương IV và các khoản về AI của Luật Công nghiệp công nghệ số 71/2025/QH15 (Đ33) |
 | `toan-van/nd-142-2026-nd-cp-chi-tiet-luat-tri-tue-nhan-tao.txt` | NĐ 142/2026/NĐ-CP — Quy định chi tiết Luật Trí tuệ nhân tạo (30/4/2026, hiệu lực 01/5/2026) | Như trên (docid 218029) | Phân loại rủi ro (Đ6–Đ11), hồ sơ phân loại (Đ12), đánh giá sự phù hợp (Đ13), thông báo (Đ14), sự cố nghiêm trọng (Đ19) |
 | `toan-van/qd-33-2026-qd-ttg-danh-muc-ai-rui-ro-cao.txt` | QĐ 33/2026/QĐ-TTg — Danh mục hệ thống AI có rủi ro cao (hiệu lực 15/8/2026) | Như trên (docid 218658) | **Bản OCR, có lỗi chính tả.** Cột "Đánh giá sự phù hợp" không đọc được bằng OCR — đối chiếu bản PDF ký số trước khi trích |
+| `toan-van/qd-778-2026-qd-bca-a05-tthc-bvdlcn.txt` | **QĐ 778/QĐ-BCA-A05** ngày 09/02/2026 — Phụ lục công bố TTHC mới ban hành, bị bãi bỏ lĩnh vực BVDLCN thuộc Bộ Công an (văn bản hành chính, không phải VBQPPL) | PDF trên cổng Công an tỉnh Lâm Đồng (congan.lamdong.gov.vn), tải 01/12/2026; trích chữ bằng pdftotext | **Chỉ có Phụ lục (51 trang)**, không có trang thân Quyết định. Gồm trình tự, hồ sơ, thời hạn, phí của 06 TTHC (Phần II) |
 
 ## Lượt tải 29/09/2026 — văn bản dẫn chiếu ngoài
 
