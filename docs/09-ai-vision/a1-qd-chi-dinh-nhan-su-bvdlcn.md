@@ -1,6 +1,6 @@
 # Mẫu Quyết định chỉ định bộ phận, nhân sự bảo vệ dữ liệu cá nhân của nhà cung cấp giải pháp AI vision
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ33.1–33.2, Đ38.2–38.3; NĐ 356/2025/NĐ-CP Đ12.3.a, Đ13, Đ14, Đ15.2, Đ16.4, Đ22.2, Đ25.1.c, Đ41; NQ 22/2026/NQ-CP Phụ lục I.7 Phần A mục IV; NĐ 330/2026/NĐ-CP Đ57, Đ59.3.b–c, Đ69.1.a · **Đối chiếu văn bản gốc:** 28/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ33.1–33.2, Đ38.2–38.3; NĐ 356/2025/NĐ-CP Đ12.3.a, Đ13, Đ14, Đ15.2, Đ16.4, Đ22.2, Đ25.1.c, Đ41; NQ 22/2026/NQ-CP Phụ lục I.7 Phần A mục IV; NĐ 330/2026/NĐ-CP Đ57, Đ59.3.b–c, Đ69.1.a · **Đối chiếu văn bản gốc:** 28/09/2026; NĐ 392 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 ## Hướng dẫn sử dụng
 
@@ -9,7 +9,7 @@ Quyết định do **người đại diện theo pháp luật của nhà cung c�
 Ban hành **trước khi** bắt đầu xử lý dữ liệu cá nhân (DLCN) theo hợp đồng với khách hàng. Quyết định này còn là tài liệu đầu vào của ba hồ sơ khác:
 
 - Hồ sơ đánh giá tác động xử lý DLCN (DPIA, Mẫu số 10 NĐ 356), mục I.8.3 phải kèm **bản sao quyết định chỉ định**.
-- Hồ sơ đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ xử lý DLCN (A6). Thành phần hồ sơ sau NQ 22 có "văn bản chỉ định bộ phận bảo vệ dữ liệu cá nhân hoặc hợp đồng sử dụng dịch vụ bảo vệ dữ liệu cá nhân".
+- Hồ sơ đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ xử lý DLCN (A6). Thành phần hồ sơ (NĐ 356 Đ25.1.b sửa bởi NĐ 392/2026) có "văn bản chỉ định bộ phận bảo vệ dữ liệu cá nhân hoặc hợp đồng sử dụng dịch vụ bảo vệ dữ liệu cá nhân".
 - Thông tin công khai cho khách hàng dùng cloud (NĐ 356 Đ12.3.a) và Chính sách BVDLCN (A2).
 
 ### Áp dụng theo mô hình kinh doanh

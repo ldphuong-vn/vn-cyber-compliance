@@ -1,6 +1,6 @@
 # Thuật ngữ
 
-> **Căn cứ:** Luật 116/2025/QH15 Đ2, Đ9.1, Đ30.1; NĐ 331/2026/NĐ-CP Đ3–Đ5, Đ9, Đ10.1, Đ21, Đ28.3, Đ29, Đ30.7; NĐ 333/2026/NĐ-CP Đ3, Đ5.1, Đ6.1, Đ7.1, Đ8.1, Đ9.1, Đ12.1; Luật 91/2025/QH15 Đ2, Đ33.1; NĐ 356/2025/NĐ-CP Đ3, Đ4, Đ21 · **Đối chiếu văn bản gốc:** 24/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 116/2025/QH15 Đ2, Đ9.1, Đ30.1; NĐ 331/2026/NĐ-CP Đ3–Đ5, Đ9, Đ10.1, Đ21, Đ28.3, Đ29, Đ30.7; NĐ 333/2026/NĐ-CP Đ3, Đ5.1, Đ6.1, Đ7.1, Đ8.1, Đ9.1, Đ12.1; Luật 91/2025/QH15 Đ2, Đ33.1; NĐ 356/2025/NĐ-CP Đ3, Đ4, Đ21 · **Đối chiếu văn bản gốc:** 24/09/2026; an ninh dữ liệu 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 Định nghĩa được **trích nguyên văn hoặc rút gọn sát nguyên văn** từ văn bản quy phạm pháp luật (được phép trích, không thuộc đối tượng bảo hộ quyền tác giả). Khi đưa vào hồ sơ, dẫn đúng điều khoản ở cột "Nguồn". Cột "Ghi chú dùng" là diễn giải của bộ khung.
 
@@ -12,7 +12,7 @@
 |---|---|---|---|
 | An ninh mạng | Sự ổn định, an ninh, an toàn của không gian mạng; bảo vệ HTTT và bảo đảm thông tin, dữ liệu, hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân | Luật 116 Đ2.1 | Thay cho "an toàn thông tin mạng" của Luật 86/2015 |
 | An ninh thông tin mạng | Sự bảo đảm tính nguyên vẹn, tính bảo mật, tính khả dụng của thông tin trên không gian mạng, tránh bị truy cập, sử dụng, tiết lộ, sửa đổi trái phép, phá hoại… | Luật 116 Đ2.2 | NĐ 333 Chương III quy định nghĩa vụ "bảo đảm an ninh thông tin mạng" của doanh nghiệp cung cấp dịch vụ |
-| An ninh dữ liệu | Sự bảo đảm chất lượng dữ liệu và các hoạt động xử lý, sử dụng dữ liệu trên không gian mạng…, tránh bị truy cập, sử dụng, tiết lộ, sửa đổi trái phép, phá hoại… | Luật 116 Đ2.3 | Nội dung bảo đảm an ninh dữ liệu: Luật 116 Đ26.2 |
+| An ninh dữ liệu | Sự bảo đảm chất lượng dữ liệu và các hoạt động xử lý, sử dụng dữ liệu trên không gian mạng…, tránh bị truy cập, sử dụng, tiết lộ, sửa đổi trái phép, phá hoại… | Luật 116 Đ2.3 | Nội dung bảo đảm an ninh dữ liệu: Luật 116 Đ26.2. **Từ 01/7/2027** dùng định nghĩa mới tại Luật 39/2026 Đ2.1 (nguyên vẹn, bảo mật, khả dụng trong suốt vòng đời dữ liệu); Luật 116 Đ2.3 bị bãi bỏ (Luật 39 Đ26.1.a) |
 | Bảo vệ an ninh mạng | Phòng ngừa, phát hiện, ngăn chặn, xử lý hành vi xâm phạm an ninh mạng | Luật 116 Đ2.4 | |
 | Không gian mạng | Môi trường được hình thành bởi hệ thống mạng lưới kết nối của cơ sở hạ tầng CNTT, bao gồm mạng viễn thông, mạng Internet, mạng máy tính, HTTT, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu… | Luật 116 Đ2.5 | |
 | Hệ thống thông tin (HTTT) | Tập hợp phần cứng, phần mềm và dữ liệu được thiết lập phục vụ mục đích tạo lập, cung cấp, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin trên không gian mạng | Luật 116 Đ2.7 | Để xác định cấp độ, HTTT còn phải đáp ứng NĐ 331 Đ7.1 và Đ8.1 (xem mục 2) |

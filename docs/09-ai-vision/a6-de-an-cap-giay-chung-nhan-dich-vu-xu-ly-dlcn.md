@@ -1,6 +1,6 @@
 # Mẫu Đề án đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ xử lý dữ liệu cá nhân — nền tảng AI vision
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ33.3, Đ37.2, Đ38.2–38.3; NĐ 356/2025/NĐ-CP Đ10, Đ12, Đ13.2, Đ19, Đ21, Đ22, Đ23, Đ24, Đ25, Đ26, Đ27, Phụ lục Mẫu số 04; NQ 22/2026/NQ-CP Đ6, Phụ lục I.7 Phần A mục III–IV; NĐ 330/2026/NĐ-CP Đ59; NĐ 331/2026/NĐ-CP Đ13.2 · **Đối chiếu văn bản gốc:** 28/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ33.3, Đ37.2, Đ38.2–38.3; NĐ 356/2025/NĐ-CP Đ10, Đ12, Đ13.2, Đ19, Đ21, Đ22, Đ23, Đ24, Đ25, Đ26, Đ27, Phụ lục Mẫu số 04; NĐ 392/2026/NĐ-CP Đ42–Đ49; NQ 22/2026/NQ-CP Đ6, Phụ lục I.7 Phần A mục III–IV; NĐ 330/2026/NĐ-CP Đ59; NĐ 331/2026/NĐ-CP Đ13.2 · **Đối chiếu văn bản gốc:** 28/09/2026; NĐ 392 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 ## Hướng dẫn sử dụng
 
@@ -24,25 +24,25 @@ Phân tích chi tiết "có phải kinh doanh dịch vụ xử lý DLCN không":
 |---|---|---|---|
 | 1 | Kết luận bằng văn bản nội bộ: dịch vụ khớp khoản nào của Đ21 | NĐ 356 Đ21 | — |
 | 2 | Thành lập bộ phận BVDLCN, tối thiểu 03 nhân sự đủ năng lực; giao người đứng đầu chuyên môn là công dân Việt Nam thường trú tại Việt Nam | NĐ 356 Đ22.2 | A1 |
-| 3 | Lập, nộp hồ sơ DPIA; **chờ kết quả "đạt yêu cầu"** (cơ quan chuyên trách trả kết quả trong 15 ngày) | NĐ 356 Đ19.4–19.5, Đ22.4 | A4 |
+| 3 | Lập, nộp hồ sơ DPIA; **chờ kết quả "đạt yêu cầu"** (cơ quan chuyên trách trả kết quả trong 11 ngày làm việc) | NĐ 356 Đ19.4–19.5 (sửa bởi NĐ 392 Đ44), Đ22.4 | A4 |
 | 4 | Nếu có chuyển xuyên biên giới: lập, nộp hồ sơ; chờ kết quả đạt yêu cầu | NĐ 356 Đ18, Đ22.4 | A5 |
 | 5 | Soạn Đề án (mẫu này); đơn đề nghị Mẫu số 04 | NĐ 356 Đ25.1–25.2 | A6 |
 | 6 | Nộp 01 bộ hồ sơ trực tuyến, trực tiếp hoặc qua bưu chính | NĐ 356 Đ25.3 | — |
-| 7 | Cơ quan chuyên trách đánh giá hồ sơ **10 ngày**; nếu thiếu, bổ sung trong **15 ngày**; thẩm định, cấp trong **30 ngày** kể từ khi nhận đủ hồ sơ hợp lệ (Mẫu số 05) | NĐ 356 Đ25.3–25.4 | — |
+| 7 | Cơ quan chuyên trách đánh giá hồ sơ **08 ngày làm việc**; nếu thiếu, bổ sung trong **11 ngày làm việc**; thẩm định, cấp trong **30 ngày** kể từ khi nhận đủ hồ sơ hợp lệ (Mẫu số 05) | NĐ 356 Đ25.3 (sửa bởi NĐ 392 Đ46.2), Đ25.4 | — |
 
 **Chưa có Giấy chứng nhận thì chưa được cung cấp dịch vụ.** Kinh doanh khi chưa được cấp: phạt 50–80 triệu đồng, buộc nộp lại khoản thu (NĐ 330 Đ59.3.a, Đ59.5.c).
 
 ### Thành phần hồ sơ
 
-| NĐ 356 Đ25.1 (gốc) | NQ 22 Phụ lục I.7 Phần A mục IV (đang áp dụng) |
+| NĐ 356 Đ25.1 (gốc) | NĐ 356 Đ25.1 sửa bởi NĐ 392/2026 Đ46.1 (**đang áp dụng**, từ 15/11/2026) |
 |---|---|
 | a) Đơn đề nghị (Mẫu số 04) | a) Đơn đề nghị |
 | b) Bản sao Giấy chứng nhận đăng ký doanh nghiệp | — (bỏ) |
 | c) Văn bản chỉ định bộ phận BVDLCN hoặc hợp đồng sử dụng dịch vụ BVDLCN | b) Văn bản chỉ định bộ phận BVDLCN hoặc hợp đồng sử dụng dịch vụ BVDLCN |
 | d) Đề án | c) Đề án |
-| đ) Bằng cấp, giấy tờ chứng minh của nhân sự (Đ22.2.c) | d) Các văn bản, giấy tờ chứng minh khác |
+| đ) Bằng cấp, giấy tờ chứng minh của nhân sự (Đ22.2.c) | d) Bằng cấp và các giấy tờ chứng minh khác của nhân sự (Đ22.2.c) |
 
-NQ 22 có hiệu lực từ 29/4/2026 đến hết 01/3/2027; trong thời gian đó, quy định về thủ tục trong NQ 22 được áp dụng khi khác văn bản khác (NQ 22 Đ6.1–6.2). Sau 01/3/2027 phải kiểm tra văn bản thay thế (dịch vụ xử lý DLCN mục 8 dòng 3). **Khuyến nghị:** vẫn nộp bằng cấp, xác nhận kinh nghiệm, chứng nhận đào tạo của 03 nhân sự dưới mục d, vì Đề án mục X phải chứng minh.
+NĐ 392/2026 đưa nội dung cắt giảm của NQ 22 vào NĐ 356, nên từ 15/11/2026 dẫn NĐ 356 đã sửa, không dẫn NQ 22. Hồ sơ đã tiếp nhận trước ngày này giải quyết theo quy định cũ (NĐ 392 Đ49.3). **Khuyến nghị:** nộp đủ bằng cấp, xác nhận kinh nghiệm, chứng nhận đào tạo của 03 nhân sự dưới mục d, vì Đề án mục X phải chứng minh.
 
 ### Điều kiện phải đáp ứng (NĐ 356 Đ22) và nơi chứng minh
 
@@ -70,7 +70,7 @@ NQ 22 có hiệu lực từ 29/4/2026 đến hết 01/3/2027; trong thời gian 
 
 ### Vùng xám, lưu ý
 
-- **Nơi nộp:** NQ 22 phân cấp tiếp nhận một số thủ tục (DPIA, chuyển xuyên biên giới) cho Bộ Công an rồi chuyển Công an tỉnh; thủ tục cấp Giấy chứng nhận vẫn do cơ quan chuyên trách thuộc Bộ Công an thực hiện (NĐ 356 Đ24). Xem điểm C9 tại [`../00-tong-quan/diem-can-doi-chieu.md`](../00-tong-quan/diem-can-doi-chieu.md).
+- **Nơi nộp:** nộp 01 bộ hồ sơ qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về cơ quan chuyên trách BVDLCN thuộc Bộ Công an (NĐ 356 Đ25.3 sửa bởi NĐ 392 Đ46.2). Khác với hồ sơ DPIA, hồ sơ xin Giấy chứng nhận **không** được chuyển Công an tỉnh.
 - **Thu hồi:** Đ27.1.a dẫn chiếu "khoản 1, khoản 2 Điều 26", hợp lý phải là Điều 22 (điểm C12). Thực tế: phải duy trì mọi điều kiện Đ22 suốt thời gian kinh doanh. Không kinh doanh dịch vụ từ 12 tháng trở lên cũng bị thu hồi (Đ27.1.b).
 - **"Mức độ tín nhiệm"** (Đ23.3, Đ25.2.e) chưa có định nghĩa, tiêu chí, phương pháp. **[CẦN ĐỐI CHIẾU]**; mục VI đề xuất chỉ số nội bộ.
 - **Định danh và xác thực điện tử của tổ chức** (Đ23.8, Đ25.2.h): văn bản pháp luật về định danh và xác thực điện tử chưa có trong `sources/`. **[CẦN ĐỐI CHIẾU]** trước khi nêu tên văn bản, loại tài khoản cụ thể.
@@ -89,7 +89,7 @@ NQ 22 có hiệu lực từ 29/4/2026 đến hết 01/3/2027; trong thời gian 
 
 *Căn cứ Nghị định số 356/2025/NĐ-CP ngày 31 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân, Điều 21, Điều 22, Điều 23 và khoản 2 Điều 25;*
 
-*Căn cứ Nghị quyết số 22/2026/NQ-CP ngày 29 tháng 4 năm 2026 của Chính phủ cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính và cắt giảm, đơn giản hóa điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công an, Phụ lục I.7.*
+*Căn cứ Nghị định số 392/2026/NĐ-CP ngày 20 tháng 10 năm 2026 của Chính phủ sửa đổi, bổ sung các Nghị định có liên quan đến thủ tục hành chính, điều kiện đầu tư kinh doanh trong lĩnh vực an ninh, trật tự.*
 
 ### I. Sự cần thiết, mục tiêu *(điểm a khoản 2 Điều 25)*
 

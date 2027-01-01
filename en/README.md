@@ -1,6 +1,6 @@
 # Vietnam Cybersecurity Compliance Toolkit — English Guide
 
-> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 28/09/2026.
+> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 28/09/2026; key dates synced 01/01/2027.
 > **Vietnamese source:** [README.md](../README.md) · [docs/00-tong-quan/README.md](../docs/00-tong-quan/README.md) · [docs/01-xac-dinh-cap-do/README.md](../docs/01-xac-dinh-cap-do/README.md) · [docs/02-ho-so-cap-do/README.md](../docs/02-ho-so-cap-do/README.md) · [docs/03-yeu-cau-theo-cap-do/README.md](../docs/03-yeu-cau-theo-cap-do/README.md) · [docs/04-chinh-sach-quy-trinh/README.md](../docs/04-chinh-sach-quy-trinh/README.md) · [docs/05-nghia-vu-lien-quan/README.md](../docs/05-nghia-vu-lien-quan/README.md) · [docs/06-kiem-tra-bao-cao/README.md](../docs/06-kiem-tra-bao-cao/README.md) · [docs/07-to-trinh-lanh-dao/README.md](../docs/07-to-trinh-lanh-dao/README.md) · [docs/08-bo-mau-cap-1-2/README.md](../docs/08-bo-mau-cap-1-2/README.md)
 
 [Tiếng Việt](../README.md) · **English**
@@ -50,13 +50,13 @@ Also note:
 5. **Decree 330/2026** — administrative penalties for cybersecurity and personal data violations. Effective 19/8/2026. In the cybersecurity sections, organizations pay twice the individual amount (Art. 7.1 Decree 330).
 6. **TCVN 14423:2026** — national standard with basic requirements per level. Decree 331 refers to it. It replaces TCVN 14423:2025 and TCVN 11930:2017.
 7. **Law on Personal Data Protection 2025** (PDPL, Law 91) and **Decree 356/2025** — effective 01/01/2026; they replace Decree 13/2023.
-8. **Resolution 22/2026** — simplifies Ministry of Public Security procedures (29/4/2026 to 01/3/2027).
+8. **Decree 392/2026** — since 15/11/2026, amends the personal data filing procedures of Decree 356 and replaces that part of **Resolution 22/2026** (29/4/2026 to 01/3/2027).
 9. Transitional deadlines run to about **30/6/2027** for systems that already had a level or were under investment before 01/7/2026 [TO VERIFY how the deadline is counted].
 10. The system owner sends an **annual report (Form 08)** to the Ministry of Public Security (MPS) **before 25 December** every year.
 
 Details: [01-overview.md](01-overview.md).
 
-> **Key dates:** first annual report to the MPS before **25/12/2026**; IS under investment approved by **31/12/2026**; Resolution 22 ends **01/3/2027**; level measures in place and e-commerce filings redone by **30/6/2027**; the SME option on DPIA ends after **31/12/2030**. Full list: [01-overview.md §3](01-overview.md).
+> **Key dates:** two dates have passed: first annual report (**25/12/2026**) and approval of IS under investment (**31/12/2026**); new list of conditional business lines from **01/3/2027**; level measures in place and e-commerce filings redone by **30/6/2027**; Law on Data Security in force **01/7/2027**; the SME option on DPIA ends after **31/12/2030**. Full list: [01-overview.md §3](01-overview.md).
 
 ## How to use the toolkit
 

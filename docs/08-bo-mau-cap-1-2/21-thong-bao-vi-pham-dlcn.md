@@ -1,6 +1,6 @@
 # 21 — Thông báo vi phạm quy định về bảo vệ dữ liệu cá nhân (Mẫu số 08 NĐ 356) và biên bản xác nhận
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ2.7–2.10, Đ4.1, Đ23, Đ38.2–38.3; NĐ 356/2025/NĐ-CP Đ14, Đ28, Đ29, Đ39, Phụ lục Mẫu số 08; NQ 22/2026/NQ-CP Phụ lục I.7; NĐ 330/2026/NĐ-CP Đ7.1, Đ54; Luật 116/2025/QH15 Đ2.17; NĐ 331/2026/NĐ-CP Đ31.2.d · **Đối chiếu văn bản gốc:** 29/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ2.7–2.10, Đ4.1, Đ23, Đ38.2–38.3; NĐ 356/2025/NĐ-CP Đ14, Đ28, Đ29, Đ39, Phụ lục Mẫu số 08; NQ 22/2026/NQ-CP Phụ lục I.7; NĐ 330/2026/NĐ-CP Đ7.1, Đ54; Luật 116/2025/QH15 Đ2.17; NĐ 331/2026/NĐ-CP Đ31.2.d · **Đối chiếu văn bản gốc:** 29/09/2026; NĐ 392 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 ## Hướng dẫn sử dụng
 
@@ -18,7 +18,7 @@
 | Phát hiện hành vi vi phạm; dữ liệu bị xử lý sai mục đích, không đúng thỏa thuận; không bảo đảm hoặc thực hiện không đúng quyền của chủ thể | Cơ quan, tổ chức, cá nhân | Thông báo cơ quan chuyên trách (luật **không nêu thời hạn**) | Luật 91 Đ23.3; NĐ 330 Đ54.2 |
 | Sự cố liên quan **dữ liệu vị trí, sinh trắc học** | Bên kiểm soát; bên kiểm soát và xử lý | Thêm: thông báo **chủ thể bị ảnh hưởng ≤ 72 giờ** (nội dung tối thiểu Đ29.2; không kịp thì thông báo công khai, Đ29.3); báo cáo theo Đ28; **lưu hồ sơ vi phạm tối thiểu 05 năm** kể từ khi khắc phục xong | NĐ 356 Đ29 |
 
-**Nơi gửi.** Gửi **cơ quan chuyên trách bảo vệ dữ liệu cá nhân** (đơn vị thuộc Bộ Công an) **hoặc qua Cổng thông tin quốc gia về bảo vệ dữ liệu cá nhân**, theo Mẫu số 08 (NĐ 356 Đ28.2, Đ39.1). Đã kiểm NQ 22/2026 Phụ lục I.7: mục B chỉ phân cấp thủ tục hồ sơ chuyển xuyên biên giới (Đ18), DPIA (Đ19) và cập nhật hồ sơ (Đ20) — **không có** mục nào về thông báo vi phạm Đ28, nên nơi gửi giữ theo NĐ 356. Dòng "Kính gửi" của Mẫu 08 giữ nguyên. Địa chỉ, cổng tiếp nhận: chỉ dùng thông tin chính thức do Bộ Công an công bố, xác minh trước khi đưa vào quy trình **[CẦN ĐỐI CHIẾU]**.
+**Nơi gửi.** Gửi **cơ quan chuyên trách bảo vệ dữ liệu cá nhân** (đơn vị thuộc Bộ Công an) **hoặc qua Cổng thông tin quốc gia về bảo vệ dữ liệu cá nhân**, theo Mẫu số 08 (NĐ 356 Đ28.2, Đ39.1). Đã kiểm NQ 22/2026 Phụ lục I.7: mục B chỉ phân cấp thủ tục hồ sơ chuyển xuyên biên giới (Đ18), DPIA (Đ19) và cập nhật hồ sơ (Đ20) — **không có** mục nào về thông báo vi phạm Đ28, nên nơi gửi giữ theo NĐ 356; NĐ 392/2026 cũng không sửa Đ28. Dòng "Kính gửi" của Mẫu 08 giữ nguyên. Địa chỉ, cổng tiếp nhận: chỉ dùng thông tin chính thức do Bộ Công an công bố, xác minh trước khi đưa vào quy trình **[CẦN ĐỐI CHIẾU]**.
 
 **Khi nào không phải thông báo.** Luật 91 và NĐ 356 **không có** quy định miễn thông báo (không có ngoại lệ kiểu "vi phạm khó gây rủi ro"). Mốc 72 giờ chỉ gắn với vi phạm "có thể gây tổn hại…" (Đ23.1), nhưng Đ23.3.a lại yêu cầu thông báo khi "phát hiện hành vi vi phạm" (không nêu thời hạn) và NĐ 330 Đ54.2 phạt việc không thông báo. Cách làm an toàn: **mọi vi phạm đã được xác nhận đều gửi Mẫu 08 trong 72 giờ**. Chỉ **sự kiện** đã bị chặn, không có dữ liệu cá nhân bị truy cập, tiết lộ, sửa, xóa trái phép (ví dụ thư lừa đảo bị bộ lọc giữ lại) mới được coi là không có "hành vi vi phạm" — ghi sổ sự cố, lưu lý do không thông báo **[CẦN ĐỐI CHIẾU]**. Việc Đ23.3 có áp dụng cho chính bên kiểm soát tự phát hiện vi phạm của mình hay chỉ cho người phản ánh bên ngoài chưa rõ **[CẦN ĐỐI CHIẾU]**.
 

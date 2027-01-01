@@ -1,8 +1,8 @@
 # Mẫu Hỏi đáp cho khách hàng về bảo vệ dữ liệu cá nhân khi dùng camera và nhận diện (K10)
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ2.1, Đ3.3, Đ4.1, Đ8, Đ9, Đ15.2, Đ17.1.a, Đ17.1.đ, Đ19, Đ20, Đ21, Đ23, Đ24.2, Đ25, Đ31, Đ32, Đ33.2, Đ37.2.a, Đ38, Đ39; NĐ 356/2025/NĐ-CP Đ3.6–3.7, Đ4.1, Đ5, Đ6.4, Đ7.1–7.2, Đ10.1, Đ10.3, Đ13, Đ17.3, Đ21.1, Đ21.5, Đ21.8, Đ22, Đ23.7, Đ29, Đ41; NĐ 330/2026/NĐ-CP Đ7, Đ39.1.c, Đ43.1, Đ47.3, Đ48.2, Đ49, Đ52.1.a, Đ52.3, Đ54, Đ55, Đ56, Đ60, Đ61.2, Đ67.2–67.3, Đ70, Đ71; QĐ 33/2026/QĐ-TTg Phụ lục mục I.3; Luật Kế toán 88/2015/QH13 Đ41.5; BLLĐ 2019 Đ190; văn bản chuyên ngành về thời hạn lưu hình ảnh (K4); TT 48/2026/TT-BCA (QCVN 11:2026/BCA); TT 125/2026/TT-BCA **[CẦN ĐỐI CHIẾU — chưa có toàn văn trong sources/, trừ BLLĐ 2019 đã đối chiếu văn bản hợp nhất 18/VBHN-VPQH]** · **Đối chiếu văn bản gốc:** 29/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ2.1, Đ3.3, Đ4.1, Đ8, Đ9, Đ15.2, Đ17.1.a, Đ17.1.đ, Đ19, Đ20, Đ21, Đ23, Đ24.2, Đ25, Đ31, Đ32, Đ33.2, Đ37.2.a, Đ38, Đ39; NĐ 356/2025/NĐ-CP Đ3.6–3.7, Đ4.1, Đ5, Đ6.4, Đ7.1–7.2, Đ10.1, Đ10.3, Đ13, Đ17.3, Đ21.1, Đ21.5, Đ21.8, Đ22, Đ23.7, Đ29, Đ41; NĐ 330/2026/NĐ-CP Đ7, Đ39.1.c, Đ43.1, Đ47.3, Đ48.2, Đ49, Đ52.1.a, Đ52.3, Đ54, Đ55, Đ56, Đ60, Đ61.2, Đ67.2–67.3, Đ70, Đ71; QĐ 33/2026/QĐ-TTg Phụ lục mục I.3; Luật Kế toán 88/2015/QH13 Đ41.5; BLLĐ 2019 Đ190; văn bản chuyên ngành về thời hạn lưu hình ảnh (K4); TT 48/2026/TT-BCA (QCVN 11:2026/BCA); TT 125/2026/TT-BCA **[CẦN ĐỐI CHIẾU — chưa có toàn văn trong sources/, trừ BLLĐ 2019 đã đối chiếu văn bản hợp nhất 18/VBHN-VPQH]** · **Đối chiếu văn bản gốc:** 29/09/2026; câu 21, QĐ 33 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
-> **Cảnh báo nguồn:** QĐ 33/2026/QĐ-TTg trong `sources/` là bản OCR có lỗi chính tả và **thiếu cột "Đánh giá sự phù hợp"**. Mọi trích dẫn mục I.2, I.3, V.1, VI.6 của QĐ 33 trong tài liệu này **[CẦN ĐỐI CHIẾU]** với PDF ký số trước khi dùng làm căn cứ.
+> **Nguồn QĐ 33/2026/QĐ-TTg:** mục I.2, I.3, V.1, VI.6, VI.22, VI.23 và cột "Đánh giá sự phù hợp" đã đối chiếu với **ảnh trang bản PDF ký số** ngày 01/01/2027. Bản text trong `sources/` vẫn là OCR; trích mục khác thì đối chiếu PDF.
 
 ## Hướng dẫn sử dụng
 
@@ -12,7 +12,7 @@
 
 **Mô hình:** câu 15 trả lời khác nhau theo M1–M5. Nhà cung cấp chưa chốt mô hình thì giữ cả bảng; đã chốt thì xóa dòng không áp dụng.
 
-**Cập nhật:** rà soát khi có văn bản mới về trí tuệ nhân tạo; khi có toàn văn các văn bản về quy chuẩn camera, thời hạn lưu hình ảnh theo ngành, thời hạn lưu chấm công (vùng xám V9 — câu 5, câu 8, câu 21 hiện dựa trên nguồn thứ cấp); và khi NQ 22 hết hiệu lực (sau 01/3/2027).
+**Cập nhật:** rà soát khi có văn bản mới về trí tuệ nhân tạo; khi có toàn văn các văn bản về quy chuẩn camera, thời hạn lưu hình ảnh theo ngành, thời hạn lưu chấm công (vùng xám V9 — câu 5, câu 8, câu 21 hiện dựa trên nguồn thứ cấp); và khi Bộ Công an quy định tiêu chí chia hồ sơ DPIA giữa Bộ và Công an tỉnh (NĐ 392/2026 Đ44).
 
 Các câu trả lời có dấu **[CẦN ĐỐI CHIẾU]** là cách hiểu thận trọng của bộ khung; giữ nguyên dấu này khi giao cho khách hàng.
 
@@ -204,7 +204,7 @@ Nếu thiết bị xử lý **ẩn danh tại chỗ** — không nhận dạng, 
 
 **Có, theo thông tin tra cứu — chưa xác minh đầy đủ.** Từ 01/07/2026, thiết bị camera giám sát sử dụng giao thức Internet phải đáp ứng QCVN 11:2026/BCA (ban hành kèm Thông tư số 48/2026/TT-BCA ngày 12/5/2026, thay QCVN 135:2024/BTTTT). Theo nguồn thứ cấp, Thông tư số 125/2026/TT-BCA xếp camera giám sát, camera nhận dạng vào danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình. Khi đó nhà sản xuất, nhà nhập khẩu phải **công bố hợp quy** và gắn **dấu hợp quy CR** trước khi đưa thiết bị ra thị trường. Thiết bị lắp trên xe kinh doanh vận tải theo quy chuẩn riêng QCVN 06:2024/BCA.
 
-Chưa xác minh: đầu đọc khuôn mặt, camera biển số, đầu ghi có thuộc danh mục không; tự công bố hay phải có chứng nhận của tổ chức được chỉ định; hàng đã nhập trước 01/07/2026 xử lý thế nào. Nghĩa vụ hợp quy thuộc nhà sản xuất, nhà nhập khẩu. Doanh nghiệp mua, lắp camera nên yêu cầu nhà cung cấp giao bản công bố hợp quy, giấy chứng nhận hoặc kết quả thử nghiệm của từng model.
+Chưa xác minh: đầu đọc khuôn mặt, camera biển số, đầu ghi có thuộc danh mục không; hàng đã nhập trước 01/07/2026 xử lý thế nào. Cách làm (QCVN 11 mục 4.2): camera rủi ro trung bình thì tự đánh giá dựa trên kết quả thử nghiệm của tổ chức được chỉ định hoặc thừa nhận; rủi ro cao thì phải có chứng nhận hợp quy. Nghĩa vụ hợp quy thuộc nhà sản xuất, nhà nhập khẩu. Doanh nghiệp mua, lắp camera nên yêu cầu nhà cung cấp giao bản công bố hợp quy, giấy chứng nhận hoặc kết quả thử nghiệm của từng model.
 
 *Căn cứ:* Thông tư số 48/2026/TT-BCA; Thông tư số 125/2026/TT-BCA — **[CẦN ĐỐI CHIẾU — chưa có toàn văn trong sources/]**. Mẫu: K8 mục B21; B4.
 

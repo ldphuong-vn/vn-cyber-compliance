@@ -1,6 +1,6 @@
 # Mẫu Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân (Mẫu 10 NĐ 356) — điền sẵn phần kỹ thuật cho hệ thống AI vision
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ21, Đ22, Đ25.3, Đ30, Đ31, Đ32, Đ38; NĐ 356/2025/NĐ-CP Đ3, Đ4, Đ10, Đ19, Đ20, Đ41, Phụ lục Mẫu 10; NQ 22/2026/NQ-CP Phụ lục I.7 Phần B mục II; NĐ 330/2026/NĐ-CP Đ55 · **Đối chiếu văn bản gốc:** 28/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ21, Đ22, Đ25.3, Đ30, Đ31, Đ32, Đ38; NĐ 356/2025/NĐ-CP Đ3, Đ4, Đ10, Đ19, Đ20, Đ41, Phụ lục Mẫu 10; NĐ 392/2026/NĐ-CP Đ42–Đ49; NQ 22/2026/NQ-CP Phụ lục I.7 Phần B mục II; NĐ 330/2026/NĐ-CP Đ55 · **Đối chiếu văn bản gốc:** 28/09/2026; NĐ 392 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 ## Hướng dẫn sử dụng
 
@@ -20,8 +20,8 @@ Mẫu này dựng lại **cấu trúc Báo cáo đánh giá tác động xử l�
 | Doanh nghiệp nhỏ, siêu nhỏ, khởi nghiệp có được miễn? | **Không được miễn** nếu trực tiếp xử lý DLCN nhạy cảm — **bật nhận diện khuôn mặt là xử lý dữ liệu sinh trắc học** | Luật 91 Đ38.2–38.3; NĐ 356 Đ41 |
 | Thành phần hồ sơ | (a) Báo cáo theo Mẫu 10; (b) bản sao hợp đồng, thỏa thuận xử lý dữ liệu (phụ lục DPA với nhà cung cấp); (c) chính sách, quy trình, biểu mẫu BVDLCN | NĐ 356 Đ19.2 |
 | Thời hạn | Lập từ khi bắt đầu xử lý; nộp **01 bản chính trong 60 ngày** kể từ ngày bắt đầu xử lý, kèm Mẫu 02a (tổ chức) | Luật 91 Đ21.1; NĐ 356 Đ19.1, Đ19.4 |
-| Nơi nộp | Trực tuyến qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về Bộ Công an; Bộ Công an phân loại, chuyển Công an tỉnh, thành phố xử lý | NQ 22 Phụ lục I.7 Phần B mục II |
-| Kết quả | Cơ quan chuyên trách trả kết quả đạt/không đạt trong 15 ngày; yêu cầu hoàn thiện trong 30 ngày nếu chưa đạt | NĐ 356 Đ19.5–19.6 |
+| Nơi nộp | Trực tuyến qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về Bộ Công an; Bộ Công an phân loại, chuyển Công an tỉnh, thành phố xử lý | NĐ 356 Đ19.4–19.5 (sửa bởi NĐ 392/2026 Đ44) |
+| Kết quả | Cơ quan chuyên trách trả kết quả đạt, đạt cần bổ sung hoặc không đạt trong 11 ngày làm việc; hoàn thiện trong 30 ngày nếu chưa đạt | NĐ 356 Đ19.5–19.6 (sửa bởi NĐ 392 Đ44) |
 | Cập nhật | Định kỳ 06 tháng khi có mục đích mới, bên mới; trong 10 ngày khi tổ chức lại, thay đổi nhà cung cấp dịch vụ BVDLCN, thay đổi ngành nghề liên quan (Mẫu 03a) | Luật 91 Đ22; NĐ 356 Đ20 |
 | Phạt | Không lập, không nộp, không cập nhật: 20–30 triệu, có thể **buộc dừng xử lý**; khai sai: 50–100 triệu | NĐ 330 Đ55 |
 

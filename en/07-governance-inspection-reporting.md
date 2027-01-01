@@ -1,6 +1,6 @@
 # Governance, Inspection and Reporting
 
-> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026.
+> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026; vendor licensing (Decree 332) synced 01/01/2027.
 > **Vietnamese source:** [docs/04-chinh-sach-quy-trinh/README.md](../docs/04-chinh-sach-quy-trinh/README.md) · [docs/06-kiem-tra-bao-cao/README.md](../docs/06-kiem-tra-bao-cao/README.md) · [docs/06-kiem-tra-bao-cao/kiem-tra-danh-gia-dinh-ky.md](../docs/06-kiem-tra-bao-cao/kiem-tra-danh-gia-dinh-ky.md) · [docs/06-kiem-tra-bao-cao/bao-cao-nam-mau-08.md](../docs/06-kiem-tra-bao-cao/bao-cao-nam-mau-08.md) · [docs/06-kiem-tra-bao-cao/ho-so-luu-tru-bang-chung.md](../docs/06-kiem-tra-bao-cao/ho-so-luu-tru-bang-chung.md) · [docs/07-to-trinh-lanh-dao/README.md](../docs/07-to-trinh-lanh-dao/README.md)
 
 This page covers what happens around the level dossier: who does what inside the organization, which internal documents must exist, how systems are inspected and assessed, what evidence to keep, how to file the annual report (Form 08), and how to get management approval through internal submissions. The documents themselves are **not translated**; each is described here with a link to the Vietnamese page and the Word template.
@@ -130,7 +130,7 @@ flowchart TD
     F -->|No| H["Set up an independent unit<br/>(e.g. internal audit, council)<br/>or hire an external body"]
 ```
 
-When outsourcing: the vendor needs a **cybersecurity product and service business license** (Art. 28.2(a), 29.1 Law 116); unlicensed business is fined **VND 150–200 million** for organizations (Art. 35.4(a) Decree 330). Licenses under Law 86/2015 remain valid to expiry (Art. 45.2 Law 116); new licensing rules: Decree 332/2026 [TO VERIFY]. The designated unit still coordinates scanning and penetration tests (Art. 32.5 Decree 331). Contracts should cover scope, test mode, confidentiality, handling and deletion of collected data.
+When outsourcing: the vendor needs a **cybersecurity product and service business license** (Art. 28.2(a), 29.1 Law 116); unlicensed business is fined **VND 150–200 million** for organizations (Art. 35.4(a) Decree 330). Licenses under Law 86/2015 remain valid to expiry (Art. 45.2 Law 116); new licensing rules: **Decree 332/2026** (effective 19/8/2026) — 10-year license (Art. 5.2); at least **05** technical staff for testing and consulting services and **12** for monitoring services (Art. 8.1–8.2); contracts signed before 19/8/2026 may continue (Art. 21.1). Check that the license covers the type of service hired. The designated unit still coordinates scanning and penetration tests (Art. 32.5 Decree 331). Contracts should cover scope, test mode, confidentiality, handling and deletion of collected data.
 
 ### Fines for not inspecting (organizations)
 

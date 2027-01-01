@@ -1,6 +1,6 @@
 # Mẫu Tờ trình triển khai các nghĩa vụ bảo vệ dữ liệu cá nhân
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ2.7–2.9, Đ20–Đ23, Đ33.2, Đ38, Đ39.2; NĐ 356/2025/NĐ-CP Đ4.1, Đ13, Đ14, Đ17–Đ22, Đ41; NQ 22/2026/NQ-CP Đ6.1, Phụ lục I.7; NĐ 330/2026/NĐ-CP Đ3.1–3.2, Đ7.1, Đ7.4, Đ54, Đ55, Đ56, Đ57, Đ59 · **Đối chiếu văn bản gốc:** 25/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ2.7–2.9, Đ20–Đ23, Đ33.2, Đ38, Đ39.2; NĐ 356/2025/NĐ-CP Đ4.1, Đ13, Đ14, Đ17–Đ22, Đ41; NĐ 392/2026/NĐ-CP Đ42–Đ49; NĐ 330/2026/NĐ-CP Đ3.1–3.2, Đ7.1, Đ7.4, Đ54, Đ55, Đ56, Đ57, Đ59 · **Đối chiếu văn bản gốc:** 25/09/2026; NĐ 392 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 ## Khi nào dùng
 
@@ -24,7 +24,7 @@ Kính gửi: {{CHUC_DANH_LANH_DAO}}
 
 *Căn cứ Nghị định số 356/2025/NĐ-CP ngày 31 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Bảo vệ dữ liệu cá nhân;*
 
-*Căn cứ Nghị quyết số 22/2026/NQ-CP ngày 29 tháng 4 năm 2026 của Chính phủ cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính và cắt giảm, đơn giản hóa điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công an;*
+*Căn cứ Nghị định số 392/2026/NĐ-CP ngày 20 tháng 10 năm 2026 của Chính phủ sửa đổi, bổ sung các Nghị định có liên quan đến thủ tục hành chính, điều kiện đầu tư kinh doanh trong lĩnh vực an ninh, trật tự;*
 
 *Căn cứ Nghị định số 330/2026/NĐ-CP ngày 19 tháng 8 năm 2026 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh mạng và bảo vệ dữ liệu cá nhân;*
 
@@ -32,7 +32,7 @@ Kính gửi: {{CHUC_DANH_LANH_DAO}}
 
 {{TEN_PHONG_TRINH}} kính trình {{CHUC_DANH_LANH_DAO}} xem xét, phê duyệt việc triển khai các nghĩa vụ BVDLCN của {{TEN_TO_CHUC}} như sau:
 
-*Viết tắt: Luật 91 là Luật Bảo vệ dữ liệu cá nhân; NĐ 356, NĐ 330 là các Nghị định số 356/2025/NĐ-CP, 330/2026/NĐ-CP; NQ 22 là Nghị quyết số 22/2026/NQ-CP; DLCN là dữ liệu cá nhân; BVDLCN là bảo vệ dữ liệu cá nhân; DPIA là hồ sơ đánh giá tác động xử lý DLCN. "Đ21.1" nghĩa là khoản 1 Điều 21.*
+*Viết tắt: Luật 91 là Luật Bảo vệ dữ liệu cá nhân; NĐ 356, NĐ 330, NĐ 392 là các Nghị định số 356/2025/NĐ-CP, 330/2026/NĐ-CP, 392/2026/NĐ-CP; DLCN là dữ liệu cá nhân; BVDLCN là bảo vệ dữ liệu cá nhân; DPIA là hồ sơ đánh giá tác động xử lý DLCN. "Đ21.1" nghĩa là khoản 1 Điều 21.*
 
 **I. SỰ CẦN THIẾT**
 
@@ -47,7 +47,7 @@ Kính gửi: {{CHUC_DANH_LANH_DAO}}
 | 5 | Thông báo cơ quan chuyên trách BVDLCN khi phát hiện vi phạm có thể gây tổn hại quốc phòng, an ninh, trật tự hoặc tính mạng, sức khỏe, danh dự, tài sản của chủ thể; lập biên bản xác nhận vi phạm | Chậm nhất 72 giờ kể từ khi phát hiện | Luật 91 Đ23.1–23.2 |
 | 6 | Kinh doanh một trong 09 dịch vụ xử lý DLCN phải có Giấy chứng nhận đủ điều kiện và đáp ứng điều kiện về nhân sự, hạ tầng, hồ sơ DPIA đạt yêu cầu | Trước khi kinh doanh | NĐ 356 Đ21, Đ22 |
 
-Hồ sơ nộp qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về Bộ Công an; Bộ Công an tiếp nhận, phân loại và chuyển Công an tỉnh, thành phố xử lý (NQ 22 Phụ lục I.7). Thủ tục theo NQ 22 áp dụng từ 29/4/2026 đến hết 01/3/2027 (NQ 22 Đ6.1).
+Hồ sơ nộp qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về Bộ Công an; Bộ Công an tiếp nhận, phân loại và chuyển Công an tỉnh, thành phố xử lý; kết quả trả trong 11 ngày làm việc (NĐ 356 Đ18.4–18.5, Đ19.4–19.5 sửa bởi NĐ 392 Đ43–Đ44, hiệu lực 15/11/2026).
 
 **2. Hiện trạng**
 
@@ -164,7 +164,7 @@ Kính trình {{CHUC_DANH_LANH_DAO}} xem xét, phê duyệt:
 - `{{KET_LUAN_MIEN_TRU}}`: ghi một trong ba kết luận: "không thuộc diện miễn trừ", "thuộc diện được lựa chọn, đề nghị vẫn thực hiện", hoặc "thuộc diện được lựa chọn, đề nghị chưa thực hiện Đ21, Đ22, Đ33.2". Kèm căn cứ về quy mô doanh nghiệp. **[CẦN ĐỐI CHIẾU]** Tiêu chí doanh nghiệp nhỏ, siêu nhỏ, khởi nghiệp nằm trong pháp luật về hỗ trợ doanh nghiệp nhỏ và vừa, chưa có trong bộ nguồn.
 - **[CẦN ĐỐI CHIẾU]** Miễn trừ gồm Luật 91 Đ22 (cập nhật hồ sơ, gồm cả hồ sơ chuyển xuyên biên giới) nhưng không gồm Đ20 (lập hồ sơ chuyển xuyên biên giới). Đọc theo câu chữ thì vẫn phải lập hồ sơ Đ20 (điểm C14 tại [`../00-tong-quan/diem-can-doi-chieu.md`](../00-tong-quan/diem-can-doi-chieu.md)).
 - **[CẦN ĐỐI CHIẾU]** Bên xử lý có phải nộp DPIA không: Luật 91 Đ21.3 chỉ yêu cầu bên xử lý lập, lưu theo thỏa thuận; NĐ 356 Đ19 yêu cầu cả ba bên nộp. Khuyến nghị vẫn nộp (điểm C13).
-- **[CẦN ĐỐI CHIẾU]** Nơi nhận hồ sơ: NĐ 330 Đ55.1.b ghi Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an); NQ 22 quy định nộp về Bộ Công an rồi chuyển Công an tỉnh. Sau 01/3/2027 phải kiểm tra văn bản thay thế NQ 22 (điểm C9).
+- **[CẦN ĐỐI CHIẾU]** Nơi nhận hồ sơ: NĐ 330 Đ55.1.b ghi Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an); NĐ 356 sửa bởi NĐ 392 quy định nộp về cơ quan chuyên trách BVDLCN thuộc Bộ Công an rồi chuyển Công an tỉnh theo tiêu chí Bộ trưởng quy định (điểm C9).
 - **[CẦN ĐỐI CHIẾU]** Điều kiện kinh nghiệm của nhân sự BVDLCN: 02 năm (NĐ 356 Đ13.2.b), nhưng NĐ 330 Đ59.3.b dùng mức 03 năm và đào tạo chuyên sâu đối với tổ chức kinh doanh dịch vụ xử lý DLCN (điểm C11). Nếu thuộc diện kinh doanh dịch vụ, chọn người đáp ứng mức cao hơn và bố trí đủ ít nhất 03 nhân sự (NĐ 356 Đ22.2.c).
 - **Vùng xám "kinh doanh dịch vụ xử lý DLCN"**: nền tảng SaaS, CRM, chatbot cho khách hàng dễ khớp nhiều khoản của NĐ 356 Đ21 cùng lúc. Việc phân biệt "xử lý cho chính mình" với "kinh doanh dịch vụ" là suy luận, chưa có hướng dẫn chính thức. Xem [`../05-nghia-vu-lien-quan/dich-vu-xu-ly-dlcn.md`](../05-nghia-vu-lien-quan/dich-vu-xu-ly-dlcn.md) mục 3. Không tự kết luận "không thuộc diện" khi chưa có căn cứ.
 - Hồ sơ DPIA hoặc hồ sơ chuyển DLCN ra nước ngoài đã được tiếp nhận theo NĐ 13/2023/NĐ-CP trước 01/01/2026 thì tiếp tục được sử dụng, chỉ cần cập nhật theo Luật 91 (Luật 91 Đ39.2).

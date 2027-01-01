@@ -1,0 +1,2013 @@
+NĐ 332/2026/NĐ-CP
+Nguồn: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/332_2026_nd-cp_19082026-signed.signed.pdf (chinhphu.vn docid 219238), tải 01/01/2027
+SHA-256 tệp PDF: a59e53e750046e3fc4d05d1991b7a30e49e761fbb15a702ae60fccd262fa3482
+CẢNH BÁO: bản PDF ký số là ảnh scan; text dưới đây là OCR (tesseract, vie), có lỗi chính tả, nhất là dấu và bảng biểu. Khi trích nguyên văn vào hồ sơ, đối chiếu bản PDF ký số.
+
+=== Trang 1 ===
+œœ›. Người ký: CỤC THÔNG TIN VÀ TRUYÊN THÔNG CHÍNH PHỦ
+đề) Coxuan phát hành: VĂN PHÒNG CHÍNH PHÙ đ6ổề) :i. tonconcionoooccnnpi vì
+Lý NH/ Thời gian ký: 21.08.2026 15:06:36 +07:00.
+CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+—— Độc lập - Tự do - Hạnh phúc
+Số: 332/2026/NĐ-CP Hà Nội, ngày 19 tháng 8 năm 2026
+: NGHỊ ĐỊNH _
+
+Quy định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng
+
+Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+
+Căn cứ Luật An ninh mạng số 116/2025/QH15,
+
+Căn cứ Luật Đầu tư số 143/2025/QH15,
+
+Căn cứ Luật Quản lý ngoại thương số 05/2017/QH14;
+
+Theo đề nghị của Bộ trưởng Bộ Công an;
+
+Chính phủ ban hành Nghị định về hoạt động kinh doanh sản phẩm, dịch vụ
+an ninh mạng.
+
+Chương I
+QUY ĐỊNH CHUNG
+
+Điều 1. Phạm vi điều chỉnh
+
+1. Nghị định này quy định chi tiết khoản 3 Điều 28, khoản 3 Điều 29 Luật
+An ninh mạng sô 116/2025/QHI15 gồm:
+
+a) Sản phẩm, dịch vụ an ninh mạng;
+
+b) Việc kinh doanh sản phẩm, dịch vụ an ninh mạng: Điều kiện kinh doanh
+sản phâm, dịch vụ an ninh mạng; câp; câp đồi, cấp lại, gia hạn, tạm đình chỉ, thu
+hồi giây phép kinh doanh sản phẩm, dịch vụ an ninh mạng;
+
+: ©) Việc nhập khẩu, xuất khẩu sản phẩm an ninh mạng: Điều kiện cấp, thu
+hôi giây phép xuât khâu, nhập khâu sản phẩm an ninh mạng;
+
+d) Kiểm tra việc kinh doanh sản phẩm, dịch vụ an ninh mạng; xuất khẩu,
+nhập khâu sản phâm an ninh mạng;
+
+__ đ) Trách nhiệm của cơ quan, tổ chức, doanh nghiệp, cá nhân có liên quan
+đên hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng.
+
+2. Nghị định này không điều chỉnh hoạt động kinh doanh sản phẩm, dịch
+vụ mật mã dân sự.
+
+=== Trang 2 ===
+2 ›
+
+Điều 2. Đối tượng và nguyên tắc áp dụng
+
+. 1. Nghị định này áp dụng đối với tổ chức, doanh nghiệp kinh doanh sản
+phâm, dịch vụ an ninh mạng; cơ quan cấp phép, quản lý hoạt động kinh doanh
+sản phâm, dịch vụ an ninh mạng; cơ quan, tô chức, cá nhân có liên quan đến hoạt
+động kinh doanh sản phẩm, dịch vụ an ninh mạng.
+
+2. Bộ Quốc phòng quản lý về an ninh mạng đối với nhiệm vụ quân sự, quốc
+phòng; Bộ Công an quản lý về an ninh mạng đôi với các đơn vị Quân đội có hoạt
+động dân sự, kinh tê theo thâm quyên; đôi với các nội dung giao thoa (nếu có),
+Bộ Công an và Bộ Quôc phòng thống nhất quy chế phối hợp.
+
+Điều 3. Sản phẩm an ninh mạng
+
+Sản phẩm an ninh mạng được quy định trong Nghị định này gồm:
+
+1. Sản phẩm kiểm tra, đánh giá an ninh mạng là các thiết bị phần cứng, phần
+mêm có các tính năng hoặc được thiết kế để tích hợp các tính năng sau: Rà quét,
+kiêm tra, phân tích câu hình, hiện trạng, dữ liệu nhật ký của hệ thống thông tin, thiết
+bị điện tử; phát hiện lỗ hồng, điểm yếu; đưa ra đánh giá rủi ro an ninh mạng.
+
+2. Sản phẩm giám sát an ninh mạng là các thiết bị phần cứng, phần mềm có
+các tính năng hoặc được thiết kê để tích hợp các tính năng sau: Giám sát, phân
+tích dữ liệu, địa chỉ mạng, lưu lượng mạng; thu thập, phân tích dữ liệu nhật ký
+theo thời gian thực; phát hiện và đưa ra cảnh báo sự kiện bất thường, có nguy cơ
+gây mât an ninh mạng.
+
+3. Sản phẩm chống tấn công, xâm nhập là các thiết bị phần cứng, phần mềm
+có tính năng hoặc được thiết kê để tích hợp các tính năng ngăn chặn tấn công,
+xâm nhập vào hệ thông thông tin.
+
+4. Sản phẩm an ninh mạng khác thuộc một trong các sản phẩm sau:
+
+a) Sản phẩm bí mật thu thập thông tin, bao gồm: Các thiết bị phần cứng, phần
+mềm có tính năng bí mật thu thập thông tin trên không gian mạng, trong các
+phương tiện, thiệt bị điện tử;
+
+b) Sản phẩm chế áp thông tin mạng, bao gồm: Các thiết bị phần cứng, phần
+mềm chuyên dụng để ngăn chặn, chèn, gây nhiêu, phá đường truyền Internet
+không dây tại các khu vực, mục tiêu cân bảo vệ;
+
+c) Sản phẩm pháp y số, điều tra số, bao gồm: Các thiết bị phần cứng, phần
+mềm chuyên dụng thu thập, trích xuất, phục hồi, phân tích dữ liệu điện tử và giám
+định kỹ thuật sô từ nguôn dữ liệu điện tử;
+
+d) Sản phẩm chế áp hệ thống mạng, bao gồm: Các thiết bị phần cứng, phần
+mềm chuyên dụng đề chế áp hoặc thay đổi hoạt động của mạng viên thông, mạng
+Internet, mạng máy tính, hệ thông thông tin, hệ thông xử lý và điêu khiên thông
+tin, cơ sở dữ liệu, phương tiện điện tử;
+
+=== Trang 3 ===
+3
+
+đ) Sản phẩm che giấu địa chỉ IP là sản phẩm kết nối mạng giữa thiết bị và
+không gian mạng thông qua máy chủ từ xa nhằm che giấu địa chỉ IP thật của thiết
+bị trên không gian mạng.
+
+Điều 4. Dịch vụ an ninh mạng
+
+Dịch vụ an ninh mạng được quy định trong Nghị định này gồm:
+
+_ò_ L.Dịch vụ kiểm tra, đánh giá an ninh mạng là dịch vụ rà quét, kiểm tra, phân tích
+câu hình, hiện trạng, dữ liệu nhật ký của hệ thông thông tin; phát hiện lỗ hồng, điểm
+yêu; đưa ra đánh giá rủi ro mật an ninh mạng.
+
+2. Dịch vụ bảo mật thông tin không sử dụng mật mã dân sự là dịch vụ hỗ trợ người
+sử dụng đảm bảo tính bí mật của thông tin, hệ thông thông tin mà không sử dụng sản
+phâm mật mã dân sự.
+
+3. Dịch vụ tư vấn an ninh mạng là dịch vụ hỗ trợ tư vấn, kiểm tra, đánh giá, triển
+khai, thiệt kê, xây dựng các giải pháp bảo đảm an ninh mạng.
+
+4. Dịch vụ giám sát an ninh mạng là dịch vụ giám sát, phân tích lưu lượng
+dữ liệu truyền trên hệ thông thông tin; thu thập, phân tích dữ liệu nhật ký theo thời
+gian thực; phát hiện và đưa ra cảnh báo sự kiện bất thường, có nguy cơ gây mất
+an ninh mạng.
+
+5. Dịch vụ ứng Cứu sự cố an ninh mạng là dịch vụ xử lý, khắc phục kịp thời sự cố
+gây mât an ninh mạng đôi với hệ thông thông tin.
+
+6. Dịch vụ khôi phục dữ liệu là dịch vụ phục hồi dữ liệu trong thiết bị điện tử, hệ
+thông thông tin đã bị xóa hoặc hư hỏng.
+
+7. Dịch vụ phòng ngừa, chống tấn công mạng là dịch vụ ngăn chặn các hành vi tấn
+công, xâm nhập vào hệ thông thông tin thông qua việc giám sát, thu thập, phân tích các
+sự kiện đang xảy ra trên hệ thông thông tin.
+
+8. Dịch vụ an ninh mạng khác gồm:
+
+a) Dịch vụ cung cấp nền tảng kết nối bảo vệ an ninh mạng là dịch vụ kết nối
+chuyên gia, cộng đông trên không gian mạng tham gia nhiệm vụ bảo vệ an ninh
+mạng, an ninh dữ liệu;
+
+b) Dịch vụ huấn luyện, diễn tập bảo vệ an ninh mạng;
+
+__©) Dịch vụ che giấu địa chỉ IP trên không gian mạng là dịch vụ cung cấp kết
+nôi mạng giữa thiết bị và không gian mạng thông qua máy chủ từ xa nhằm che
+giâu địa chỉ IP thật của thiết bị trên không gian mạng;
+
+._.. đ) Dịch vụ săn tìm và báo cáo lỗ hồng bảo mật là dịch vụ cung cấp nền tảng
+đê tiêp nhận báo cáo phát hiện lỗ hông bảo mật trong hệ thống thông tin của các cơ
+quan, tô chức, cá nhân của chuyên gia bảo mật, cộng đồng an ninh mạng.
+
+Điều 5. Kinh doanh sản phẩm, dịch vụ an ninh mạng
+
+1. Tổ chức, doanh nghiệp phải có Giấy phép kinh doanh sản phẩm, dịch vụ
+an ninh mạng khi kinh doanh sản phẩm, dịch vụ an ninh mạng thuộc Điều 3, Điều
+4 Nghị định này.
+
+=== Trang 4 ===
+ệ Ạ
+2. Giấy phép kinh doanh sản phâm, dịch vụ an ninh mạng có thời hạn 10 năm.
+33: Tổ chức, doanh nghiệp nộp hồ sơ đề nghị cấp Giấy phép kinh doanh sản
+phâm, dịch vụ an ninh mạng phải nộp phí theo quy định của pháp luật về phí và
+lệ phí.
+: - Chương H
+ĐIẾU KIỆN KINH DOANH SÁN PHẢM, DỊCH VỤ AN NINH MẠNG
+Điều 6. Điều kiện chung về kinh doanh sản phẩm, dịch vụ an ninh mạng
+„ Tổ chức, doanh nghiệp kinh doanh sản phẩm, dịch vụ an ninh mạng được
+cập Giây phép kinh doanh sản phẩm, dịch vụ an ninh mạng khi đáp ứng đủ điều
+kiện sau đây:
+
+1. Được thành lập theo quy định của pháp luật Việt Nam, không vi phạm
+quy định của pháp luật về kinh doanh sản phẩm, dịch vụ an ninh mạng. Đối với
+các tô chức kinh tê có vôn đầu tư nước ngoài, thời hạn đâu tư tại Việt Nam phải
+còn nhiêu hơn 05 năm kể từ ngày được cấp Giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng.
+
+2. Điều kiện về nhân sự:
+
+a) Người đại diện theo pháp luật, người quản lý hoặc người được người đại
+diện theo pháp luật, người quản lý ủy quyền không thuộc một trong các trường
+hợp sau đây:
+
+Người Việt Nam đã bị khởi tố hình sự mà Các cơ quan tiến hành tố tụng của
+Việt Nam hoặc của nước ngoài đang tiên hành điêu tra, truy tô, xét xử hoặc có
+tiên án về các tội xâm phạm an ninh quốc gia hoặc được cơ quan có thâm quyên
+xác định là có hoạt động xâm phạm an ninh quốc gia hoặc các tội khác do lỗi cô
+ý, chưa được xóa án tích; đang trong thời gian được tạm hoãn chập hành hình phạt
+tù; đang bị quản chê, câm cư trú, câm đảm nhiệm chức vụ, cầm kinh doanh ngành,
+nghê kinh doanh có điêu kiện về an ninh, trật tự theo quyết định của Tòa án hoặc
+đang bị áp dụng biện pháp giáo dục tại xã, phường, đặc khu; đang được tạm hoãn,
+tạm đình chỉ châp hành quyết định đưa vào cơ sở giáo dục bắt buộc hoặc đưa vào
+cơ sở cai nghiện bắt buộc.
+
+Người Việt Nam định cư ở nước ngoài mang hộ chiếu nước ngoài và người
+nước ngoài chưa được cơ quan có thâm quyên của Việt Nam cấp phép cư trú, lao
+động tại Việt Nam;
+
+b) Tổ chức, doanh nghiệp phải có nhân sự chịu trách nhiệm kỹ thuật phù hợp
+với loại hình sản phẩm, dịch vụ kinh doanh. Nhân sự này phải có băng đại học trở
+lên hoặc có chứng chỉ chuyên ngành an ninh mạng, an toàn thông tin, công nghệ
+thông tin, điện tử viễn thông.
+
+3. Điều kiện về kỹ thuật: Có hệ thống trang thiết bị, cơ sở vật chất và công
+nghệ phù hợp với hoạt động đầu tư, kinh doanh và loại hình sản phẩm, dịch vụ an
+ninh mạng đăng ký kinh doanh.
+
+=== Trang 5 ===
+: 3
+
+Điều 7. Điều kiện về sản xuất, mua, bán, trao đổi, nhập khẩu, xuất khẩu
+sản phâm an ninh mạng
+
+1. Tổ chức, doanh nghiệp sản xuất sản phẩm an ninh mạng phải đáp ứng các
+điêu kiện quy định tại Điều 6 Nghị định này và các điều kiện sau:
+
+a) Chủng loại sản phẩm, quy mô sản xuất phù hợp với chiến lược phát triển
+ngành công nghiệp an ninh mạng;
+
+b) Có phương án kinh doanh phù hợp và bao gồm các nội dung: Phạm vi, đối
+tượng cung cấp sản phẩm; loại hình sản phẩm dự kiến sản xuất; sự đáp ứng tiêu
+chuẩn, quy chuẩn kỹ thuật liên quan đến từng loại sản phẩm; các tính năng kỹ
+thuật cơ bản của sản phẩm;
+
+c) Có phương tiện, thiết bị phù hợp để kiểm tra, giám sát các thông số kỹ
+thuật phục vụ công tác kiểm tra chất lượng sản phẩm trong quá trình sản xuất, bảo
+đảm tiêu chuẩn, quy chuẩn kỹ thuật bảo vệ an ninh mạng;
+
+d) Chỉ tổ chức, doanh nghiệp của Bộ Công an, Bộ Quốc phòng có văn bản
+giao nhiệm vụ, đặt hàng hoặc tổ chức, doanh nghiệp có hợp đông với cơ quan có
+thâm quyền của Bộ Công an, Bộ Quốc phòng đáp ứng đủ các điều kiện được sản
+xuất sản phẩm an ninh mạng quy định tại các điêm a, b, c và d khoản 4 Điều 3
+Nghị định này để phục vụ nhiệm vụ bảo đảm an ninh quốc gia.
+
+2. Tổ chức, doanh nghiệp mua bán, trao đổi, nhập khẩu, xuất khẩu sản phẩm an
+ninh mạng phải đáp ứng các điều kiện quy định tại Điều 6 Nghị định này và các
+điều kiện sau:
+
+a) Chủng loại sản phẩm, quy mô phù hợp với chiến lược phát triển ngành
+công nghiệp an ninh mạng;
+
+b) Có phương án kinh doanh phù hợp và bao gồm các nội dung: Mục đích
+nhập khẩu; phạm vi, đối tượng cung cấp sản phẩm; sự đáp ứng tiêu chuân, quy
+chuẩn kỹ thuật liên quan đến từng loại sản phẩm; chi tiết các tính năng kỹ thuật
+cơ bản của sản phẩm;
+
+c) Có phương tiện, thiết bị phù hợp để bảo quản, bảo đảm chất lượng sản
+phâm an ninh mạng theo tiêu chuẩn, quy chuẩn kỹ thuật bảo vệ an ninh mạng;
+
+d) Chỉ tổ chức, doanh nghiệp quy định tại điểm d khoản 1 Điều này được
+phép mua bán, trao đổi, nhập khẩu, xuất khẩu sản phẩm an ninh mạng tại điềm a,
+b, c và d khoản 4 Điều 3 Nghị định này;
+
+đ) Việc xuất khẩu, nhập khẩu sản phẩm an ninh mạng có mục đích, đối tượng
+sử dụng rõ ràng, cam kết không gây phương hại đến an ninh quốc gia.
+
+Điều 8. Điều kiện cung cấp dịch vụ an ninh mạng
+
+Tổ chức, doanh nghiệp cung cấp dịch vụ an ninh mạng phải đáp ứng các điều
+kiện quy định tại Điều 6 Nghị định này và các điều kiện sau:
+
+=== Trang 6 ===
+« 6 l
+
+1. Đối với dịch vụ kiểm tra an ninh mạng, dịch vụ tư vấn an ninh mạng, đội
+ngũ nhân sự kỹ thuật phải có ít nhật 05 người có trình độ đại học hoặc chứng chỉ
+về an ninh mạng trở lên, có địa chỉ cư trú cụ thể tại Việt Nam, người đại diện theo
+pháp luật phải là người có quôc tịch Việt Nam.
+
+2. Đối với dịch vụ giám sát an ninh mạng, phải có ít nhất 12 người có trình
+độ đại học hoặc chứng chỉ về an ninh mạng trở lên và có nhân sự chịu trách nhiệm
+quản trị hệ thông, bảo mật thông tin; người đại diện theo pháp luật phải là người
+có quốc tịch Việt Nam.
+
+3. Có phương án kỹ thuật đáp ứng các yêu cầu bảo vệ an ninh mạng theo
+loại hình dịch vụ cung cập theo Mẫu sô 07 tại Phụ lục I ban hành kèm theo
+Nghị định này.
+
+„4. Có phương án dự phòng bảo đảm duy trì hoạt động an toàn, liên tục và
+khắc phục khi có sự cô xảy ra.
+
+5. Có mô tả tổng thể tính năng kỹ thuật hệ thống giám sát an ninh mạng; quy
+trình vận hành giám sát an ninh mạng.
+
+6. Có phương án kinh doanh phù hợp và bao gồm các nội dung: Phạm vi, đối
+tượng cung câp dịch vụ, loại hình dịch vụ dự kiên cung câp, phương án bảo mật
+thông tin của khách hàng, phương án bảo đảm chất lượng dịch vụ.
+
+Điều 9. Cấp giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+
+1. Tổ chức, doanh nghiệp được cấp giấy phép kinh doanh sản phẩm, dịch vụ
+an ninh mạng khi đáp ứng các điều kiện được quy định tại Điều 6, Điều 7, Điều 8
+Nghị định này.
+
+2. Hồ sơ đề nghị cấp giấy phép kinh doanh sản phẩm, dịch vụ an ninh
+mạng gồm:
+
+a) Văn bản đề nghị theo Mẫu số 03 tại Phụ lục I ban hành kèm theo Nghị
+định này;
+
+b) Bản khai lý lịch kèm theo các giấy tờ cá nhân của người đại diện theo
+pháp luật, người quản lý tổ chức, doanh nghiệp trong trường hợp không tra cứu
+được thông tin trong hệ thống thông tin gồm: Bản sao căn cước, căn cước công
+dân hoặc hộ chiếu, thẻ thường trú hoặc thẻ tạm trú hoặc thị thực còn thời hạn
+lưu trú tại Việt Nam; bản khai nhân sự của tô chức, doanh nghiệp theo Mẫu sô
+05, Mẫu số 06 tại Phụ lục I ban hành kèm theo Nghị định này;
+
+c) Văn bằng, chứng chỉ hoặc tài liệu có giá trị tương đương theo quy định
+pháp luật về giáo dục, đào tạo chứng minh đáp ứng điều kiện về nhân sự;
+
+d) Tài liệu thuyết minh hệ thống trang thiết bị, cơ sở vật chất và công
+nghệ phù hợp với hoạt động và sản phâm, dịch vụ đăng ký kinh doanh;
+
+đ) Phương án kỹ thuật, phương án kinh doanh theo Mẫu số 07, Mẫu số 08 tại
+Phụ lục I ban hành kèm theo Nghị định này;
+
+=== Trang 7 ===
+7
+
+e) Đối với tổ chức, doanh nghiệp sản xuất sản phẩm an ninh mạng quy định
+tại điểm a, b, c và đ khoản 4 Điều 3 Nghị định này để phục vụ nhiệm vụ bảo đảm
+an ninh quốc gia, phải có văn bản giao nhiệm vụ, đặt hàng hoặc tổ chức, doanh
+nghiệp có hợp đồng với cơ quan có thẩm quyền của Bộ Công an, Bộ Quốc phòng.
+
+3. Hồ sơ đề nghị cấp giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+lập thành 01 bộ, nộp trực tiếp hoặc qua hệ thống bưu chính hoặc dịch vụ công trực
+tuyến đến Bộ Công an. Hồ sơ phải làm bằng tiếng Việt, gồm 01 bộ hồ sơ gốc.
+Trường hợp nộp trực tiếp hoặc qua dịch vụ bưu chính, bộ hồ sơ gốc phải có đủ
+chữ ký, dấu xác nhận của tổ chức, doanh nghiệp, các tài liệu do tổ chức, doanh
+nghiệp, cá nhân lập nếu có từ 02 tờ văn bản trở lên phải có dấu giáp lai. Đơn vị
+nộp hồ sơ và người nộp hồ sơ chịu trách nhiệm về tính hợp pháp của tài liệu hồ
+sơ. Trường hợp nộp qua dịch vụ công trực tuyến, tổ chức, doanh nghiệp phải ký
+số theo quy định của pháp luật về ký số.
+
+4. Thời điểm nhận hồ sơ là thời điểm cán bộ tiếp nhận hồ sơ từ tổ chức, doanh
+nghiệp nộp hồ sơ (trường hợp nộp hồ sơ trực tiếp) hoặc nhận được hồ sơ từ nhân
+viên bưu chính chuyển đến (trường hợp nộp qua dịch vụ bưu chính) hoặc ngày
+cán bộ tiếp nhận hồ sơ ghi nhận hỗ sơ trên hệ thống cổng dịch vụ công và xác
+nhận tiếp nhận hồ sơ với tổ chức, doanh nghiệp gửi hồ sơ (trường hợp nộp thông
+qua cổng dịch vụ công). Trong vòng 03 ngày làm việc kể từ thời điểm nhận được
+hỗ sơ, cơ quan tiếp nhận hồ sơ kiểm tra, thông báo cho tổ chức, doanh nghiệp tính
+hợp lệ của hồ sơ:
+
+a) Trường hợp hồ sơ hợp lệ: Tiếp nhận, giải quyết hồ sơ và xác nhận bằng
+văn bản hoặc qua tài khoản của tổ chức, doanh nghiệp trên cổng dịch vụ công
+hoặc địa chỉ thư điện tử (nếu có) về việc tiếp nhận, giải quyết hồ sơ của tổ chức,
+doanh nghiệp theo Mẫu số 10 tại Phụ lục I ban hành kèm theo Nghị định này;
+
+b) Trường hợp hồ sơ cần bồ sung: Hướng dẫn tổ chức, doanh nghiệp bổ sung
+hồ sơ và thông báo bằng văn bản hoặc qua tài khoản của tổ chức, doanh nghiệp
+trên công dịch vụ công hoặc địa chỉ thư điện tử (nếu có) theo Mẫu số 11 tại Phụ
+lục I ban hành kèm theo Nghị định này; trong thời hạn 10 ngày làm việc kể từ
+ngày nhận được thông báo bổ sung hồ sơ, doanh nghiệp phải hoàn thiện và nộp
+đầy đủ hồ sơ cho cơ quan tiếp nhận hồ sơ theo thông báo. Quá thời hạn trên, doanh
+nghiệp không nộp đầy đủ hồ sơ thì được coi là hồ sơ không hợp lệ;
+
+c) Trường hợp hồ sơ không hợp lệ: Từ chối tiếp nhận, giải quyết hồ sơ và
+thông báo về việc từ chối tiếp nhận hồ sơ bằng văn bản hoặc qua tài khoản của tổ
+chức, doanh nghiệp trên công dịch vụ công hoặc địa chỉ thư điện tử (nếu có) theo
+Mẫu số I1 tại Phụ lục I ban hành kèm theo Nghị định này trong đó nêu rõ lý do
+từ chối tiếp nhận.
+
+5; Trong thời hạn 28 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ
+Công an thâm định hồ sơ đê nghị câp Giây phép kinh doanh sản phẩm, dịch vụ an
+ninh mạng và xem xét cắp Giấy phép kinh doanh sản phâm, dịch vụ an ninh mạng
+
+=== Trang 8 ===
+8 ?
+theo Mẫu số 01 tại Phụ lục I ban hành kèm theo Nghị định này nếu hồ sơ đề nghị
+cung câp đây đủ thông tin xác định đủ điêu kiện theo quy định tại Nghị định.
+Trường hợp không đủ điêu kiện thì Bộ Công an có văn bản từ chối cấp Giấy phép
+kinh doanh sản phâm, dịch vụ an ninh mạng cho tổ chức, doanh nghiệp theo Mẫu
+số 12 tại Phụ lục I ban hành kèm theo Nghị định này, trong đó nêu rõ lý do.
+
+Điều 10. Cấp đổi Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+
+1. Tổ chức, doanh nghiệp đề nghị cấp đổi Giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng trong trường hợp sửa đôi tên tô chức, doanh nghiệp hoặc
+người đại diện theo pháp luật của tô chức, doanh nghiệp hoặc bổ sung, thay đổi
+sản phâm, dịch vụ an ninh mạng; Giây phép kinh doanh sản phẩm, dịch vụ an toàn
+thông tin mạng còn hiệu lực bị mất hoặc bị hư hỏng.
+
+2. Hồ sơ đề nghị cấp đổi Giấy phép kinh doanh sản phẩm, dịch vụ an ninh
+mạng, gôm đủ thành phân tài liệu sau đây:
+
+a) Văn bản đề nghị theo Mẫu số 03 tại Phụ lục I ban hành kèm theo Nghị
+định này;
+
+b) Bản khai lý lịch kèm theo các giấy tờ cá nhân của người đại diện theo
+pháp luật;
+
+c) Bản mô tả chi tiết nội dung cấp đổi;
+
+d) Tài liệu chứng minh các điều kiện đối với loại hình kinh doanh sản phẩm,
+dịch vụ an ninh mạng tương ứng với đê nghị câp đôi của doanh nghiệp (trong
+trường hợp sửa đôi tên tô chức, doanh nghiệp hoặc người đại diện theo pháp luật
+của tô chức, doanh nghiệp hoặc bô sung, thay đôi sản phẩm, dịch vụ an ninh
+mạng).
+
+3. Các sản phẩm, địch vụ an toàn thông tin mạng được quy đổi thành sản phẩm,
+dịch vụ an ninh mạng như sau:
+
+a) Sản phẩm kiểm tra, đánh giá an toàn thông tin mạng được cấp đổi thành sản
+phâm kiêm tra, đánh giá an ninh mạng;
+
+b) Sản phẩm giám sát an toàn thông tin mạng được cấp đổi thành sản phẩm
+giám sát an ninh mạng;
+
+c) Sản phẩm chống tắn công, xâm nhập được giữ nguyên;
+
+đ) Sản phẩm an toàn thông tin mạng khác được loại bỏ;
+
+đ) Dịch vụ giám sát an toàn thông tin mạng được cấp đổi thành dịch vụ giám
+sát an ninh mạng;
+
+e) Dịch vụ phòng ngừa, chống tấn công mạng được giữ nguyên;
+
+g) Dịch vụ tư vấn an toàn thông tin mạng được cấp đổi thành dịch vụ tư vấn an
+ninh mạng;
+
+h) Dịch vụ ứng cứu sự cố an toàn thông tin mạng được cấp đổi thành dịch vụ
+ứng cứu an ninh mạng;
+
+=== Trang 9 ===
+: 9
+
+¡) Dịch vụ kiểm tra, đánh giá an toàn thông tin mạng được cấp đổi thành dịch
+vụ kiêm tra, đánh giá an ninh mạng;
+
+k) Dịch vụ khôi phục dữ liệu được giữ nguyên;
+
+Ù) Dịch vụ bảo mật thông tin không sử dụng mật mã dân sự được giữ nguyên;
+
+m) Dịch vụ an toàn thông tin mạng khác được loại bỏ.
+
+4. Hình thức nộp hồ sơ đề nghị cấp đổi Giấy phép kinh doanh sản phẩm, dịch
+vụ an ninh mạng quy định tại khoản 3 Điều 9 Nghị định này.
+
+5. Bộ Công an kiểm tra tính hợp lệ của hồ sơ quy định tại khoản 4 Điều 9 Nghị
+định này.
+
+6. Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị
+hợp lệ, Bộ Công an xem xét và cấp đối Giấy phép kinh doanh sản phẩm, dịch vụ
+an ninh mạng cho tô chức, doanh nghiệp; trường hợp từ chối cấp thì phải thông
+báo bằng văn bản và nêu rõ lý do.
+
+7. Thời hạn của Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng được
+giữ nguyên theo giá trị thời hạn của Giây phép kinh doanh sản phẩm, dịch vụ an
+ninh mạng được câp lần đầu.
+
+Điều 11. Cấp lại Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+
+1. Tổ chức, doanh nghiệp đề nghị cấp lại Giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng trong trường hợp Giấy phép kinh doanh sản phẩm, dịch vụ
+an ninh mạng còn hiệu lực bị mất hoặc bị hư hỏng.
+
+2. Hồ sơ đề nghị cấp lại Giấy phép kinh doanh sản phẩm, dịch vụ an ninh
+mạng, gồm đủ thành phần tài liệu sau đây:
+
+a) Văn bản đề nghị theo Mẫu số 03 tại Phụ lục I ban hành kèm theo Nghị
+định này;
+
+b) Bản khai lý lịch kèm theo các giấy tờ cá nhân của người đại diện theo
+pháp luật;
+
+c) Bản mô tả chi tiết nội dung cấp lại.
+
+3. Hình thức nộp hồ sơ đề nghị cấp lại Giấy phép kinh doanh sản phẩm, dịch
+vụ an ninh mạng quy định tại khoản 3 Điều 9 Nghị định này.
+
+4. Bộ Công an kiểm tra tính hợp lệ của hồ sơ quy định tại khoản 4 Điều 9 Nghị
+định này.
+
+5. Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị
+hợp lệ, Bộ Công an xem xét và cấp lại Giấy phép cho tổ chức, doanh nghiệp;
+trường hợp từ chối cấp thì phải thông báo bằng văn bản và nêu rõ lý do.
+
+6. Thời hạn của Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng được
+giữ nguyên theo giá trị thời hạn của Giấy phép kinh doanh sản phẩm, dịch vụ an
+ninh mạng được câp lần đâu.
+
+=== Trang 10 ===
+10 ý
+
+Điều 12. Gia hạn Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+
+1. Tổ chức, doanh nghiệp không vi phạm quy định của pháp luật về kinh doanh
+sản phâm, dịch vụ an ninh mạng được gia hạn Giây phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng một lân với thời gian gia hạn không quá 03 năm. Hồ sơ đề
+nghị gia hạn Giây phép phải gửi về Bộ Công an chậm nhật là 60 ngày trước ngày
+Giây phép kinh doanh sản phẩm, dịch vụ an ninh mạng hết hạn.
+
+2. Hồ sơ đề nghị gia hạn Giấy phép kinh doanh sản phẩm, dịch vụ an ninh
+mạng, gôm:
+
+a) Văn bản đề nghị theo Mẫu số 03 tại Phụ lục I ban hành kèm theo Nghị
+định này;
+
+b) Báo cáo hoạt động của tổ chức, doanh nghiệp trong 02 năm gần nhất.
+
+3. Hình thức nộp hồ sơ đề nghị gia hạn Giấy phép kinh doanh sản phẩm, dịch
+vụ an ninh mạng quy định tại khoản 3 Điêu 9 Nghị định này.
+
+4. Bộ Công an kiểm tra tính hợp lệ của hồ sơ quy định tại khoản 4 Điều 9 Nghị
+định này.
+
+5. Trong thời hạn 10 ngày làm việc kể từ ngày nhận được văn bản đề nghị
+hợp lệ, Bộ Công an xem xét và gia hạn Giây phép cho tô chức, doanh nghiệp;
+trường hợp từ chôi câp thì phải thông báo băng văn bản và nêu rõ lý do.
+
+Điều 13. Cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh mạng
+
+_ 1, Khi xuất khẩu, nhập khẩu sản phẩm an ninh mạng thuộc danh mục sản
+phẩm an ninh mạng xuât khâu, nhập khâu theo giây phép tại Phụ lục kèm theo
+Nghị định này, tô chức, doanh nghiệp phải có Giây phép xuất khâu, nhập khâu
+sản phâm an ninh mạng do Bộ Công an cập. Giây phép xuât khâu, nhập khâu sản
+phầm an ninh mạng được cấp theo lô xuât khâu, nhập khâu, có thời hạn 02 năm.
+Tô chức, doanh nghiệp đê nghị câp Giây phép xuât khâu, nhập khâu sản phâm an
+ninh mạng phải có Giây phép kinh doanh sản phâm, dịch vụ an ninh mạng và phải
+nộp lệ phí theo quy định.
+
+2. Điều kiện cấp Giấy phép xuất khâu, nhập khẩu sản phẩm an ninh mạng
+
+a) Tổ chức, doanh nghiệp đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản
+phẩm an ninh mạng phải có Giấy phép kinh doanh sản phẩm, dịch vụ an ninh
+mạng còn hiệu lực;
+
+b) Sản phẩm an ninh mạng nhập khẩu đáp ứng sự phù hợp tiêu chuẩn quốc
+tế hoặc tiêu chuân Việt Nam trong lĩnh vực an ninh mạng theo quy định của pháp
+luật về tiêu chuẩn và quy chuẩn kỹ thuật;
+
+c) Mục đích, đối tượng sử dụng sản phẩm an ninh mạng phải cụ thể, không
+gây phương hại đên an ninh quôc gia.
+
+3. Hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh mạng
+quy định tại Điêu 3 Nghị định này gôm:
+
+=== Trang 11 ===
+: li
+
+a) Văn bản đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh
+mạng theo Mẫu sô 04 tại Phụ lục I ban hành kèm theo Nghị định này;
+
+b) Tài liệu chứng nhận tuân thủ tiêu chuẩn quốc tế hoặc tiêu chuẩn Việt Nam
+trong lĩnh vực an ninh mạng;
+
+©) Tài liệu chứng minh mục đích, đối tượng nhập khẩu gồm hợp đồng thương
+mại với đôi tượng dùng cuốỗi, tài liệu chứng minh mục đích nhập khẩu phục vụ
+nghiên cứu, bảo hành.
+
+4. Danh mục sản phẩm an ninh mạng xuất khẩu, nhập khẩu kèm theo mã HS
+sản phâm được quy định tại Phụ lục II Nghị định này.
+
+5. Hình thức nộp hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm
+an ninh mạng quy định tại khoản 3 Điêu 9 Nghị định này.
+
+6. Bộ Công an kiểm tra tính hợp lệ của hồ sơ quy định tại khoản 4 Điều 9 Nghị
+định này.
+
+7. Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị
+hợp lệ, Bộ Công an xem xét và cập Giây phép cho tô chức, doanh nghiệp; trường
+hợp từ chôi cấp thì phải thông báo băng văn bản và nêu rõ lý do theo Mẫu sô 12
+tại Phụ lục I ban hành kèm theo Nghị định này.
+
+Điều 14. Tạm đình chỉ, thu hồi Giấy phép kinh doanh sản phẩm, dịch vụ an
+ninh mạng
+
+1. Các trường hợp thu hồi không có thời hạn:
+
+__8) Giả mạo hồ sơ hoặc cung cấp thông tin trong tài liệu không đúng thực tế
+đề đê nghị câp Giây phép kinh doanh sản phẩm, dịch vụ an ninh mạng; Giây phép
+kinh doanh sản phẩm, dịch vụ an ninh mạng được câp không đúng thâm quyên
+quy định tại Nghị định này;
+
+._ b) Không đáp ứng điều kiện kinh doanh quy định tại các Điều 6, Điều 7 và
+Điêu 8 Nghị định này, đã được Cơ quan có thâm quyên kiêm tra phát hiện, yêu
+cầu khắc phục mà vần không khắc phục trong thời hạn 40 ngày kê từ ngày nhận
+được yêu câu;
+
+c) Sau 06 tháng kể từ ngày được cấp Giấy phép kinh doanh sản phẩm, dịch
+vụ an ninh mạng mà tô chức, doanh nghiệp không hoạt động;
+
+đ) Tổ chức, doanh nghiệp bị đình chỉ hoạt động hoặc bị giải thể, phá sản
+theo quy định của pháp luật hoặc bị cơ quan có thâm quyên thu hôi các văn bản
+đăng ký thành lập; kiên nghị thu hôi Giây phép kinh doanh sản phẩm, dịch vụ
+an ninh mạng;
+
+đ) Tổ chức, doanh nghiệp cho mượn, cho thuê, mua, bán Giấy phép kinh
+doanh sản phẩm, dịch vụ an ninh mạng.
+
+2. Các trường hợp tạm đình chỉ sử dụng giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng có thời hạn từ 03 tháng đến 06 tháng:
+
+=== Trang 12 ===
+12 :
+
+a) Không làm thủ tục cấp đổi Giấy phép kinh doanh sản phẩm, dịch vụ an
+ninh mạng trong trường hợp tô chức, doanh nghiệp thay đối tên tổ chức, doanh
+nghiệp hoặc thay đổi người đại diện theo pháp luật;
+
+b) Không làm thủ tục cấp lại giấy phép trong trường hợp Giấy phép kinh
+doanh sản phâm, dịch vụ an ninh mạng bị mất hoặc hư hỏng;
+
+c) Không ngừng hoặc tạm ngừng cung cấp sản phẩm, dịch vụ an ninh mạng
+theo yêu câu của cơ quan có thâm quyên;
+
+d) Không báo cáo Bộ Công an về tình hình kinh doanh, xuất khẩu, nhập khẩu
+sản phâm, dịch vụ an ninh mạng theo quy định;
+
+đ) Vi phạm quy định về kinh doanh sản phẩm, dịch vụ an ninh mạng đã bị
+xử phạt vi phạm hành chính từ 02 lân trở lên trong thời gian 12 tháng.
+
+3. Trong quá trình kiểm tra, nếu phát hiện tổ chức, doanh nghiệp thuộc một
+trong các trường hợp thu hồi, tạm đình chỉ Giấy phép kinh doanh sản phẩm, dịch
+vụ an ninh mạng thuộc khoản 1, khoản 2 Điều này thì cơ quan thực hiện việc kiểm
+tra, lập biên bản, gửi về Bộ Công an. Trong thời gian 15 ngày làm việc kể từ ngày
+nhận được biên bản, Bộ Công an xem xét, quyết định việc thu hồi, tạm đình chỉ
+Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng. Quyết định thu hồi, tạm
+đình chỉ được gửi cho cơ quan đăng ký kinh doanh, cơ quan hải quan.
+
+4. Trong trường hợp thu hồi, tạm đình chỉ Giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng thì Giây phép xuât khâu, nhập khâu sản phâm an ninh mạng
+không có hiệu lực.
+
+Điều 15. Thu hồi Giấy phép xuất khẫu, nhập khẩu sắn phẩm an ninh mạng
+
+' sb, Tổ chức, doanh nghiệp bị thu hồi Giấy phép xuất khẩu, nhập khẩu sản
+phâm an ninh mạng nêu thuộc một trong các trường hợp sau đây:
+
+a) Giả mạo hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm an
+ninh mạng hoặc sửa chữa, tây xóa làm thay đôi nội dung giây phép;
+
+b) Giấy phép xuất khẩu, nhập khâu sản phẩm an ninh mạng được cấp không
+đúng thâm quyên, hồ sơ, thủ tục theo quy định tại Nghị định này;
+
+c) Tổ chức, doanh nghiệp nhập khẩu bị thu hồi, tạm đình chỉ giấy chứng nhận
+đăng ký kinh doanh hoặc giây chứng nhận đăng ký đâu tư hoặc châm dứt hoạt
+động hoặc không còn được ủy quyên của chủ sở hữu hoặc nhà sản xuât sản phâm
+an ninh mạng mà chưa được chuyền quyên nhập khâu cho tô chức thay thê hoặc
+bị giải thê, phá sản theo quy định của pháp luật;
+
+d) Sản phẩm an ninh mạng nhập khẩu hết thời hạn lưu hành theo thông
+báo của nhà sản xuất, chủ sở hữu hoặc cơ quan, tổ chức có thắm quyên hoặc
+đang lưu hành trên thị trường có lỗi gây hệ quả cho người sử dụng mà không
+thể khắc phục lỗi.
+
+2. Trong quá trình kiểm tra, nếu phát hiện tô chức, doanh nghiệp thuộc một
+trong các trường hợp thu hỗi Giây phép xuât khâu, nhập khâu sản phâm an ninh
+mạng thuộc khoản 1 Điều này thì cơ quan thực hiện việc kiêm tra, lập biên bản,
+
+=== Trang 13 ===
+: 13
+gửi về cơ quan Công an có thẩm quyền cấp phép. Trong thời gian 05 ngày làm
+việc kê từ ngày nhận được biên bản, Bộ Công an xem xét, quyết định việc thu hôi
+Giây phép xuât khâu, nhập khâu sản phâm an ninh mạng. Quyêt định thu hôi được
+gửi cho cơ quan hải quan. Sau khi có quyết định thu hồi Giây phép xuât khâu,
+nhập khâu sản phâm an ninh mạng, tô chức, doanh nghiệp có trách nhiệm thu hôi
+sản phâm an ninh mạng được ghi trong quyêt định thu hồi và không được tiếp tục
+nhập khâu, xuât khâu sản phâm đó.
+Chương
+TRÁCH NHIỆM CỦA CÁC BỘ, CƠ QUAN NGANG BỘ,
+ỦY BAN NHÂN DÂN CÁP TỈNH VÀ TỎ CHỨC, DOANH NGHIỆP
+
+Điều 16. Trách nhiệm của tổ chức, doanh nghiệp
+
+1. Duy trì thường xuyên, liên tục các điều kiện trong quá trình kinh doanh
+sản phẩm, dịch vụ an ninh mạng. Đối với doanh nghiệp cung cấp dịch vụ giám sát
+an ninh mạng, cần duy trì kết nối, trao đổi thông tin giám sát với hệ thống bảo vệ
+an ninh mạng quốc gia của Bộ Công an trong quá trình cung cấp dịch vụ giám sát
+an ninh mạng. Đối với sản phẩm an ninh mạng quy định tại các điểm a, b, c và d
+khoản 4 Điều 3 Nghị định này, cần tổ chức tiêu hủy khi bị hư hỏng, không còn sử
+dụng vào nhiệm vụ của Bộ Công an, Bộ Quốc phòng.
+
+2. Nộp phí cấp Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng và lệ
+phí cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh mạng theo quy định
+của pháp luật.
+
+3. Tổ chức, doanh nghiệp được cấp Giấy phép kinh doanh sản phẩm, dịch vụ
+an ninh mạng có trách nhiệm báo cáo đột xuất theo yêu cầu và báo cáo định kỳ
+hằng năm về tình hình kinh doanh sản phẩm, dịch vụ an ninh mạng đến Bộ Công
+an theo Mẫu số 09 tại Phụ lục I ban hành kèm theo Nghị định này. Thời gian tính
+số liệu báo cáo định kỳ từ ngày 01 tháng 01 đến ngày 31 tháng 12; thời gian nộp
+báo cáo trước ngày 31 tháng 01 năm sau.
+
+4. Trường hợp tổ chức, doanh nghiệp tạm ngừng hoạt động thì trong thời
+hạn 10 ngày làm việc kể từ ngày tạm ngừng hoạt động phải có văn bản thông
+báo cho cơ quan có thẩm quyền cấp giấy phép kinh doanh sản phẩm, dịch vụ an
+ninh mạng.
+
+5. Chấp hành việc kiểm tra và xử lý vi phạm của cơ quan Công an và cơ quan
+quản lý nhà nước có thâm quyền.
+
+=== Trang 14 ===
+14
+
+Điều 17. Trách nhiệm của Bộ Công an
+
+Bộ trưởng Bộ Công an chịu trách nhiệm trước Chính phủ thống nhất quản lý
+nhà nước đổi với hoạt động kinh doanh sản phâm, dịch vụ an ninh mạng, có
+nhiệm vụ, quyên hạn sau đây:
+
+1. Chủ trì, phối hợp với các bộ, ngành thực hiện quản lý hoạt động kinh
+doanh sản phâm, dịch vụ an ninh mạng theo quy định tại Nghị định này và
+các văn bản pháp luật có liên quan; phân cấp, phân quyên quản lý hoạt động
+kinh doanh sản phâm, dịch vụ an ninh mạng theo quy định của pháp luật.
+
+2. Công bố tiêu chuẩn, quy định quy chuẩn kỹ thuật trong lĩnh vực an
+ninh mạng; xây dựng hệ thông cơ sở dữ liệu thông tin điện tử phục vụ công
+tác quản lý và thực hiện thủ tục hành chính liên quan đến hoạt động kinh
+doanh sản phâm, dịch vụ an ninh mạng.
+
+__3. Chủ trì, phối hợp với các bộ, ngành thực hiện và hướng dẫn công tác
+kiêm tra theo quy định tại Điêu 19 của Nghị định này, giải quyết khiếu nại,
+tô cáo, phòng ngừa, phát hiện, đấu tranh, xử lý vi phạm về kinh doanh sản
+phâm, dịch vụ an ninh mạng theo quy định của pháp luật.
+
+Điều 18. Trách nhiệm của các bộ, cơ quan ngang bộ, Ủy ban nhân
+dân tỉnh, thành phố
+
+Trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình, các bộ, cơ
+quan ngang bộ, Ủy ban nhân dân các tỉnh, thành phô có trách nhiệm phôi
+hợp với Bộ Công an quản lý nhà nước về hoạt động kinh doanh sản phẩm,
+dịch vụ an ninh mạng.
+
+Điều 19. Kiểm tra
+
+1. Cơ quan có thẩm quyền thực hiện kiểm tra toàn diện việc chấp hành
+các quy định về kinh doanh sản phẩm, dịch vụ an ninh mạng không được quá
+01 lần trong năm, bao gồm cả kiểm tra liên ngành, trừ trường hợp có dâu
+hiệu vi phạm rõ ràng.
+
+Việc kiểm tra đột xuất được thực hiện khi phát hiện CƠ sở kinh doanh
+có vi phạm hoặc có dấu hiệu vi phạm pháp luật liên quan đên kinh doanh sản
+phẩm, dịch vụ an ninh mạng; có đơn khiêu nại, tô cáo của tÔ chức hoặc cá
+nhân về vi phạm pháp luật liên quan đến kinh doanh sản phẩm, dịch vụ an
+ninh mạng trong tổ chức, doanh nghiệp; phục vụ tăng cường công tác đảm
+bảo an ninh, trật tự theo văn bản chỉ đạo của cơ quan có thâm quyên.
+
+2. Nội dung kiểm tra:
+
+=== Trang 15 ===
+1§5
+
+a) Kiểm tra các giấy tờ trong hồ sơ pháp lý; nội dung kinh doanh ghi trong
+Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng, Giấy phép xuất khẩu,
+nhập khâu sản phâm an ninh mạng cho tô chức, doanh nghiệp với thực tê hoạt
+động tại tô chức, doanh nghiệp;
+
+b) Kiểm tra việc chấp hành các quy định tại Nghị định này và các quy định
+tại văn bản quy phạm pháp luật khác có liên quan;
+
+c) Kết thúc kiểm tra phải lập biên bản (theo mẫu quy định thống nhất của
+Bộ trưởng Bộ Công an) ghi rõ kêt quả và tôn tại hoặc vi phạm (nêu có).
+
+3. Thâm quyền kiểm tra:
+
+a) Bộ Công an có thấm quyền kiểm tra định kỳ hàng năm hoặc đột xuất theo
+quy định của khoản 1 Điêu này;
+
+b) Ủy ban nhân dân tỉnh, thành phố trở lên được tiến hành kiểm tra tổ chức,
+doanh nghiệp trên địa bàn quản lý khi phát hiện tô chức, doanh nghiệp có vi phạm
+hoặc có dâu hiệu vi phạm pháp luật liên quan đên kinh doanh sản phâm, dịch vụ
+an ninh mạng; có đơn khiêu nại, tô cáo của tô chức hoặc cá nhân liên quan đên an
+ninh, trật tự tại tô chức, doanh nghiệp trên địa bàn do mình quản lý. Sau khi kiêm
+tra phải có văn bản thông báo kêt quả kiêm tra và xử lý vi phạm cho Bộ Công an.
+
+4. Các hành vi vi phạm được phát hiện trong quá trình kiểm tra phải được xử
+lý theo quy định của pháp luật.
+
+Chương IV
+ĐIEU KHOAN THỊ HANH
+
+Điều 20. Hiệu lực thi hành
+
+Nghị định này có hiệu lực thi hành kể từ ngày 19 tháng 8 năm 2026.
+
+Điều 21. Điều khoản chuyển tiếp
+
+1. Đối với các hợp đồng kinh doanh sản phẩm, dịch vụ an ninh mạng đã được
+ký kêt và có giá trị trước thời điểm Nghị định này có hiệu lực thi hành, doanh
+nghiệp vẫn tiếp tục được thực hiện các nội dung trong hợp đồng.
+
+: 2. Các hồ sơ đề nghị cấp, cấp đổi, bổ sung, cấp lại, gia hạn được Bộ Công an
+tiếp nhận trước ngày 01 tháng 7 năm 2026, nhưng chưa được giải quyết thì thực
+hiện quy trình, thủ tục, điêu kiện theo quy định tại Nghị định này.
+
+Điều 22. Trách nhiệm thi hành
+
+1. Bộ trưởng Bộ Công an đôn đốc, kiểm tra, hướng dẫn việc thực hiện Nghị
+định này.
+
+=== Trang 16 ===
+16 :
+2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các
+tỉnh, thành phô trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này
+3
+Nơi nhận: TM. CHÍNH PHỦ
+- Ban Bí thư Trung ương Đảng; § ^
+- Thủ tướng, các Phó Thủ tướng Chính phủ; “ kg se ANH
+- Các bộ, cơ quan ngang bộ; Z cÒ HN
+- HĐND, UBND các tỉnh, thành phố trực thuộc trung ương (CC Z- 3 c8
+- Văn phòng Trung ương và các Ban của Đảng; Ạ “ZƑ w* ` ©G __
+- Văn phòng Tổng Bí thư; GÍ -:/ WJH _.
+- Văn phòng Chủ tịch nước; = \uii `/É)
+- Hội đồng Dân tộc và các Ủy ban của Quốc hội; G N22 &
+- Văn phòng Quốc hội; S) =- %4 :
+- Tòa án nhân dân tối cao; 5 hấp la Túc
+~ Viện kiểm sát nhân dân tối cao;
+- Kiểm toán nhà nước;
+- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+- Cơ quan trung ương của các tô chức chính trị - xã hội;
+- VPCP: BTCN, các PCN, Trợ lý TTg,
+các Vụ, Cục, Công báo;
+- Lưu: VT, CĐS (2b). 4h
+
+=== Trang 17 ===
+0 Hộ)
+: “?y N \
+„„ đài `. ANH. sa
+MÁU ĐÔN$DENGHFCAP PHÉP, MÁU GIẢY PHÉP VÀ CÁC TÀI LIỆU
+=> — [Keyfheo Nghị định số 332/2026/NĐ-CP
+S.*+ X5Ế 19 tháng 8 năm 2026 của Chính phú)
+Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh mạng
+Mẫu số 03 | Văn bản đề nghị cấp/cấp đổi/cấp lại/gia hạn Giấy phép kinh
+doanh sản phâm, dịch vụ an ninh mạng
+Mẫu số 04 | Văn bản đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm
+an ninh mạng
+Bản khai lý lịch
+Bản kê khai danh sách nhân sự
+Phương án kỹ thuật
+Phương án kinh doanh
+Mẫu số 09 | Báo cáo tình hình thực hiện giấy phép kinh doanh sản phẩm, dịch
+vụ an ninh mạng
+Phiếu tiếp nhận hồ sơ và hẹn trả kết quả
+Phiếu từ chối tiếp nhận giải quyết hồ sơ
+Mẫu số 12 Thông báo từ chối cấp/cấp đổi/cấp lại/gia hạn giấy phép kinh
+doanh sản phẩm, dịch vụ an ninh mạng
+
+=== Trang 18 ===
+_ 2
+Phụ lục I - Mẫu số 01
+C0 nuối CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+.. Độc lập - Tự do - Hạnh phúc
+Số: /GPKD .....; HUẦJ ...... tHẲNg ...... HĂM......
+._ GIẦY PHÉP KINH DOANH
+SẢN PHÁM, DỊCH VỤ AN NINH MẠNG
+(Có giá trị đên hết ngày... /... /... )
+THỦ TRƯỞNG CƠ QUAN (2)
+Căn cứ Luật An ninh mạng ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Đầu tư ngày 11 tháng 12 năm 2025;
+Căn cứ Luật Doanh nghiệp sửa đổi ngày 17 tháng 6 năm 2025;
+Căn cứ Luật Quản lý ngoại thương ngày 12 tháng 6 năm 2017;
+Căn cứ Nghị định số. ....../2026/NĐ-CP ngày... tháng ... năm 2026 của
+Chính phủ quy định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng;
+Căn cứ Nghị định số 02/2025/NĐ-CP ngày 18 tháng 02 năm 2025 của
+Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cầu tô chức của
+Bộ Công an (được sửa đổi, bồ sung bởi Nghị định số 11/2025/NĐ-CP ngày
+01 tháng 7 năm 2025);
+_ Xét hô sơ đề nghị cắp/cáp đồi/cắp lại/gia hạn Giáy phép kinh doanh sản
+phâm, dịch vụ an ninh mạng ngày ... tháng ... năm ... của...... (3);
+Theo đề nghị của..........................-:-::cccceeeeeeeceeeerrrrrree (4)
+QUYÉT ĐỊNH:
+Điều 1. Cho phép................................... 3) được kinh doanh sản phẩm,
+dịch vụ an ninh mạng.
+1. Thông tin doanh nghiệp
+8) Tên giao dịch của doanh nghiệp bằng tiếng Việt hoặc tiếng nước ngoài
+(Hàm )H 8P PAMTEAAIANS nên ố hố ẽ ẽh .ẽasc....
+b) Tên người đại diện theo pháp luật: ...................-¿c c2 22222 c2 na
+c) Giấy chứng nhận đăng ký doanh nghiệp số: ..........do............... cấp ngày
+Di 000.10 200000.1021005 00,10 Ơn 00 0000021095. LỆ 0 0. 772.
+Q).Đ1a:©B† trụ sở chính: ...¿.... co c S66 E0 cv ng 2n góc S0 nsnnseae.
+s8/15i sa BE Tẽ ..... ..ẽốẽ.ẽ.ẽ... . 5.
+
+=== Trang 19 ===
+: 3 |
+: e) Số Fax: Đá mtpTb TTTdvTnlnitaluaiesSxeeiS08p nuii 38155565000 lbuSttivin gaudirfmii ii th
+
+Tớ". ẽố . ...ẽ ẽ......
+
+2. Doanh nghiệp được phép:
+
+ñ mm..." 153...
+
+Điều 2...................................... 3) phải thực hiện đúng các quy định
+tại Nghị định sô sexeee...--/2026/NĐ-CP ngày ... tháng... năm 2026 của quy
+định về hoạt động kinh doanh sản phâm, dịch vụ an ninh mạng.
+
+Điều 3. Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng này có hiệu
+lực kê từ ngày ký và có giá trị đến hết ngày ... tháng ... năm ...; thay thê cho Giây
+phép kinh doanh sản phâm, dịch vụ an ninh mạng. ...... /GPKD ngày ... tháng ...
+năm .... (6).
+
+THỦ TRƯỞNG CƠ QUAN CÓ THÂM QUYÈN
+(Ký và ghi rõ họ tên)
+
+Chủ thích:
+
+(1) Tên cơ quan cấp trên trực tiếp.
+
+(2) Tên cơ quan cập giây chứng nhận.
+
+(3) Tên doanh nghiệp được câp Giây phép.
+
+(4) Thủ trưởng đơn vị trình cấp Giấy phép.
+
+(5) Sản phẩm, dịch vụ an ninh mạng được phép kinh doanh.
+
+(6) Sử dụng trong trường hợp cấp đổi hoặc cấp lại Giấy phép.
+
+=== Trang 20 ===
+` 4
+Phụ lục I- Mẫu số 02
+_ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+`. Độc lập - Tự do - Hạnh phúc
+Số:...../.GPNK, GPXK (3) .....„ NGỀJ ...... thẳng ...... năm ......
+GIÁY PHÉP XUẤT KHẨU, NHẬP KHẨU
+Sản phẩm an ninh mạng
+THỦ TRƯỞNG CƠ QUAN (2)
+Căn cứ Luật An ninh mạng ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Đầu tư ngày 11 tháng 12 năm 2025;
+Căn cứ Luật Doanh nghiệp sửa đổi ngày 17 tháng 6 năm 2025;
+Căn cứ Luật Quản lý ngoại thương ngày 12 tháng 6 năm 2017;
+Căn cứ Nghị định SỐ... --2026NĐ-CP ngày ... tháng ... năm 2026 của Chính phủ quy
+định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng;
+Căn cứ Nghị định số 02/2025/NĐ-CP ngày 18 tháng 02 năm 2025 của
+Chính phủ quy định chức năng, nhiệm vụ, quyên hạn và cơ cấu tô chức của Bộ Công
+an (được sửa đồi, bồ sung bởi Nghị định số 11/2025/NĐ-CP ngày 01 tháng 7 năm 2025);
+Xét hỗ sơ đề nghị cắp Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh mạng ngày ...
+tháng ... năm ... của...... (5);
+Theo đ nghị của.................... c1 2221112121211111121111 xe (6).
+QUYÉT ĐỊNH:
+___ Điều 1. Cho phép....... (5) (Giấy chứng nhận đăng ký doanh nghiệp số............. do...........
+cáp ngày ... tháng ... năm ....) được xuất khâu, nhập khẩu sản phẩm an ninh mạng:
+1. Tên sản phẩm:................... -. ¿1t 11211111 1111111111111 1511 nh se
+27: KCYI THỂ] seoiseessevesestisrsdltelNSgHESG hẲÄỂNG HỆ Ngang GI4880101605888s1<E xe eeireektxetiresixeiieessrsersrsisrsz
+3. Tính năng về an ninh THRNĐ? 2222691670 662 16k v1 11011 s1 111104 0660660609505 4066 960160535/6061/815
+4. Số Dò TT  Ỷnẽ ....ẽ.ẽ..ẽẽẽẽẽẽẽ...
+5. Hãng sản xuất: fÄ€6IES(GG Sa Sổ ma naieiniecllBdhielmnignekietgietitesretgiliroTi gu ïie'ggrgtge t0i0t050500065/5 8 5 sgssaea
+2: ND ThS: vất trrôtssbsdNbasesssxeegeonaendDfbdEittueougtatsg vtgbbmliEsesu165880555.sss sua Öy
+7. Mục đích xuất khẩu, nhập khẩu: 108f0S590BlesUf V0931994169/000041100068N. 861 6.151 saxsessesssdbsEbssds
+8. Đối tượng: SÌnh ti titaisd lon g8/0000001 84906010156/4Ig8080g6sig 040588884104. ssaesesdsasssssesgloaedvdsebDic
+(Trường hợp nhập khẩu nhiều loại sản phẩm thì ban hành danh mục kèm theo Giáy phép)
+' Điều 2. treemrdeeeeeseeeeeeeeeese.-cc... (9) phải thực hiện đúng Các quy định tại Nghị định
+SỐ .............⁄2026/NĐ-CP ngày ...... tháng ...... năm 2026 quy định về hoạt động kinh doanh
+sản phẩm, dịch vụ an ninh mạng và các quy định khác của pháp luật có liên quan.
+Điều 3. Giấy phép xuất khẩu, nhập khâu sản phẩm an ninh mạng này có hiệu lực kể từ
+ngày ký và có giá trị đến hết ngày ......tháng .... năm..../.
+THỦ TRƯỞNG CƠ QUAN
+CÔ THÁM QUYÈN
+(Ký và ghi rõ họ tên)
+
+=== Trang 21 ===
+ề 5
+Chú thích:
+(1) Tên cơ quan cấp trên trực tiếp.
+(2) Tên cơ quan cấp giấy chứng nhận.
+(3) Giấy phép nhập khẩu ghi GPNK, Giấy phép xuất khẩu ghi GPXK.
+(4) Trường hợp nhập khẩu ghi Giấy phép nhập khẩu, trường hợp xuất khẩu ghi Giấy phép xuất khẩu.
+(5) Tên doanh nghiệp được cấp Giấy phép.
+(6) Thủ trưởng đơn vị trình cấp Giấy phép.
+
+=== Trang 22 ===
+: 6
+Phụ lục I - Mẫu số 03
+nhện Sáng ng CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+li v ng vn eo ......„ HgỒJ ...... HẲNG ...... HĂM......
+VĂN BẢN ĐÈ NGHỊ CÁP/CÁP ĐÓUCÁP LẠIU/GIA HẠN GIẦY PHÉP
+KINH DOANH SẢN PHÁM, DỊCH VỤ AN NINH MẠNG (1)
+Kính gửi: Cơ quan có thẩm quyền (3)
+Căn cứ Luật An ninh mạng ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Đầu tư ngày 11 tháng 12 năm 2025;
+Căn cứ Luật Doanh nghiệp sửa đối ngày 17 tháng 6 năm 2025;
+Căn cứ Luật Quản Ìý ngoại thương ngày 12 tháng 6 năm 2017;
+Căn cứ Nghị định số ....../2026/NĐ-CP ngày .. tháng ... năm 2026 của
+Chính phủ quy định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng;
+¬—........ đề nghị cấp/cấp đồi/cấp lại/gia hạn Giấy phép kinh
+doanh sản phâm, dịch vụ an ninh mạng với các nội dung sau:
+Phần 1. Thông tin chung
+1,.Tên doanh nghiỆp: :‹‹: ‹‹:- ác 66661 6264145 046 1à ty Hà Ha Hy 1à H1 gà san «
+__2. Tên giao dịch của doanh nghiệp bằng tiếng Việt hoặc tiếng nước ngoài
+(HS DỘ) cá cnt nón gáy nøy lXA tan S14 G14 15113 TỀN 1 5 Tên gà 04s sã i06 se sửn Và ng e sen v8 xrea
+3. Tên người đại diện theo pháp luật: ........................................----
+4. Giấy chứng nhận đăng ký doanh nghiệp số: .... do..... cấp ngày ... tháng...
+năm...
+5. Địa chỉ trụ sở chính: ............................c.cc c2 2n 2n ng nh nn na
+6. Điện thoại: ....................................7. Số FAX: ............. nu
+1) ở
+9. Loại hình sản phẩm, dịch vụ dự kiến kinh doanh:........................
+10. Phạm vi, đối tượng dự kiến cung cấp sản phẩm, (ÌGH Vi sssssaszeoiin
+Phần 2. Hồ sơ kèm theo (ghi rõ loại và số lượng hồ Sơ)
+Phần 3. Lý do cấp/cấp đỗi/cấp lại/gia hạn
+
+=== Trang 23 ===
+Ý ›
+
+Phần 4. Cam kết
+
+sexkkkksseskssssrxesecccee-c..--.... (2) Xin cam Kết:
+
+1. Chịu trách nhiệm trước pháp luật về tính chính xác và tính hợp pháp của
+
+nội dung trong đơn đê nghị câp/câp đôi/câp lại/gia hạn Giấy phép kinh doanh sản
+phâm, dịch vụ an ninh mạng và các tài liệu kèm theo.
+
+2. Nếu được cấp/cấp đổi/cấp lại/gia hạn Giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng, (tên tô chức, doanh nghiệp) sẽ chập hành nghiêm chỉnh các
+quy định của pháp luật Việt Nam về kinh doanh sản phẩm, dịch vụ an ninh mạng
+và các quy định trong giây phép kinh doanh sản phẩm, dịch vụ an ninh mạng./.
+Nơi nhận: NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+- Như trên, CỦA DOANH NGHIỆP
+(Ký, ghi rõ họ tên, chức danh và đóng dấu)
+
+Chú thích: : ñ ¬.
+
+(1) Trường hợp cấp ghi Văn bản đề nghị cắp, trường hợp cắp đổi ghi Văn bản đề nghị cấp đổi, trường hợp
+cấp lại ghi Văn bản đê nghị cấp lại, trường hợp gia hạn ghỉ Văn bản đề nghị gia hạn.
+
+(2) Tên doanh nghiệp.
+
+(3) Tên cơ quan có thẩm quyền.
+
+=== Trang 24 ===
+: §
+l " . Phụ lục I- Mẫu số 04
+setess(2)sssses CỌNG HÓA XÃ HỌI CHỦ NGHĨA VIỆT NAM
+— Độc lập - Tự do - Hạnh phúc
+Si ý. .....„ ĐÀ ...... tháng ...... HỐM......
+VĂN BẢN ĐÈ NGHỊ CÁP GIÁY PHÉP XUẤT KHẨU, NHẬP KHẨU
+SẢN PHÁM AN NINH MẠNG (1)
+Kính gửi: Cơ quan có thâm quyền (3)
+Căn cứ Luật An ninh mạng ngày 10 tháng 12 năm 2025;
+Căn cứ Luật Đẩu tư ngày 11 tháng 12 năm 2025;
+Căn cứ Luật Doanh nghiệp sửa đổi ngày 17 tháng 6 năm 2025;
+Căn cứ Luật Quản lý ngoại thương ngày 12 tháng 6 năm 2017;
+Căn cứ Nghị định số ...../2026/NĐ-CP ngày .. tháng ... năm 2026 của
+Chính phủ quy định về hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng;
+"..........‹. đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản
+phâm an ninh mạng với các nội dung sau:
+Phần 1. Thông tin chung
+1. Tên doanh nghiỆp: ..............................- c2 22222122221 13113151151 <x2
+2. Tên người đại diện theo pháp luật: ................................-..-.-..--.--
+3. Giấy chứng nhận đăng ký doanh nghiệp số: .... do .... cấp ngày ... tháng...
+TấHH.¿¡: tẠE::sssse
+4. Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng:.....................--
+5. Địa chỉ trụ sở chính: ........................... c0 n 1 SH se.
+6, ĐIỆN KH°ệU am ngang na kieioaooaaoai TL, SỔ NNG s.e.evebeoid sua
+8. Mã số thuẾ: ....................... S1 S1 S SE S S1 ST SE 11151111 cớ
+Phần 2. Sản phẩm nhập khẩu, xuất khấu
+1. Tên sản phẩm:.........................-- - S111 E E111 1 1111111111511 nnnkrườ
+225C HIỆ Hi» seesisee ghen viấy 5S HHS DỐN (GO400 3H 4.06310508050208 nsseastlosedesesgiulxfy
+3. Tính năng về an ninh mạng:.................... ¿+ cv 1121112211122 1 152115551 css:
+s0 0E 7£ ẽẻ hố. ẽẽ hố. kẽ.
+5; s5 TỶ"... ề.éẻ...ẽ.....
+sói sự. KG  0ôốỐố sa CO
+
+=== Trang 25 ===
+9 ñ
+: 7. Mục đích, đối tượng sử dụng sản ° TT IN G6 sẽ"
+
+(Nếu có nhiều sản phẩm thì lập danh mục kèm theo)
+
+Phần 3. Hồ sơ kèm theo (ghi rõ loại và số lượng hồ sơ)
+
+Phần 4. Cam kết
+
+Ea Số%064588seSlelssrisdvcertrofeosai-C2)i X71: CaWfiEết:
+
+1. Chịu trách nhiệm trước pháp luật về tính chính xác và tính hợp pháp của
+nội dung trong đơn đê nghị câp Giây phép xuất khẩu, nhập khẩu sản phẩm an ninh
+mạng và các tài liệu kèm theo.
+
+2. Nếu được cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm an ninh mạng,
+(tên tô chức, doanh nghiệp) sẽ châp hành nghiêm chỉnh các quy định của pháp
+luật Việt Nam vê kinh doanh sản phâm, dịch vụ an ninh mạng và các quy định về
+xuât khâu, nhập khâu sản phẩm an ninh mạng./.
+
+Nơi nhận: NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+X2 0)ảu CỦA DOANH NGHIỆP. ˆ
+_ ni” (Ký, ghi rõ họ tên, chức danh và đóng dấu)
+
+Chú thích: „ Tan xấu
+
+(1) Trường hợp cấp ghi Văn bản đề nghị cắp, trường hợp cấp đổi ghi Văn bản đề nghị cấp đổi, trường hợp
+cấp lại ghỉ Văn bản đê nghị cấp lại, trường hợp gia hạn ghi Văn bản đề nghị gia hạn.
+
+(2) Tên doanh nghiệp.
+
+(3) Tên cơ quan có thẩm quyền.
+
+=== Trang 26 ===
+` 10
+Phụ lục I - Mẫu số 05
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Ảnh Độc lập - Tự do - Hạnh phúc
+(4x6 cm) —
+BẢN KHAI LÝ LỊCH
+I. THÔNG TIN CÁ NHÂN
+1. Họ và tên: ............................................Nam/Nữ:...................
+2. Tên thường dùng:_.................................-.-.c S22 sớ
+3. Sinh ngày:.............tháng.............HĂmM ......................c. c2 cà
+4. Số định danh cá nhân (hoặc Hộ chiếu): ................ ... ¿+22 222222 222552
+Cấp ngày:.........................thắng ...................... HT s02 sessreexssil
+Cơ quan CẤ:......................... - - L c2 2220231111111 1111 1E E11 51111 111111 nr ray
+5. Dân tộc:..................; Tôn giáo:...............; Quốc tịch: ..................
+Ô. QÊ: QUẬNG taeubebok bán tớ tang Lá 10850 E1 0641546 6S ai con se xeiseillSs si Bi 66c.
+7. Nơi đăng ký hộ khẩu thường trú: Sigig'DEINrHic4 tĩãA Si8Si809.E1G Gial tG68/EE.'Š mi dalv oalgi0I len gia gigeie
+8. Chỗ ở hiện nay: ....................... Q11 S H22 111112111 En ng.
+9. Trình độ giáo dục phổ thông: ............. . -¿.c c2 1122222222211 1111522222552
+10. Trình độ chuyên môn: ......................................-.-..-.----c<-<<c<¿
+11. Tên, địa chỉ của cơ sở kinh doanh: ......................................----.-.
+12. Chức danh trong cơ sở kinh doanh: ..........................--..------ << -<<<-
+13. Số điện thoại liên hệ:.......................... ¿+ ¿+2 E22 E 1S nay,
+II. QUAN HỆ GIA ĐÌNH
+(Gâm bố, mẹ, vợ hoặc chồng, con)
+m Năm ainh[Nøi đăng ký bộ[ nuuà
+STT |Họ và tên mẽ clnh _ Quan hệ Nạn MỊ PChủg thường nghiệp
+F cá nhân T|Nam| Nữ|[ trú và chở |, `.
+
+—i ¬ hiện na ĐI NINH
+l7 cu 1 mi EU tNg E2:
+
+4E HANE: NRANREBEEL Eoi2)( KH NHISSOONGDNIEO7”
+
+s TK YNNEEHER. smn ng go em.:
+
+KẺ:, 7.0 NRIRRRNNE-- NINH NEHIENEIS7SEẺ
+
+J7. "........ 5 6 1... TỔ
+
+=== Trang 27 ===
+lãi ả
+: II. QUÁ TRÌNH HỌC TẬP, CÔNG TÁC CỦA BẢN THÂN
+1. Thời gian, nơi học tập, làm việc và nghề nghiệp, chức vụ
+2. Tiền án, tiền sự (nếu có ghi rõ tiền án, tiền sự, tội danh, thời gian, cơ quan
+xử lý)
+Tôi cam đoan những nội dung trong Bản khai lý lịch là đúng. Nếu sai tôi xin
+hoàn toàn chịu trách nhiệm trước pháp luật./.
+.........ó„ OÀJ ... thẳNg ...... HĂM....
+(Người khai ký, ghi rõ họ tên)
+
+=== Trang 28 ===
+: 12
+: Phụ lục I - Mẫu số 06
+(TÊN TỎ CHỨC, CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+DOANH NGHIỆP) Độc lập - Tự do - Hạnh phúc
+.....„ H9ÀJ ...... tHẲNg ...... HỒN ......
+BẢN KÊ KHAI DANH SÁCH NHÂN SỰ
+Tổ chức, doanh nghiỆp: ..........................--cc 2122222211111 1E52231 1111122552
+Họ và tên người đại diện theo pháp luật:.....................-...-.---.-c-- <5:
+Số định danh cá nhân của người đại diện theo pháp luật: .........................
+Địa điểm kinh doanh: ................... Điện thoại liên hệ:........................ -----
+Năm sinh Địa chỉ TẢ:
+¬— thường | Số định | Trình độ | ÌXUM | Cng việc
+STT | Họ và tên _ trú,số | danh cá | chuyên PO E¿š được
+Nam Nữ điện nhân môn kh phân công
+ị thoại bằng
+II |: HE chi] Ì Xe li XE HHEIR 5:1 SRINRRRNHDET XS VNNDNANS NET7SEY 2V lL-
+'#flf|3BRES| “E127 EMĂI HINH ¡⁄.171N NREREBXT BS SAARSINRESEE
+DU {acc CD 7c „v1 | 7 |
+SINH |SGNIEES' igliiH: ng VNPIRBDII l5; i0 TRENNENG PO NI si
+DSP |2 5X No) Xe Khô KRHRHEEE ECT s1) TPHPNENEISISXUNNH NNRGSSEE..
+EBSoil|5-=-se #&c|Ztlii EENNIRNNIRH NI ¡ lIRRRRNESIUING SG
+NHHE EU6f”/51207- HN THINNHEEE HẺ” lời NRURRRHNL- TE-I EU NNDUANEONI,
+Vì mat oou GÀ ... thẳng ... HĂM...
+NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT CỦA
+TỎ CHỨC, DOANH NGHIỆP CAM ĐOAN
+KHAI ĐUNG SỰ THẬT
+(Ký ghi rõ họ tên, đóng dầu giáp lai)
+
+=== Trang 29 ===
+13
+: Phụ lục I - Mẫu số 07
+(TÊN TỎ CHỨC, CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+DOANH NGHIẸP) Độc lập - Tự do - Hạnh phúc
+seo EU) xác HẲNG và cà HỘNH cua
+PHƯƠNG ÁN KỸ THUẬT
+(Kèm theo Đơn đề nghị sô ... ngày... tháng... năm...)
+
+1. Tổng thể hệ thống kỹ thuật:
+
+Mô tả cấu hình, sơ đồ lắp đặt thiết bị, giải pháp kỹ thuật tổng thẻ.
+
+2. Tính năng của hệ thống.
+
+3. Thuyết minh đáp ứng quy chuẩn kỹ thuật, tiêu chuẩn bắt buộc áp dụng về
+sản phâm, dịch vụ an ninh mạng:
+
+Mô tả, chứng minh sự đáp ứng với các quy chuẩn kỹ thuật và tiêu chuẩn bắt
+buộc áp dụng căn cứ vào các đặc tả kỹ thuật của giải pháp sử dụng, các chứng
+chỉ, chứng nhận đáp ứng tiêu chuân của nhà cung câp giải pháp đã thực hiện
+kiêm định và đã được công nhận hoặc chứng nhận của tô chức kiểm định được
+thừa nhận.
+
+Đối với các sản phẩm phần mềm cần mô tả, chứng minh nguồn gốc, có bản quyền
+hay tự phát triên.
+
+4. Phụ lục:
+
+Phụ lục các tài liệu đặc tả thiết bị kỹ thuật hệ thống, các chứng nhận, chứng
+chỉ tuân thủ tiêu chuân đã được cấp.
+
+=== Trang 30 ===
+: 14
+: Phụ lục I- Mẫu số 08
+(TÊN TÓ CHỨC, CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+DOANH NGHITP) Độc lập - Tự do - Hạnh phúc
+.....y VƯẦJ ...... (HÁN ...... HĂM......
+PHƯƠNG ÁN KINH DOANH
+(Kèm theo Đơn đê nghị sô ... ngày... tháng... năm...)
+
+Phần 1. Tổng quan
+
+1. Cơ cấu tổ chức của doanh nghiệp.
+
+2. Tóm tắt hoạt động kinh doanh của doanh nghiệp.
+
+3. Thuyết minh hệ thống trang thiết bị, cơ sở vật chất của doanh nghiệp.
+
+4. Mô tả nhân sự: Số lượng; kinh nghiệm kỹ thuật, kinh doanh trong lĩnh vực đề
+nghị câp Giây phép.
+
+Phần 2. Phạm vi, đối tượng kinh doanh sản phẩm, dịch vụ
+
+1. Loại hình sản phẩm, dịch vụ dự kiến kinh doanh.
+
+2. Quy mô hoạt động kinh doanh sản phẩm, dịch vụ.
+
+3. Đối tượng dự kiến cung cấp sản phẩm, dịch vụ.
+
+4. Kế hoạch triển khai hệ thống thiết bị cung cấp dịch vụ, sản xuất sản phẩm.
+
+Phần 3. Phương án bảo đảm chất lượng sản phẩm, dịch vụ
+
+1. Tiêu chuẩn chất lượng sản phẩm, dịch vụ.
+
+2. Quy chế bảo mật thông tin.
+
+3. Phương án bảo mật thông tin khách hàng (trước, trong và sau khi cung cấp
+dịch vụ).
+
+4. Các tiêu chuẩn bảo đảm chất lượng dịch vụ được áp dụng, phương án
+chứng nhận và công bỗ hợp chuẩn, hợp quy đôi với sản phẩm do doanh nghiệp
+công bô và lưu hành trên thị trường.
+
+5. Thủ tục giải quyết khiếu nại về chất lượng dịch vụ của khách hàng.
+
+=== Trang 31 ===
+: 15
+: : Phụ lục I- Mẫu số 09
+(TÊN DOANH NGHIỆP) CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+_=. Độc lập - Tự do - Hạnh phúc
+SỐ: vòi, sài vả HNGẴY ‹ó cá. thẲNG :i.vvị (HẾM có có
+BÁO CÁO TÌNH HÌNH THỰC HIỆN GIÁY PHÉP
+KINH DOANH SẢN PHÁAM, DỊCH VỤ AN NINH MẠNG
+(Từ tháng... /....... đên tháng... /........)
+Phần 1. Thông tin chung
+1. Tên doanh nghiỆp: ...........................-.- SE si.
+2. Địa chỉ trụ sở chính: ...................................------ c2 s2 sxsy
+1.iÊnKhỌgi poaxssasgsesregannnnsdueo(NDIĐNEI qua hgpnoisa sa i08 G0130 100g
+5. Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng số ... cấp ngày ...
+tháng ... năm ....
+Phần 2. Tình hình triển khai thực hiện Giấy phép
+1. Tóm tắt hoạt động kinh doanh sản phẩm, dịch vụ an ninh mạng của doanh
+HE HIỆD 2a s use2 cosi82x 21151108 n091ispnpennex Vi se bar giisosilbas serg9liexssaroe rerpexieg E0i.sernse
+2. Số lượng, loại sản phẩm an ninh mạng xuất khẩu, nhập khẩu, sản xuất,
+tiệu-thụ.tfGHØ HÃNG: các c0 062 0066126815 S12 tá 2145%666 1350 3512350 trS8/5158060890/6 14608 043S6%
+3. Số lượng khách hàng phân theo loại hình dịch vụ cung cấp trong năm: .....
+4. Tổng doanh thu, lợi nhuận tONĐ TỒN ¿¿:ss¿x6x22556 06: 1650664456 bá 404 v43 06088
+5. Tình hình nhân sự trực tiếp tham gia các hoạt động xuất khẩu, nhập khẩu,
+sẵn xuất, cũng cäp dịch vụ an ninh mẠnE: :::::‹::‹¿-‹‹: các 2666226214 6116604 4164664 0646
+6. Nội dung khác: .............................---cc cà SH SH SH nh vs He
+Phần 3. Cam kết
+(Tên doanh nghiệp) xin cam kết chịu trách nhiệm trước pháp luật về tính
+chính xác của nội dung trong Báo cáo và các tài liệu kèm theo.
+Nơi nhận: NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT
+Móc 20 CỦA DOANH NGHIỆP
+(Ký, ghi rõ họ tên, chức danh và đóng dấu)
+
+=== Trang 32 ===
+s 16
+: Phụ lục I - Mẫu số 10
+sỶI. bênh CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Ti Độc lập - Tự do - Hạnh phúc
+Số: /PTN ss.sasy NEW vú... tHẲNG .í.... HĂN c.ooi
+PHIẾU TIẾP NHẬN HÒ SƠ VÀ HẸN TRẢ KÉT QUÁ
+Mã hồ sơ:......
+Bộ phận Tiếp nhận và Trả kết quả (3): ................... - - ---++cc c2 2c cccsss2
+Tiếp nhận hồ sơ của (4):.............- ¿+ ¿+ 2 2 22222222 23315555555251 1111111112.
+Địa GhỈ:: các váá 6666660406 06x45 KHE IS ÁN 041/65 0064 0% X4'04N4S.S54 406140914 1/64 8640304 66/466
+Số điện thoại: .............................---..EMAÏÏ: ................cc2 c2
+Nội dung yêu cầu giải quyết: ..................--c c2 2211111222212 1 11111111162
+Thành phần hồ sơ nộp gồm:
+Số lượng hồ sơ:.................(bộ)
+Thời gian giải quyết hồ sơ theo quy định là: ...............ngầy
+Thời gian nhận hồ sơ: ... giờ... phút, ngày ... tháng ... năm .....
+Thời gian trả kết quả giải quyết hồ sơ: ... giờ ...,, phút, ngày .. tháng .. năm...
+Đăng ký nhận kết quả tại: ......................... 1S S SE SE S11 re
+Vào Số theo dõi hồ sơ, Quyển SỐ:.................c........ SỐ thứ tự.............
+NGƯỜI NỘP HÒ SƠ NGƯỜI TIẾP NHẬN HÒ SƠ
+(Ký và ghi rõ họ tên) (Ký và ghi rõ họ tên) ‹
+Chữ ký sô của Tô chức Chữ ký số của Người tiếp nhận hồ sơ
+(nếu là biếu mẫu điện tử) (nếu là biểu mẫu điện tử)
+Chú thích:
+(1) Tên cơ quan cấp trên trực tiếp.
+(2) Tên cơ quan cấp giấy chứng nhận.
+(3) Tên cơ quan tiếp nhận.
+(4) Tên của người nộp hồ sơ và ghi rõ là nộp hồ sơ cho tổ chức, doanh nghiệp nào.
+
+=== Trang 33 ===
+§ 17
+l Phụ lục I- Mẫu số 11
+
+_ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+SN D2 6i Độc lập - Tự do - Hạnh phúc
+
+Số: /PB ....., HNØÀJ ...... tHẲNG ...... HỐM......
+
+PHIẾU TỪ CHÓI TIẾP NHẬN GIẢI QUYẾT HỖ SƠ
+HOẶC BÓ SUNG HO SƠ
+Mã hồ sơ:......
+Bộ phận Tiếp nhận và Trả kết quả (1): ..............-- ---.--¿¿:++++55ss‡cc+sss2
+Tiếp nhận hỒ sơ của (2):........  - - -. c c1 111111 1E SE SE SE15155555555511 111111 rez
+1H CHỦ ly 6y L0 cey G2 0xe 62x gÁs6ásc03 bạais le Naieavgesuk b0 9s683I06400630206% 00960
+Số điện thoại: ..................................BHAÏÏ:................. c2
+Nội dung yêu cầu giải quyết: ................. 2222222222251
+Qua xem xét, Bộ phận Tiếp nhận và Trả kết quả thông báo không tiếp nhận,
+giải quyêt hô sơ này với lý do cụ thê như sau:
+Xin thông báo cho Ông, Bà được biết và thực hiện./.
+NGƯỜI NỘP HÒ SƠ NGƯỜI TIẾP NHẬN HÒ SƠ
+(Ký và ghi rõ họ tên) (Ký và ghi rõ họ tên)
+
+Chú thích:
+(1) Tên cơ quan tiếp nhận.
+(2) Tên của người nộp hồ sơ và ghi rõ là nộp hồ sơ cho tổ chức, doanh nghiệp nào.
+
+=== Trang 34 ===
+: 18
+đc _ Phụ lụcI- Mẫu số 12
+CỘNG HÒA XÃ HỌI CHỦ NGHĨA VIỆT NAM
+T4 an N Độc lập - Tự do - Hạnh phúc
+Số: /TB ....., NĐÀJ ...... thẳng ...... HĂM......
+THÔNG BÁO
+Qua xem xét hồ sơ đề nghị cáp/cấp đổi/cấp lại/gia hạn (3) Giấy phép kinh
+doanh sản phâm, dịch vụ an ninh mạng ngày ... tháng... năm .... của
+...(2).... từ chối cáp/cáp đồi/cáp lại/gia hạn Giấy phép kinh doanh sản phẩm,
+dịch vụ an ninh mạng với lý do cụ thê như sau:
+Xin trao đổi cho ...(4)... được biết.
+THỦ TRƯỞNG CƠ QUAN
+CO THAM QUYEN
+(Ký và ghi rõ họ tên)
+Chủ thích:
+(1) Tên cơ quan cắp trên trực tiếp.
+(2) Tên cơ quan cấp giấy chứng nhận.
+.. 3) Trường hợp cấp ghi hồ sơ đề nghị cắp, trường hợp cấp lại ghi hồ sơ đề nghị cắp lại, trường hợp sửa
+đôi ghỉ hồ sơ đề nghị sửa đôi, trường hợp bổ sung ghi hỗ sơ đề nghị bổ sung.
+(4) Tên doanh nghiệp đề nghị cấp/cấp đổi/ cấp lại/gia hạn Giấy phép.
+
+=== Trang 35 ===
+Xe À) Phụ lục H
+DÀNHẦM XS ẤN PHÁM AN NINH MẠNG XUẤT KHẢU, NHẬP KHẨU THEO GIÁY PHÉP
+bIÁ *:Ề lẺ shị định số 332/2026/NĐ-CP ngày 19 tháng 8 năm 2026 của Chính phủ)
+[| x27 PC HEAU| “MšHS Mô tả hàng hóa
+à#fða ninh mạng
+bit”) Sản phẩm an ninh mạng cho thiết bị đầu cuối
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyên dữ liệu lên các phương tiện truyên dữ liệu dưới dạng mã hóa và máy
+xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.30.90 : : Ftidff ii nã đc  vIy DẺ Y0
+1 trọng lượng không quá 10 kg, gôm ít nhật một đơn vị xử lý đữ liệu
+8471:4120 - Í trung tâm, một bàn phím và một màn hình.
+84714920 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+¬ - không kêt hợp với nhau.
+____ | Chồng tân công, xâm - Loại khác, ở dạng hệ thống.
+Bảo vệ máy tính cá | nhập; giám sát an ninh - h R -
+' nhân/máy chủ mạng; kiểm tra, đánh Thiệt bị khác đê truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+giá an ninh mạng kê cả các thiệt bị viên thông nôi mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối, cầu nối, bộ
+định tuyên và các thiêt bị tương tự khác được thiết kế để chỉ kết nối
+8517.62.43 HỆU LOẠI đu) l9 Pin) cọ: R h Ề s. SA R ›
+2 với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+8517-62-42 Í thụ, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiệt bị chuyên mạch và thiết bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiết bị chuyên mạch và thiết
+bị định tuyên.
+
+=== Trang 36 ===
+2
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyền dữ liệu lên các phương tiện truyền dữ liệu đưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+8471.30.00 |~ Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+„ trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+8471.41.20 Í trung tâm, một bàn phím và mộtđiàn hình.
+8471.49.20 |_ Loại khác của hàng hóa chứa trong cùng một vô có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+¬... không kết hợp với nhau.
+Bảo vệ thiết bị ái | Chồng tân công, xâm - Loại khác, ở dạng hệ thống.
+2 đểng - ' tMGble| PES66700561Aãn51nh 1...
+: mạng: kiểm tra, đánh Thiệt bị khác đê truyên hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+SEPMTUY) giá an ninh mạng kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+8517.62.43 | đỉnh tuyến và các thiết bị tương tự khác được thiết kế để chỉ kết nói
+8517.62.49 với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+gi thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến. - Loại khác
+của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh
+hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết bị định
+tuyến.
+_H |sammmsmupmmB |
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+Sản phẩm kiểm soát 8471.30.90 truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và máy
+3 truy cập mạng|Giám sát an ninh 8471.41.90 xử lý những đữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+(Network  Access | mạng sả? - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+Control) 8471.49.90 trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+trung tâm, một bàn phím và một màn hình.
+
+=== Trang 37 ===
+3
+
+- Loại khác của hàng hóa chứa trong cùng một vỏ có { nhật một đơn
+
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+
+không kết hợp với nhau.
+
+- Loại khác, ở dạng hệ thống.
+
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+
+kê cả các thiệt bị viên thông nôi mạng hữu tuyến hoặc không dây (như
+
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối, cầu nối, bộ
+
+định tuyên và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+8517.62.43 c 7Ỷp no HA n BI ¿ ha P ề
+
+240 với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+
+8S17.62-2-Í thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc đạng dữ liệu
+
+khác, kê cả thiệt bị chuyên mạch và thiết bị định tuyến.
+
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiết bị chuyển mạch và thiết
+
+bị định tuyên.
+
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+
+truyền dữ liệu lên các phương tiện truyện đữ liệu dưới dạng mã hóa và
+
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.30.90 h Ẹ A3. LÊ DI si Họ Hợi HE TIA
+
+trọng lượng không quá 10 kg, gôm ít nhất một đơn vị xử lý dữ liệu
+
+Tường lửa bảo vệ| 8471.412) _ | trung tâm, một bàn phím và một màn hình.
+
+4 |IỚP mạng Chông tân công, xâm| 4714220 |_ Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+(Network-base nhập vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+Firewall) không kết hợp với nhau.
+
+- Loại khác, ở dạng hệ thống.
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc đữ liệu khác,
+8517.62.43 SN: On Air tee,ippir xế ” TY ND E R
+24 kê cả các thiệt bị viên thông nôi mạng hữu tuyến hoặc không dây (như
+8517.62.49 loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+
+=== Trang 38 ===
+4
+- Bộ điêu khiên và bộ thích ứng (adaptor), kê cả công nôi, câu nôi, bộ
+định tuyến và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý đữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết
+bị định tuyến.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyền đữ liệu lên các phương tiện truyền đữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác
+gồm:
+8471.30.90 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.41.90 | trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+8471.49.90 trung tâm, một bàn phím và một màn hình.
+Sản phẩm phát hiện - Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+và ngăn chặn xâm ` n vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kêt hợp hoặc
+s |nhập - Intrusion k hoc An gu Jn không kết hợp với nhau.
+Prevention/ 0L 102/308202gES06) - Loại khác, ở dạng hệ thống.
+Detecion System bu š R h 3
+(PS/DS) Thiệt bị khác đề truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viên thông nôi mạng hữu tuyên hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+8517.6243. Í_ nộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+8517.62.49 | định tuyến và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng đữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+
+=== Trang 39 ===
+5
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết
+bị định tuyến.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyền dữ liệu lên các phương tiện truyền đữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+84713090 |” Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+8471.41.20 trung tâm, một bàn phím và một màn hình.
+84714920 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+Sản phẩm chống không kêt hợp với nhau. b
+tấn công từ chối | Chống tấn công, xâm - Loại khác, ở dạng hệ thông.
+dịch vụ (DDoS | nhập Thiệt bị khác đê truyên hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+Prevention) kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+85176243 | đỉnh tuyến và các thiết bị tương tự khác được thiết kế để chỉ kết nói
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+83176242 _Í trụ, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng đữ liệu
+khác, kế cả thiết bị chuyển mạch và thiết bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết
+bị định tuyến.
+Sản phẩm an toàn Chống tấn công, xâm 8471.30.90 Máy xử lý dữ liệu tự động và Các khối chức năng của chúng: máy truyền
+1 mạng Internet kết | nhập; giám sát an ninh 8471.41.90 đữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và máy xử lý
+nối vạn vật (IoT | mạng: kiểm tra, đánh tận những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+Securify) giá an ninh mạng 8471.49.20
+
+=== Trang 40 ===
+6
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+trung tâm, một bàn phím và một màn hình.
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kêt hợp hoặc
+không kêt hợp với nhau.
+- Loại khác, ở dạng hệ thống.
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viên thông nôi mạng hữu tuyên hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nói, cầu nói, bộ
+định tuyên và các thiệt bị tương tự khác được thiệt kê đê chỉ kết nôi
+8517.62.43 St 872 2T 1EA ầ A 2 2 0x ; „
+8517.62.49 với máy Xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+Tí thu, đôi và truyện hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiệt bị chuyên mạch và thiệt bị định tuyên.
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiệt bị chuyên mạch và thiệt
+bị định tuyên.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyền dữ liệu lên các phương tiện truyện dữ liệu dưới dạng mã hóa và máy
+xử lý những dữ liệu này, chưa được chi tiệt hay ghi ở nơi khác gôm:
+; - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+2 â ản lý 8471.30.90 : Ð eu tự dệ ộ
+SP cá SÁU D mốt an ninh 347141 ag_ | trong lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+th tin ST) Đ mạng „: trung tâm, một bàn phím và một màn hình.
+ông tỉ Ễ
+s 84714290 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhât một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kêt hợp hoặc
+không kêt hợp với nhau.
+- Loại khác, ở dạng hệ thống.
+
+=== Trang 41 ===
+7
+Thiết bị khác đẻ truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kế cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+851762443 | đỉnh tuyến và các thiết bị tương tự khác được thiết kế đề chỉ kết nối
+Dếut với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+8517-62-42 _ | thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết
+bị định tuyến.
+Máy xử lý dữ liệu tự động và các khôi chức năng của chúng: máy
+truyền đữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+8471.30.00 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+trọng lượng không quá 10 kg, gôm ít nhất một đơn vị xử lý dữ liệu
+8471.41.90 - tinh Ei0iiOior si
+trung tâm, một bàn phím và một màn hình.
+84714290 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+SỐ xẻ š : „ : vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+xo xin Chông tân công, xâm không kết hợp với nhau.
+
+thông dn đa dụng | "HÊD: giám sát an ninh - Loại khác, ở dạng hệ thống.
+
+(UTM) An Thiết bị khác đẻ truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viễn thông nôi mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+
+8517.62.43. | - Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+
+8517.62.49 | định tuyến và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+
+=== Trang 42 ===
+§
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiết bị chuyên mạch và thiết
+bị định tuyên.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyên dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gôm:
+
+8471.30.00 |~ Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+
+847 b , T 90 trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+
+ch trung tâm, một bàn phím và một màn hình.
+
+9471.49.90 - |. Loại khác của hàng hóa chứa trong cùng một vỏ có í nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kêt hợp hoặc
+không kêt hợp với nhau.
+
+Sản phẩm giám sát ĐC: mới sh: TẠnh - Loại khác, ở dạng hệ thống.
+ST... Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+Monitoring) kê cả các thiệt bị viễn thông nôi mạng hữu tuyên hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối, cầu nối, bộ
+
+8517.62.43 định tuyên và các thiệt bị tương tự khác được thiệt kê đê chỉ kết nỗi
+
+851.62, 49 với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+
+lên: thu, đôi và truyền hoặc tái †ạo âm thanh, hình ảnh hoặc dạng dữ liệu
+
+khác, kê cả thiệt bị chuyên mạch và thiết bị định tuyển.
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiệt bị chuyền mạch và thiết
+
+bị định tuyên.
+Mang xiếng jấb Chếng tấn công xâm| 847130:90 Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+1 (VPN) văn nh | h8 trên đưển 8471.41.90 truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+tien 2P vi RE va § Hiện, máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác
+8 1 y §471.49.90 gồm:
+
+=== Trang 43 ===
+9
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+trọng lượng không quá 10 kg, gôm ít nhất một đơn vị xử lý dữ liệu
+trung tâm, một bàn phím và một màn hình.
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kết hợp hoặc
+không kêt hợp với nhau.
+- Loại khác, ở dạng hệ thống.
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viên thông nôi mạng hữu tuyên hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nói, cầu nối, bộ
+định tuyên và các thiệt bị tương tự khác được thiết kế để chỉ kết nối
+8517.62.43 “SON -dùiei0R-0XST sen s R & mm ề Ệ
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+8517-62-42 tu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiệt bị chuyên mạch và thiệt bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiệt bị chuyển mạch và thiết
+bị định tuyên.
+Sản phẩm an ninh mạng lớp ứng dụng
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyên dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+Tưê H „ máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+ae web (Web | Chống tấn côns xam|_ 8471⁄30.90 Í_T oại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+dụng web (Web | Chông tân công, xâm „ R PT NET EU RE Ghi can
+12 AosllogBon nhâ 8471.41.90 | trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+Kr Q wall) MP §471.49.90_ | trung tâm, một bàn phím và một màn hình. .
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhât một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kết hợp hoặc
+không kêt hợp với nhau.
+
+=== Trang 44 ===
+10
+L——— T-aiesdmgiiig ————————————¬
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+85176243 | BỘ điều khiển và bộ thích ứng (adaptor), kể cả công nối, cầu nối, bộ
+định tuyên và các thiệt bị tương tự khác được thiệt kê đê chỉ kết nôi
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kế cả thiết bị chuyển mạch và thiết bị định tuyến.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyền đữ liệu lên các phương tiện truyền dữ liệu đưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác
+gồm:
+8471.30.90 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.41.90 | trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+8471.490 | trung tâm, một bàn phím và một màn hình. ¡
+: ... - Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhât một đơn
+Sản phâm bảo vệ m - : vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+l3 toàn, an ninh cho hệ | Chông tân công, xâm không kết hợp với nhau.
+Tông tụ cầm TÔI BHúP - Loại khác, ở dạng hệ thống
+(Email Security) _ —— = 3 :
+Thiêt bị khác đề truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+kế cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không đây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+85176243 |~ Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+định tuyên và các thiệt bị tương tự khác được thiệt kê đê chỉ kết nôi
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng đữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+
+=== Trang 45 ===
+HÌi
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác
+gồm:
+8471.30.90. | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.41.90 | trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+8471.49.00 | trung tâm, một bàn phím và một màn hình.
+B g ầ Như, n - Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+Hệ thông kiêm| Chông tân công, xâm vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+14 soát/ giám sát/đánh nhập; giám sát an ninh không kết hợp với nhau.
+giá an toàn, an ninh | mạng; kiêm tra, đánh -iodf khác. dang Hề thế
+Ẹ n ã oại khác, ở dạng hệ thông.
+ứng dụng web giá an ninh mạng : : _ :
+Thiết bị khác đề truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không đây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+8517.62.43 _ | - Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối. cầu nối, bộ
+định tuyên và các thiết bị tương tự khác được thiệt kê đê chỉ kêt nôi
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những đữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+Sản phẩm kiểm tra, | Giám sát an ninh| 847130.90 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+15 | rà soát tìm lỗ hổng | mạng; kiểm tra, đánh| 8471.41.90 | trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+mắt an ninh mạng | giá an ninh mạng 8471.49.00 | trung tâm, một bàn phím và một màn hình.
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+không kết hợp với nhau.
+
+=== Trang 46 ===
+12
+Hư - Loại khác, ở dạng hệ thống.
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+8517.62.43 | - Bộ điều khiển và bộ thích ứng (adaptor), kế cả cổng nói, cầu nói, bộ
+Mi định tuyên và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đôi và truyện hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiết bị chuyển mạch và thiết bị định tuyên.
+Sản phẩm bảo vệ dữ liệu
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyên dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gôm:
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách †ay, có
+8471.30.90 Ỷ 8 Xi fOirrv li “3 Jự di Tie 50M
+8471.41.90 trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+TP trung tâm, một bàn phím và một màn hình.
+ĐHUPLEN 1. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+Sản phẩm bảo đảm TS) BỀ Ệ vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+lẹ | #toàn,anninhcho| gạo cố n công, xâm không kết hợp với nhau. `
+hệ thông cơ sở dữ xin T Sinh Hô, - Loại khác, ở dạng hệ thông.
+liệu ỉ Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+85176243 | Bô điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+Hàm định tuyên và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+VỚI máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng đữ liệu
+khác, kê cả thiết bị chuyển mạch và thiết bị định tuyên.
+
+=== Trang 47 ===
+13
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyên dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác
+gôm:
+8471.30.90 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.41.90 | trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý đữ liệu
+8471.49.90 trung tâm, một bàn phím và một màn hình.
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+Sản phẩm an toàn, | Chống tấn công, xâm vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+17 | an ninh dữ liệu lưu | nhập; giám sát an ninh không kết hợp với nhau.
+trữ mạng - Loại khác, ở dạng hệ thông.
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viên thông nôi mạng hữu tuyên hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+8517.62.43 | - Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nói, cầu nối, bộ
+ˆ. định tuyên và các thiệt bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiêt bị chuyên mạch và thiết bị định tuyến.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyên đữ liệu lên các phương tiện truyên dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+Sản phẩm chống | Chống tấn công, xâm| 8471.30.90 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+l§ | thât thoát dữ liệu | nhập; giám sát an ninh| 8471.41.90 | trọng lượng không quá 10 kg, gồm ít nhất một đơn vị xử lý dữ liệu
+(DLP) mạng 8471.49.00 | trung tâm, một bàn phím và một màn hình.
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kết hợp hoặc
+không kêt hợp với nhau.
+
+=== Trang 48 ===
+14
+| |- Loại khác, ở dạng hệ thống.
+Thiết bị khác đề truyền hoặc nhận tiếng, hình ảnh hoặc đữ liệu khác,
+kế cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+8517,62.43 | - Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối. cầu nói, bộ
+Tế) định tuyên và các thiết bị tương tự khác được thiết kê đề chỉ kết nôi
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đôi và truyên hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiệt bị chuyên mạch và thiệt bị định tuyên.
+Sản phẩm loại khác
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chỉ tiệt hay ghi ở nơi khác
+gôm:
+8471.30.90 | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.41.90 | trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+trung tâm, một bàn phím và một màn hình.
+Giải pháp thu thập 8471.49.90 na ha. sa
+Ầ : - Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhât một đơn
+thông tin nguy cơ, | _., : : Ấn GÌ NU, ` h Phê HEx 8a lo đáy Huế #
+_ ; Giám sát an ninh vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kêt hợp hoặc
+19_ | đe dọa thông minh q h HN
+mạng không kêt hợp với nhau.
+Tư on - Loại khác, ở dạng hệ thống
+Intelligence) - ¬ : _ :
+Thiệt bị khác đề truyên hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viên thông nôi mạng hữu tuyên hoặc không dây (như
+8517.62.43 loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+8517,62.4o_ | - Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối. cầu nói, bộ
+. định tuyên và các thiết bị tương tự khác được thiết kê đề chỉ kết nôi
+VỚI máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đôi và truyên hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+
+=== Trang 49 ===
+15
+khác, kê cả thiệt bị chuyên mạch và thiết bị định tuyên. - Loại khác
+của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc
+dạng dữ liệu khác, kê cả thiệt bị chuyển mạch và thiết bị định tuyên.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng: máy
+truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+- Loại khác của hàng hóa Máy xử lý đữ liệu tự động loại xách tay, có
+8471.30.90 ân ẳ E902 Ốc TA DỊP YENME: ễ
+471419 trọng lượng không quá 10 kg, gôm ít nhật một đơn vị xử lý đữ liệu
+8471.41.90 | trụng tâm, một bàn phím và một màn hình.
+84714290 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+ẽ HN
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+không kết hợp với nhau.
+CS AUSES leÐi [T2 - Loại khác, ở dạng hệ thống.
+20 Đà " S866 089 : Giám sát an ninh — xe Sẽ — : — h
+an ninh mạng tập mạng Thiết bị khác đê truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác,
+trung kê cả các thiệt bị viễn thông nỗi mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+định tuyên và các thiệt bị tương tự khác được thiết kế để chỉ kết nối
+§517.62.43 boE8022 R0 027 0 PEK: - ñ : mọi TH, : 3
+240 với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+8SI1⁄62'49 ˆ Í thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiệt bị chuyên mạch và thiết bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng đữ liệu khác, kê cả thiết bị chuyển mạch và thiết
+bị định tuyên.
+Giải pháp kiểm tra, | „..: g r 8471.30.90 Nho AN BỘ N _ liêu c động ng Sai : vs ty ước Thông: TS N
+: Ra + | Kiểm tra, đánh giá an truyên dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+21 |đánh giá an ninh| ` 8471.41.90 EPdEiWERSriies ø Triển Ã TÊN Tà an 77
+ninh mạng máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác
+mạng 8471.49.90 gồm:
+
+=== Trang 50 ===
+16
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+trung tâm, một bàn phím và một màn hình.
+- Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kết hợp hoặc
+không kêt hợp với nhau.
+- Loại khác, ở dạng hệ thống.
+Thiết bị khác đề truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kê cả các thiệt bị viên thông nôi mạng hữu tuyên hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả công nối, cầu nối, bộ
+định tuyên và các thiệt bị tương tự khác được thiệt kê đê chỉ kêt nôi
+
+8517.62.43 050 l0n9/ UG)/E00T200E S0 š Â ễ Bờ vần h h
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+
+8517:6242 - Í thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiệt bị chuyên mạch và thiệt bị định tuyên.
+
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc đạng đữ liệu khác, kê cả thiệt bị chuyên mạch và thiệt
+bị định tuyên.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyên dữ liệu lên các phương tiện truyện dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chỉ tiệt hay ghi ở nơi khác gôm:
+- Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+: l 8471.30.90 ấu P F9 in 0N iEni sân
+22 Giải pháp điêu tra | Kiểm tra, đánh giá an 8471.41.90 trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+và xử lý sự cố ninh mạng TÊN) trung tâm, một bàn phím và một màn hình.
+
+847142990 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuât, kêt hợp hoặc
+không kêt hợp với nhau.
+
+- Loại khác, ở dạng hệ thống.
+
+=== Trang 51 ===
+T7
+Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+- Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+851762.43 | đỉnh tuyến và các thiết bị tương tự khác được thiết kế đẻ chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+8517-62-42 _ Í thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kế cả thiết bị chuyển mạch và thiết bị định tuyến.
+- Loại khác của hàng hóa Máy thu, đổi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết
+bị định tuyến.
+Máy xử lý dữ liệu tự động và các khôi chức năng của chúng; máy
+truyền dữ liệu lên các phương tiện truyền đữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gồm:
+8471.30.00. | - Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+8471.41.90 trọng lượng không quá 10 kg, gôm ít nhất một đơn vị xử lý đữ liệu
+in" trung tâm, một bàn phím và một màn hình.
+84714990 |. Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+Sản phẩm an ninh Chống tấn công, xâm Mi xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+2a | mạng cho hệ thống | nhập; giám sát an ninh không kết hợp với nhau.
+điêu khiển công | mạng: kiểm tra, đánh z Loại khác, ở dạng hệ thông. :
+nghiệp giá an ninh mạng Thiết bị khác đề truyền hoặc nhận tiêng, hình ảnh hoặc đữ liệu khác,
+kê cả các thiết bị viên thông nôi mạng hữu tuyến hoặc không dây (như
+loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gồm:
+8517.62.43. | - Bộ điều khiển và bộ thích ứng (adaptor), kể cả cổng nối, cầu nối, bộ
+8517.62.49 | định tuyến và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng đữ liệu
+khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến.
+
+=== Trang 52 ===
+18
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiệt bị chuyên mạch và thiết
+bị định tuyên.
+Thiết bị ghi hoặc tái tạo video, có hoặc không gắn bộ phận thu tín hiệu video:
+8521.90.99 Loai khác
+Thiết bị phát dùng cho phát thanh sóng vô tuyến hoặc truyền hình, có
+: # nh hoặc không găn với thit bị thu hoặc ghi hoặc tái tạo âm thanh; camera
+Sản phẩm bí THẤI | „ : truyền hình, camera kỹ thuật số và camera ghi hình ảnh
+thu thập thông tin;| Giám sát an ninh| 8525.60.00 "` ⁄4....
+24 : 1 ễ - Thiêt bị phát có găn với thiết bị thu;
+Sản phâm pháp y| mạng §525.81.90 c0 bạn LỆ Tóc Ai lẽ ¬¬
+số. điều ra số - Loại khác của hàng hóa Camera truyền hình, camera kỹ thuật sô và
+: 8525.82.90 3 hình ảnh-
+camera ghi hình ảnh;
+8525.8990 |. Loại khác, được làm cứng bức xạ hoặc chịu bức xạ;
+- Loại khác, loại nhìn ban đêm;
+- Loại khác.
+Máy xử lý dữ liệu tự động và các khối chức năng của chúng; máy
+truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và
+máy xử lý những dữ liệu này, chưa được chi tiết hay ghi ở nơi khác gôm:
+Ề "" : 847123090 |~ Loại khác của hàng hóa Máy xử lý dữ liệu tự động loại xách tay, có
+Chông tân công, xâm 847 ' 3Í 90 trọng lượng không quá 10 kg, gôm ít nhât một đơn vị xử lý dữ liệu
+nhập; giám sát an ninh Hiệp trung tâm, một bàn phím và một màn hình.
+25 |Sảnphẩmkhác | Hãng: HÊ) h Nên 8471.42.20 ˆ_Í_ Loại khác của hàng hóa chứa trong cùng một vỏ có ít nhất một đơn
+SN LẠ tr 2n b2 sai vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc
+SP thông tin mạng; chê không kết hợp với nhau.
+PP Hộ 1 0ng tạng - Loại khác, ở dạng hệ thống.
+851762.43 | Thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác,
+8 14. 69:49 kê cả các thiệt bị viễn thông nôi mạng hữu tuyên hoặc không dây (như
+317.62. loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) gôm:
+5 E
+
+=== Trang 53 ===
+19
+
+- Bộ điêu khiên và bộ thích ứng (adaptor), kê cả công nôi, câu nội, bộ
+định tuyên và các thiết bị tương tự khác được thiết kế để chỉ kết nối
+với máy xử lý dữ liệu tự động thuộc nhóm 84.71 của hàng hóa Máy
+thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu
+khác, kê cả thiêt bị chuyên mạch và thiết bị định tuyến.
+
+- Loại khác của hàng hóa Máy thu, đôi và truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu khác, kê cả thiết bị chuyển mạch và thiết
+bị định tuyên.
+
