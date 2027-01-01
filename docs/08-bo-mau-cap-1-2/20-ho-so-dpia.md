@@ -1,6 +1,6 @@
 # 20 — Hồ sơ đánh giá tác động xử lý dữ liệu cá nhân (Mẫu số 02a, Mẫu số 10 NĐ 356)
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ2.7–2.10, Đ17.1, Đ21, Đ22, Đ38, Đ39.2; NĐ 356/2025/NĐ-CP Đ3, Đ4, Đ14.2.d, Đ19, Đ20, Đ41, Đ42, Phụ lục Mẫu số 02a, Mẫu số 03a, Mẫu số 10; NQ 22/2026/NQ-CP Đ4.1, Đ6, Phụ lục I.7 mục B.II–B.III; NĐ 330/2026/NĐ-CP Đ7.1, Đ55; NĐ 80/2021/NĐ-CP Đ5 · **Đối chiếu văn bản gốc:** 29/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 91/2025/QH15 Đ2.7–2.10, Đ17.1, Đ21, Đ22, Đ38, Đ39.2; NĐ 356/2025/NĐ-CP Đ3, Đ4, Đ14.2.d, Đ19, Đ20, Đ41, Đ42, Phụ lục Mẫu số 02a, Mẫu số 03a, Mẫu số 10; NĐ 392/2026/NĐ-CP Đ42–Đ49; NQ 22/2026/NQ-CP Đ4.1, Đ6, Phụ lục I.7 mục B.II–B.III; NĐ 330/2026/NĐ-CP Đ7.1, Đ55; NĐ 80/2021/NĐ-CP Đ5 · **Đối chiếu văn bản gốc:** 29/09/2026; mục 2, 3 (NĐ 392) 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 ## Hướng dẫn sử dụng
 
@@ -28,7 +28,7 @@
 
 **Người soạn:** bộ phận, nhân sự BVDLCN "thực hiện lập hồ sơ đánh giá tác động xử lý dữ liệu cá nhân" (NĐ 356 Đ14.1.d, Đ14.2.d) — xem [18 QĐ chỉ định](18-qd-chi-dinh-nhan-su-bvdlcn.md); bộ phận vận hành CNTT, an ninh mạng, nhân sự cung cấp số liệu. Người đại diện theo pháp luật ký Mẫu 02a.
 
-### 2. Thời hạn, nơi nộp, kết quả (đã đối chiếu NQ 22)
+### 2. Thời hạn, nơi nộp, kết quả (theo NĐ 356 đã sửa bởi NĐ 392/2026, hiệu lực 15/11/2026)
 
 | Nội dung | Quy định | Căn cứ |
 |---|---|---|
@@ -37,12 +37,12 @@
 | Hạn gửi | **60 ngày** kể từ ngày đầu tiên xử lý DLCN (Luật: "ngày đầu tiên xử lý"; NĐ: "ngày tiến hành xử lý") | Luật 91 Đ21.1; NĐ 356 Đ19.4 |
 | Hoạt động xử lý có **từ trước 01/01/2026** (ngày Luật 91 và NĐ 356 có hiệu lực) | Luật 91 Đ39.2 chỉ cho tiếp tục dùng hồ sơ **đã được cơ quan chuyên trách tiếp nhận** theo NĐ 13/2023 trước 01/01/2026 (cập nhật sau đó theo Luật 91). Không có quy định cách tính 60 ngày cho hoạt động đang diễn ra mà chưa có hồ sơ; NĐ 356 Đ42 không có điều khoản chuyển tiếp. Cách hiểu thận trọng: tính từ 01/01/2026 → hạn đã qua (01/3/2026) → lập, nộp **ngay**, ghi nhận là biện pháp khắc phục **[CẦN ĐỐI CHIẾU]** | Luật 91 Đ38.1, Đ39.2; NĐ 356 Đ42.1 |
 | DN nhỏ **vừa mất miễn trừ** (vd đạt 100.000 chủ thể, bắt đầu lưu dữ liệu nhạy cảm) | Mốc tính 60 ngày chưa được quy định rõ; cách hiểu thận trọng: từ ngày phát sinh sự kiện làm mất miễn trừ **[CẦN ĐỐI CHIẾU]** | NĐ 356 Đ41 ("kể từ thời điểm có quy mô đạt…") |
-| Nơi nộp **theo NQ 22** (hiệu lực 29/4/2026 – hết 01/3/2027) | Nộp **01 bản chính** hồ sơ đầy đủ **qua Cổng Dịch vụ công quốc gia**, trực tiếp hoặc qua bưu chính **về Bộ Công an**, kèm Mẫu số 02a; Bộ Công an tiếp nhận, phân loại, **chuyển Công an tỉnh, thành phố** xử lý theo địa bàn, quy mô, lĩnh vực. Trong thời gian hiệu lực, thủ tục của NQ 22 được áp dụng khi khác văn bản khác | NQ 22 Phụ lục I.7 mục B.II; Đ6.1–6.2 |
-| Nơi nộp theo NĐ 356 (gốc) | "Cơ quan chuyên trách bảo vệ dữ liệu cá nhân" (đơn vị thuộc Bộ Công an), trực tuyến, trực tiếp, bưu chính. NĐ 330 Đ55.1.b ghi cơ quan nhận là Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an). Dòng "Kính gửi" của Mẫu 02a giữ nguyên | NĐ 356 Đ19.4, Đ39.1; NĐ 330 Đ55.1.b |
-| Kết quả | Đánh giá, trả kết quả **đạt / không đạt trong 15 ngày**; hồ sơ chưa đầy đủ, đúng → **hoàn thiện trong 30 ngày** | NĐ 356 Đ19.5–19.6; NQ 22 Phụ lục I.7 mục B.II |
-| Sau 01/3/2027 | NQ 22 hết hiệu lực; Bộ Công an phải trình, ban hành văn bản thay thế có hiệu lực trước 01/3/2027 → kiểm tra lại thủ tục **[CẦN ĐỐI CHIẾU]** | NQ 22 Đ4.1.b–c, Đ6.1 |
+| Nơi nộp (từ 15/11/2026) | Nộp hồ sơ đầy đủ **qua Cổng Dịch vụ công quốc gia**, trực tiếp hoặc qua bưu chính về **cơ quan chuyên trách BVDLCN thuộc Bộ Công an**, kèm Mẫu số 02a (Luật 91 Đ21.1: 01 bản chính). Cơ quan này phân loại, thông báo **chuyển Công an tỉnh, thành phố** theo tiêu chí địa bàn, quy mô, lĩnh vực do Bộ trưởng Bộ Công an quy định | NĐ 356 Đ19.4–19.5 (sửa bởi NĐ 392 Đ44) |
+| Lưu ý tên cơ quan nhận | "Cơ quan chuyên trách bảo vệ dữ liệu cá nhân" (đơn vị thuộc Bộ Công an), trực tuyến, trực tiếp, bưu chính. NĐ 330 Đ55.1.b ghi cơ quan nhận là Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an). Dòng "Kính gửi" của Mẫu 02a giữ nguyên | NĐ 356 Đ19.4, Đ39.1; NĐ 330 Đ55.1.b |
+| Kết quả | Trả kết quả **đạt, đạt cần bổ sung hoặc không đạt** trong **11 ngày làm việc**; hồ sơ chưa hợp lệ hoặc không đạt → **hoàn thiện trong 30 ngày** | NĐ 356 Đ19.5–19.6 (sửa bởi NĐ 392 Đ44) |
+| Hồ sơ đã được tiếp nhận **trước 15/11/2026** | Giải quyết theo NĐ 356 chưa sửa (15 ngày; đạt/không đạt) | NĐ 392 Đ49.3 |
 
-NQ 22 Phụ lục I.7 mục B.II (thủ tục DPIA) có câu "hoàn thiện hồ sơ đánh giá tác động **chuyển dữ liệu cá nhân xuyên biên giới**" — có vẻ sao chép từ mục B.I; bộ khung áp dụng thời hạn 15/30 ngày như NĐ 356 Đ19.5–19.6 (xem [dlcn-giao-thoa-anm.md](../05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md) mục 3.2) **[CẦN ĐỐI CHIẾU]**.
+NQ 22 Phụ lục I.7 mục B.II không còn là căn cứ cho thủ tục này từ 15/11/2026 (NQ 22 Đ6.1 đoạn 2) — xem [dlcn-giao-thoa-anm.md](../05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md) mục 3.2.
 
 ### 3. Cập nhật hồ sơ
 
@@ -51,7 +51,7 @@ NQ 22 Phụ lục I.7 mục B.II (thủ tục DPIA) có câu "hoàn thiện hồ
 | Phát sinh mục đích xử lý mới; phát sinh hoặc thay đổi bên kiểm soát, bên xử lý, bên thứ ba (đổi nhà cung cấp thư điện tử, phần mềm…) | **Định kỳ 06 tháng** kể từ lần đầu nộp hồ sơ | NĐ 356 Đ20.1; Luật 91 Đ22.1 |
 | Tổ chức lại, chấm dứt hoạt động, giải thể, phá sản; thay đổi thông tin tổ chức, cá nhân cung cấp dịch vụ BVDLCN; phát sinh, thay đổi ngành nghề, dịch vụ kinh doanh liên quan xử lý DLCN đã đăng ký | **Trong 10 ngày** | NĐ 356 Đ20.2; Luật 91 Đ22.2 |
 | Thay đổi khác về nội dung hồ sơ đã gửi | Cập nhật, bổ sung | Luật 91 Đ21.5 |
-| Mẫu, nơi nộp | **Mẫu số 03a**; qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về Bộ Công an; Bộ Công an chuyển Công an tỉnh, thành phố | NĐ 356 Đ20.3; NQ 22 Phụ lục I.7 mục B.III |
+| Mẫu, nơi nộp | **Mẫu số 03a**; qua Cổng Dịch vụ công quốc gia, trực tiếp hoặc bưu chính về cơ quan chuyên trách BVDLCN thuộc Bộ Công an và Công an cấp tỉnh **theo thẩm quyền giải quyết hồ sơ** (nộp nơi đang giữ hồ sơ) | NĐ 356 Đ20.3 (sửa bởi NĐ 392 Đ45) |
 
 Câu chữ "định kỳ 06 tháng" chưa thống nhất: Luật 91 Đ22.1 "cập nhật định kỳ 06 tháng khi có sự thay đổi"; NĐ 356 Đ20.1 "định kỳ 06 tháng kể từ lần đầu nộp hồ sơ trong các trường hợp sau" (điểm a–b); NĐ 330 Đ55.1.d phạt "không cập nhật định kỳ 06 tháng… khi có sự thay đổi". Cách hiểu: **không có thay đổi thì không phải nộp** **[CẦN ĐỐI CHIẾU]**. Cách làm an toàn: rà soát hồ sơ mỗi 06 tháng, ghi kết quả vào Phiếu theo dõi (kể cả "không thay đổi"); có thay đổi thì nộp Mẫu 03a.
 

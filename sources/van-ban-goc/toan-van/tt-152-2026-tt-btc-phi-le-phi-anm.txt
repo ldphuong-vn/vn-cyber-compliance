@@ -1,0 +1,208 @@
+TT 152/2026/TT-BTC
+Nguồn: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/152-btc.signed.pdf (chinhphu.vn docid 219952), tải 01/01/2027
+SHA-256 tệp PDF: 47e54f16e759d1e28191b739ccc2ac3fa876cad4a18208745690fdd71f8e6f41
+CẢNH BÁO: bản PDF ký số là ảnh scan; text dưới đây là OCR (tesseract, vie), có lỗi chính tả, nhất là dấu và bảng biểu. Khi trích nguyên văn vào hồ sơ, đối chiếu bản PDF ký số.
+
+=== Trang 1 ===
+. “4 Ra: hong hohnlnhuinh nhiệm tà HÔNG CHÍNH PHÙ Ký bởi: BỘ TÀI CHÍNH
+_. . đề... 102006 154022 10700 d SÀ, Thời gan tý: 12/10/0568 17.14:48
+my
+' BỘ TÀI CHÍNH CỘNG HÒA XÃ HỘI CHỦ NGHIA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Số: 152/2026/TT-BTC Hà Nội, ngày 09 tháng 10 năm 2026
+THÔNG TƯ
+Quy định mức thu, chế độ thu, nộp phí và lệ phí
+thuộc lĩnh vực an ninh mạng
+
+Căn cứ Luật Phí và lệ phí số 97/2015/QH13;
+
+Căn cứ Luật Ngân sách nhà nước số 89/2025/QH15,
+
+Căn cứ Luật Quản lý thuế số 108/2025/QH15,
+
+Căn cử Luật Án ninh mạng số 116/2025/QH15;
+
+Căn cứ Luật Tiêu chuẩn và quy chuẩn kỹ thuật số 68/2006/QH11 được
+sửa đối, bồ sưng bởi Luật số 70/2025/QH15;
+
+Căn cứ Nghị định số 91/2020/NĐ-CP của Chính phủ chống tin nhắn rác,
+thư điện tử rắc, cuộc gọi rác;
+
+Căn cứ Nghị định số 362/2025/NĐ-CP của Chính phú quy định chi tiết
+một số điều và biện pháp để tổ chức, hướng dẫn thì hành Luật Phí và lệ phí;
+
+Căn cứ Nghị định số 347/2025/NĐ-CP của Chỉnh phủ quy định về thủ tục
+hành chính thuộc lĩnh vực Kho bạc Nhà nước;
+
+Căn cứ Nghị ãịnh số 252/2026/NĐ-CP của Chính phú quy định chi tiết
+một số điều và biện pháp để tô chức, hưởng dân thi hành Luật Quản lý thuê,
+
+Căn cứ Nghị định. số 332/2026/NĐ-CP của Chính phú quy định về hoạt
+động kinh doanh sản phẩm, dịch vụ an ninh mạng,
+
+Căn cứ Nghị định số Ÿ 76/2026/NĐ-CP của Chính phủ quy định chức
+năng, nhiệm vụ, quyên hạn và cơ cấu tổ chức của Bộ Tài chính,
+
+Theo đề nghị của Vụ trưởng Vụ Chính sách thuế, phí và lệ phí;
+
+Bộ trưởng Bộ Tài cbinh ban hành Thông tư quy định mức thu, chế độ thu,
+nộp phí và lệ phí thuộc lĩnh vực an ninh mạng.
+
+Điều 1. Phạm vì điều chỉnh, đối tượng áp dụng
+
+1. Thông tư này quy định mức Thu, chế độ thu, nộp phí và lệ phí thuộc
+lĩnh vực an ninh mạng, bao gôm: phí thẩm định cấp giấy phép kinh doanh sản
+phẩm, dịch vụ an ninh mạng; phí thâm định và chứng nhận hợp chuẩn, hợp quy
+về an ninh mạng: lệ phí cấp giấy phép nhập khẩu sản phẩm an ninh mạng; lệ phí
+cấp tên định danh người gửi dùng trong hoạt động quảng cáo trên mạng (lệ phí
+cấp giấy chứng nhậu tên định danh người gửi dùng trong hoạt động quảng cáo
+trên mạng).
+
+=== Trang 2 ===
+„. ' l 2
+Ề 2. Thông tư này áp dụng đối với người nộp phí, lệ phí, tô chức thu phí, lệ
+phí và tổ chức, cá nhân khác cỏ liên quan đến thu, nộp phí và lệ phí thuộc lĩnh
+vực an ninh mạng.
+
+Điều 2. Người nộp phí và lệ phí
+
+1. Tổ chức, cá nhân khi nộp hồ sơ đề nghị thấm định cấp giấy phép kinh
+doanh sản phẩm, dịch vụ an ninh mạng; thâm định và chứng nhận hợp chuẩn,
+hợp quy về an ninh mạng; cấp giấy phép nhập khâu sản phẩm an ninh mạng phải
+nộp phí và lệ phí theo quy định tại Thông tư này;
+
+2. Tổ chức, cá nhân được cấp giấy chứng nhận tên định danh người gửi
+dùng trong hoạt động quảng cáo trên mạng phải nộp lệ phí theo quy định tại
+Thông tư này.
+
+Điều 3. Tổ chức thu phí và lệ phí
+
+Cơ quan nhà nước có thâm quyền thẩm định cấp giấy phép kinh doanh
+sản phẩm, dịch vụ an ninh mạng; thâm định và chứng nhận hợp chuẩn, hợp quy
+về an ninh mạng: cấp giấy phép nhập khâu sản phẩm an ninh mạng; cập giây
+chứng nhận tên định danh người gửi dùng trong hoạt động quảng cáo trên mạng
+là tô chức thu phí và lệ phí theo quy định tại Thông tư này.
+
+Điều 4. Mức thu phí và lệ phí
+
+Mức thu phí và lệ phí được quy định tại Biểu mức thu phí và lệ phí thuộc
+lĩnh vực an ninh mạng ban hành kèm theo Thông tư nảy.
+
+Điều 5. Khai, nộp phí, lệ phí và quyết toán phí
+
+1. Người nộp phí, lệ phí nộp tiền phí, lệ phí vào ngân sách nhà nước theo
+hình thức quy định tại khoản 1 Điều 3 Nghị định số 362/2025/NĐ-CP quy định
+chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Phí và lệ
+phí.
+
+2. Tổ chức thu phí, lệ phí nộp 100% số tiền phí, lệ phí thu được vào ngân
+sách nhà nước theo chương, tiêu mục của Mục lục ngân sách nhà nước hiện
+hành, bao gồm tiền lãi phát sinh (nếu có) trên số dư tài khoản liên quan trong
+quá trình thu phí, lệ phí. Nguồn chỉ phí trang trải cho hoạt động cung cấp dịch
+vụ, thu phí, lệ phí được ngân sách nhà nước bồ trí trong dự toán của tô chức thu
+phí, lệ phí theo chế độ, định mức chi ngân sách nhả nước theo quy định của
+pháp luật. Tổ chức thu phí, lệ phí khai, nộp phí, lệ phí và quyết toán phí theo
+quy định tại khoản 3 Điều 3 Nghị định số 362/2025/NĐ-CP.
+
+Điều 6. Tô chức thực hiện
+
+1. Thông tư này có hiệu lực thi hành từ ngày 09 tháng 10 năm 2026.
+
+2. Thông tư số 269/2016/TT-BTC quy định mức thu, chế độ thu, nộp,
+quản lý và sử dụng phí và lệ phí thuộc lĩnh vực an toàn thông tin hết hiệu lực thi
+hành kế từ ngày Thông tư này có hiệu lực thỉ hành.
+
+=== Trang 3 ===
+ma 3
+
+kL 3. Đối với hồ sơ đề nghị thẩm định cấp giấy phép kinh doanh sản phẩm,
+
+dịch vụ an ninh mạng; thâm định và chứng nhận hợp chuân, hợp quy về an ninh
+F *xÃ z ^ L 2 L h F$ h , ^
+
+mạng: cấp giấy phép nhập khẩu sản phẩm an ninh mạng; cấp giây chứng nhận
+tên định danh người gửi dùng trong hoạt động quảng cáo trên mạng nộp cho cơ
+quan nhà nước có thâm quyền trước ngày Thông tư này có hiệu lực nhưng chưa
+nộp phí, lệ phí thì tổ chức thu phí, lệ phí thực hiện thu phí, lệ phí theo quy định
+tại Thông tư này.
+
+4. Các nội dung khác liên quan đến việc khai, thu, nộp, công khai chế độ
+thu phí, lệ phí không quy định tại Thông tư này được thực hiện theo quy định tại
+các văn bản: Luật Phí và lệ phí số 97/2015/QH13; Luật Quản lý thuế số
+108/2025/QH15 và Nghị định số 252/2026/NĐ-CP quy định chi tiết một số điều
+và biện pháp đề tô chức, hướng dẫn thi hành Luật Quản lý thuê; Nghị định sô
+362/2025/NĐ-CP; Nghị định số 347/2025/NĐ-CP quy định về thủ tục hành
+chính thuộc lĩnh vực Kho bạc Nhà nước.
+
+5. Trường hợp các văn bản viện dẫn tại Thông tư này được sửa đổi, bổ
+sung hoặc thay thế thì thực hiện theo văn bản sửa đôi, bô sung hoặc thay thê đó.
+
+6. Trong quá trình thực hiện, trường hợp có vướng mắc, đề nghị các tô
+chức, cá nhân phản ánh kịp thời về Bộ Tài chính đê nghiên cứu, hướng dẫn bổ
+sung./. 4
+Nơi nhận: KT. BỘ TRƯỞNG
+- Ban Bí thư Trung ương Đảng; LHỨ TRƯỞNG
+~ Thủ tướng, các Phó Thủ tướng Chính phủ;
+
+- Văn phòng Trung ương Đảng và các Ban của Đảng; #1
+
+- Văn phòng Tổng Bí thư; F4 % Ñ
+
+- Văn phòng Quốc hội; | Kếy : N L
+- Hội đồng Dân tộc; v/v +7
+- Ủy ban Kinh tế và Tài chính; W7
+- Văn phòng Chủ tịch nước; : cr⁄Z
+
+~ Viện kiểm sát nhân dân tối cao; » „ tố Anh Tuấn
+~ Toà án nhân dân tối cao;
+
+~- Kiểm toán nhà nước;
+
+- Cơ quan trung ương của các đoàn thẻ;
+
+- Các bộ, cơ quan ngang bộ;
+
+- HĐND, UBND các tỉnh, thành phố trực thuộc trung ương;
+
+~ Thuế, Sở Tài chính các tỉnh, thành phó trực thuộc trung ương;
+
+- Kho bạc Nhà nước các khu vực;
+
+- Cục Kiểm tra văn bản và Tế chức thi hành pháp luật, Bộ Tư
+
+pháp;
+
+- Công báo;
+
+- Cổng Thông tin điện tử Chính phủ;
+
+- Cơ sở dữ liệu quốc gia về pháp luật;
+
+- Cổng Thông tin điện tử Bộ Tài chính;
+
+- Bộ trưởng (để b/c);
+
+- Các đơn vị thuộc Bộ Tài chính;
+
+- Lưu: VT, CST ( jlb). ⁄vZ
+
+=== Trang 4 (Phụ lục — chép tay từ ảnh trang) ===
+BIỂU MỨC THU PHÍ VÀ LỆ PHÍ THUỘC LĨNH VỰC AN NINH MẠNG
+A. Mức phí (đồng/lần)
+1. Phí thẩm định cấp giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng
+1.1. Thẩm định cấp giấy phép lần đầu/cấp lại:
+1.1.1. Cho một loại hình sản phẩm hoặc dịch vụ: 8.000.000
+1.1.2. Thêm một loại hình sản phẩm hoặc dịch vụ: 2.000.000
+1.2. Thẩm định cấp đổi giấy phép:
+1.2.1. Đổi tên, đổi người đại diện theo pháp luật: 3.000.000
+1.2.2. Thay đổi một loại hình sản phẩm hoặc dịch vụ: 3.000.000
+1.2.3. Thêm một loại hình sản phẩm hoặc dịch vụ: 1.000.000
+1.3. Thẩm định gia hạn giấy phép: 500.000
+2. Phí thẩm định và chứng nhận hợp chuẩn, hợp quy về an ninh mạng
+2.1. Thẩm định chứng nhận hợp quy lần đầu: 5.000.000
+2.2. Thẩm định công bố hợp quy, hợp chuẩn: 100.000
+2.3. Thẩm định chứng nhận hợp chuẩn lần đầu: 5.000.000
+B. Mức lệ phí (đồng/lần cấp)
+1. Lệ phí cấp giấy phép nhập khẩu sản phẩm an ninh mạng: cấp lần đầu 200.000; cấp lại 100.000
+2. Lệ phí cấp giấy chứng nhận tên định danh người gửi dùng trong hoạt động quảng cáo trên mạng: cấp lần đầu 200.000; cấp lại, gia hạn 100.000
+

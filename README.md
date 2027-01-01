@@ -7,7 +7,7 @@ Bộ tài liệu dùng chung để **xác định cấp độ hệ thống thôn
 - **Luật An ninh mạng số 116/2025/QH15** (hiệu lực 01/7/2026);
 - **NĐ 331/2026/NĐ-CP** về bảo vệ an ninh mạng đối với HTTT theo cấp độ; **NĐ 333/2026/NĐ-CP** quy định chi tiết Luật An ninh mạng; **NĐ 330/2026/NĐ-CP** về xử phạt. Cả ba có hiệu lực từ 19/8/2026;
 - **TCVN 14423:2026** *An ninh mạng – Hệ thống thông tin – Yêu cầu cơ bản* (QĐ 3243/QĐ-BKHCN ngày 24/7/2026). Tiêu chuẩn này thay thế **TCVN 14423:2025** và TCVN 11930:2017;
-- các văn bản về dữ liệu cá nhân có liên quan: Luật 91/2025/QH15, NĐ 356/2025/NĐ-CP, NQ 22/2026/NQ-CP.
+- các văn bản về dữ liệu cá nhân có liên quan: Luật 91/2025/QH15, NĐ 356/2025/NĐ-CP (sửa đổi bởi NĐ 392/2026/NĐ-CP từ 15/11/2026), NQ 22/2026/NQ-CP.
 
 > **Trạng thái: bản khung v0.1.** Đã đối chiếu với văn bản gốc ngày 24/09/2026. Đây là tài liệu tham khảo, **không phải ý kiến pháp lý**. Trước khi ký ban hành, phải đối chiếu lại văn bản gốc và bản chính thức TCVN 14423:2026 (mua tại VSQI), đồng thời xem các điểm còn mở trong [`docs/00-tong-quan/diem-can-doi-chieu.md`](docs/00-tong-quan/diem-can-doi-chieu.md).
 
@@ -73,7 +73,7 @@ flowchart LR
 
 Quy chế bảo đảm ANM phải được ban hành **trước** khi phê duyệt hồ sơ đề xuất cấp độ (NĐ 331 Đ30.7).
 
-> **Mốc thời gian quan trọng:** báo cáo năm đầu tiên gửi Bộ Công an trước **25/12/2026**; HTTT đang đầu tư phê duyệt cấp độ trước **31/12/2026**; NQ 22 hết hiệu lực **01/3/2027**; đáp ứng biện pháp theo cấp độ và làm lại thủ tục TMĐT trước **30/6/2027**; DN nhỏ hết quyền chọn miễn DPIA sau **31/12/2030**. Đầy đủ (mốc một lần, định kỳ, theo sự kiện): [lộ trình tuân thủ](docs/00-tong-quan/lo-trinh-tuan-thu.md).
+> **Mốc thời gian quan trọng:** hai mốc đã qua: báo cáo năm đầu tiên (**25/12/2026**), phê duyệt cấp độ HTTT đang đầu tư (**31/12/2026**); danh mục ngành nghề có điều kiện mới, dùng để phân cấp 2/3, từ **01/3/2027**; đáp ứng biện pháp theo cấp độ và làm lại thủ tục TMĐT trước **30/6/2027**; Luật An ninh dữ liệu 39/2026 có hiệu lực **01/7/2027**; DN nhỏ hết quyền chọn miễn DPIA sau **31/12/2030**. Đầy đủ (mốc một lần, định kỳ, theo sự kiện): [lộ trình tuân thủ](docs/00-tong-quan/lo-trinh-tuan-thu.md).
 
 Để bắt đầu trong doanh nghiệp, bộ phận IT/an ninh mạng có thể dùng các **mẫu tờ trình** trong [`docs/07-to-trinh-lanh-dao/`](docs/07-to-trinh-lanh-dao/README.md) để xin ban lãnh đạo phê duyệt chủ trương, nhân lực và ngân sách — mỗi tờ trình nêu căn cứ pháp lý, rủi ro và mức phạt nếu không thực hiện.
 

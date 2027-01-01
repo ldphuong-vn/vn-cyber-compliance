@@ -1,0 +1,992 @@
+NĐ 329/2026/NĐ-CP
+Nguồn: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/329_2026_nd-cp_19082026-signed.signed.pdf (chinhphu.vn docid 219235), tải 01/01/2027
+SHA-256 tệp PDF: 2a2e9e9366c909752218ba83c6bded3b037794d44e3e6e8a91d0fc095420d203
+CẢNH BÁO: bản PDF ký số là ảnh scan; text dưới đây là OCR (tesseract, vie), có lỗi chính tả, nhất là dấu và bảng biểu. Khi trích nguyên văn vào hồ sơ, đối chiếu bản PDF ký số.
+
+=== Trang 1 ===
+đề) cơ quan phát hành: VĂN PHÒNG CHÍNH PHÙ đa. bọn tionstachnhelvigclinlgh tac HÔNG pEOHEHP
+_ "`" NRỤ/ Thời gia ký 21 082026 11:0622 107200
+CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+kươnn Độc lập - Tự do - Hạnh phúc
+Số: 329/2026/NĐ-CP Hà Nội, ngày 19 tháng 8 năm 2026
+NGHỊ ĐỊNH
+Quy định về lực lượng bảo vệ an ninh mạng
+
+Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+
+Căn cứ Luật An ninh mạng số 116/2025/QH15,
+
+Theo đề nghị của Bộ trưởng Bộ Công an;
+
+Chính phủ ban hành Nghị định quy định về lực lượng bảo vệ an ninh mạng.
+
+Chương I
+QUY ĐỊNH CHUNG
+
+Điều 1. Phạm vi điều chỉnh
+
+Nghị định này quy định về lực lượng bảo vệ an ninh mạng bao gồm tô
+chức, hoạt động, phối hợp, huy động tham gia bảo vệ an ninh mạng: chính sách
+đãi ngộ, thu hút nhân tài và trách nhiệm tổ chức thực hiện.
+
+Điều 2. Đối tượng áp dụng
+
+1. Lực lượng bảo vệ an ninh mạng.
+
+2. Đối tượng áp dụng chính sách đãi ngộ là người thuộc biên chế của lực
+lượng chuyên trách bảo vệ an ninh mạng.
+
+3. Đối tượng áp dụng chính sách thu hút nhân tài là công dân Việt Nam có
+trình độ chuyên môn cao, năng lực nổi trội, thành tích xuất sắc hoặc kinh nghiệm
+thực tiễn nỗi bật trong lĩnh vực liên quan trực tiếp đến bảo vệ an ninh mạng; được
+xem xét tuyến dụng, tiếp nhận, bó trí, sử dụng hoặc ký hợp đồng để tham g1a thực
+hiện nhiệm vụ trong lực lượng chuyên trách bảo vệ an ninh mạng.
+
+4. Cơ quan, tổ chức, cá nhân khác có liên quan đến việc thi hành Nghị
+định này.
+
+=== Trang 2 ===
+k 2
+
+Điều 3. Nguyên tắc tổ chức và hoạt động của lực lượng bảo vệ an
+ninh mạng
+
+1. Tổ chức, hoạt động của lực lượng bảo vệ an ninh mạng tuân thủ Hiến
+pháp và pháp luật, bảo đảm chỉ huy thống nhất, phối hợp chặt chẽ, phân định
+rõ trách nhiệm, thâm quyền, không chồng chéo, trùng lặp, góp phần bảo vệ an
+ninh quốc gia, bảo đảm trật tự, an toàn xã hội, bảo vệ quyền và lợi ích hợp pháp
+của cơ quan, tô chức, cá nhân.
+
+2. Việc huy động, phối hợp lực lượng, áp dụng chính sách đãi ngộ, thu hút
+nhân tài phải căn cứ vào yêu cầu, tính chất nhiệm vụ, mức độ rủi ro, yêu cầu
+bảo mật, kết quả thực hiện nhiệm vụ và khả năng cân đối nguồn lực.
+
+3. Cơ quan, tô chức, cá nhân tham gia bảo vệ an ninh mạng khi thực hiện
+đúng thâm quyền, đúng phạm vi nhiệm vụ được bảo vệ quyên, lợi ích và được
+bảo đảm các điều kiện thực hiện nhiệm vụ theo quy định của pháp luật.
+
+4. Nhà nước khuyến khích nghiên cứu, đổi mới sáng tạo, thử nghiệm có
+kiểm soát, huy động cộng đồng và hợp tác công - tư trong lĩnh vực an ninh
+mạng theo quy định của pháp luật.
+
+5. Bộ Quốc phòng quản lý về an ninh mạng đối với nhiệm vụ quân sự,
+quốc phòng; Bộ Công an quản lý về an ninh mạng đối với các đơn vị Quân đội
+có hoạt động dân sự, kinh tế theo thẩm quyền; đối với các nội dung giao thoa
+(nếu có), Bộ Công an và Bộ Quốc phòng thống nhất quy chế phối hợp.
+
+Điều 4. Giải thích từ ngữ
+
+Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau:
+
+1. Lực lượng bảo vệ an ninh mạng bao gồm lực lượng chuyên trách, lực
+lượng thường trực và lực lượng dự bị tham gia bảo vệ an ninh mạng theo quy
+định của pháp luật.
+
+2. Mạng lưới, liên minh tham gia bảo vệ an ninh mạng là tập hợp tô
+chức, cá nhân có trình độ, năng lực, kinh nghiệm chuyên môn trong lĩnh vực
+an ninh mạng tự nguyện hợp tác nghiên cứu, đảo tạo, tư vấn, ứng cứu sự cố,
+xử lý lỗ hỗng và thực hiện nhiệm vụ khác bảo vệ an ninh mạng theo quy định
+của pháp luật.
+
+3. Hợp tác tự nguyện tham gia bảo vệ an ninh mạng là việc cơ quan, tổ
+chức, doanh nghiệp, cá nhân chủ động tham gia mạng lưới, liên minh, chương
+trình, hoạt động hỗ trợ bảo vệ an ninh mạng trên cơ sở tự nguyện, bình đẳng,
+
+=== Trang 3 ===
+" 3
+tuân thủ pháp luật và không làm phát sinh thâm quyền công vụ, trừ trường hợp
+được cơ quan có thâm quyền giao nhiệm vụ hoặc huy động theo quy định của
+pháp luật.
+Chương II
+LỤC LƯỢNG BẢO VỆ AN NINH MẠNG
+
+Điều 5. Lực lượng chuyên trách bảo vệ an ninh mạng
+
+1. Lực lượng chuyên trách bảo vệ an ninh mạng là lực lượng nòng cốt,
+được bô trí tại Bộ Công an, Bộ Quôc phòng theo quy định của Luật An ninh
+mạng và pháp luật có liên quan.
+
+2. Lực lượng chuyên trách bảo vệ an ninh mạng có nhiệm vụ:
+
+a) Tham mưu chính sách, pháp luật về an ninh mạng, an ninh dữ liệu, bảo
+vệ dữ liệu cá nhân, dự án công nghệ chiên lược theo quy định của pháp luật;
+
+b) Quản lý nhà nước về an ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá
+nhân theo quy định của pháp luật;
+
+c) Thực hiện biện pháp bảo vệ an ninh mạng, an ninh dữ liệu, bảo vệ dữ
+liệu cá nhân theo quy định của pháp luật;
+
+d) Phòng ngừa, phát hiện, ngăn chặn, xử lý hoạt động xâm phạm an ninh
+mạng, an ninh dữ liệu, dữ liệu cá nhân theo thâm quyên;
+
+đ) Điều phối, kiểm tra, hướng dẫn, huấn luyện, diễn tập, ứng cứu sự cố an
+ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá nhân theo quy định của pháp luật;
+
+e) Hợp tác quốc tế về an ninh mạng, an ninh dữ liệu, bảo vệ dữ liệu cá
+nhân theo quy định của pháp luật;
+
+g) Nhiệm vụ khác theo quy định của pháp luật.
+
+3. Lực lượng chuyên trách bảo vệ an ninh mạng được ưu tiên bảo đảm
+biên chê, vị trí việc làm, điêu kiện làm việc, trang thiết bị chuyên dùng, đào
+tạo chuyên sâu và được áp dụng chính sách quy định tại Chương III của Nghị
+định này.
+
+Điều 6. Lực lượng thường trực bảo vệ an ninh mạng
+
+1. Lực lượng thường trực bảo vệ an ninh mạng gồm lực lượng bảo vệ an
+ninh mạng được bô trí tại bộ, ngành, Ủy ban nhân dân cấp tỉnh, cơ quan, tổ
+chức quản lý trực tiệp hệ thông thông tin quan trọng về an ninh quốc gia và bộ
+phận thực hiện nhiệm vụ thường trực bảo vệ an ninh mạng đối với hệ thống
+thông tn, cơ sở dữ liệu của cơ quan, tô chức, doanh nghiệp.
+
+=== Trang 4 ===
+n l 4
+
+2. Việc bố trí lực lượng thường trực bảo vệ an ninh mạng tại bộ, ngành,
+Ủy ban nhân dân câp tỉnh và cơ quan, tô chức, doanh nghiệp căn cứ vào quy
+mô, tính chât, mức độ quan trọng của hệ thông thông tin, quy mô dữ liệu, phạm
+vi phục vụ, yêu câu giám sát thường xuyên, liên tục, rủi ro an ninh mạng, an
+ninh dữ liệu và mức độ phụ thuộc vào dịch vụ, hạ tâng kỹ thuật, chuỗi cung ứng
+sô bên ngoài, theo một hoặc kêt hợp một sô hình thức sau đây:
+
+a) Bồ trí đơn vị hoặc bộ phận chuyên trách thực hiện nhiệm vụ thường
+trực bảo vệ an ninh mạng;
+
+b) Bố trí nhân sự chuyên trách thực hiện nhiệm vụ thường trực bảo vệ an
+ninh mạng;
+
+e) Thuê tổ chức, doanh nghiệp cung cấp dịch vụ an ninh mạng theo quy
+định của pháp luật đê hồ trợ thực hiện nhiệm vụ bảo vệ an ninh mạng cho hệ
+thông thông tin của cơ quan chủ quản.
+
+3. Cơ quan, tổ chức quản lý trực tiếp hệ thống thông tin quan trọng về an
+ninh quôc gia bô trí bộ phận hoặc nhân sự chuyên trách bảo vệ an ninh mạng.
+
+4. Lực lượng thường trực bảo vệ an ninh mạng có nhiệm vụ:
+
+a) Bảo vệ an ninh mạng đối với hệ thống thông tin, cơ sở dữ liệu thuộc
+phạm vi quản lý;
+
+-b) Tổ chức quản lý rủi ro, giám sát an ninh mạng, kiểm soát truy cập, phân
+quyên đôi với hệ thông thông tin, cơ sở dữ liệu thuộc phạm vi quản lý;
+
+c) Tham mưu chủ quản hệ thống thông tin báo cáo về sự cố an ninh mạng;
+thực hiện quy trình ứng cứu sự cô; báo cáo, phôi hợp theo cơ chê điêu phôi quy
+định của pháp luật; thực hiện chê độ báo cáo định kỳ hoặc đột xuât theo yêu
+câu của cơ quan có thâm quyên theo quy định của pháp luật;
+
+"` Tổ chức hoặc tham mưu cơ quan chủ quản hệ thống thông tin tổ chức
+kiêm tra, đánh giá việc tuân thủ quy định về bảo vệ an ninh mạng, an ninh dữ
+liệu, bảo vệ dữ liệu cá nhân đôi với hệ thông thông tin, cơ sở dữ liệu thuộc
+phạm vi quản lý;
+
+đ) Tổ chức hoặc tham mưu cơ quan chủ quản hệ thống thông tin tổ chức
+đào tạo, bôi dưỡng, huân luyện, diễn tập bảo vệ an ninh mạng;
+
+e) Tham gia bảo vệ an ninh mạng theo quy định của pháp luật;
+
+g) Trao đổi, cung cấp cho lực lượng chuyên trách bảo vệ an ninh mạng
+thông tin, dữ liệu phục vụ bảo vệ an ninh mạng.
+
+5. Chủ quản hệ thống thông tin quyết định việc bố trí lực lượng thường
+trực bảo vệ an ninh mạng; ban hành quy chê hoạt động; xác định nhiệm vụ,
+
+=== Trang 5 ===
+l : 5
+quyền hạn, chế độ trực, trách nhiệm bảo mật và bảo đảm điều kiện hoạt động
+của lực lượng này theo quy định của pháp luật.
+
+6. Khuyến khích tổ chức, doanh nghiệp cung cấp hạ tầng số, dịch vụ viễn
+thông, trung tâm đữ liệu, dịch vụ điện toán đám mây, dịch vụ an ninh mạng,
+dịch vụ tài chính, thanh toán, nên tảng số quy mô lớn hoặc xử lý khôi lượng lớn
+dữ liệu cá nhân chủ động bô trí đơn vị hoặc bộ phận chuyên trách bảo vệ an
+ninh mạng đôi với hệ thông thông tin, cơ sở dữ liệu thuộc phạm vi quản lý.
+
+Điều 7. Lực lượng dự bị bảo vệ an ninh mạng
+
+1. Lực lượng dự bị bảo vệ an ninh mạng là tổ chức, cá nhân có năng lực,
+kinh nghiệm, nhân lực, phương tiện, thiết bị, giải pháp kỹ thuật, sản phâm, dịch
+vụ hoặc điêu kiện phù hợp, được lập danh sách, quản lý, kêt nôi, phôi hợp hoặc
+huy động tham gia bảo vệ an ninh mạng theo quy định tại điểm c khoản 1 Điêu
+30 Luật An ninh mạng.
+
+2. Lực lượng dự bị bảo vệ an ninh mạng không phải là lực lượng chuyên
+trách, lực lượng thường trực hoặc lực lượng có tô chức độc lập trong bộ máy
+nhà nước; không làm phát sinh biên chê, chức danh, câp bậc, thâm quyên công
+vụ hoặc quyên áp dụng biện pháp bảo vệ an ninh mạng.
+
+3. Việc xây dựng, quản lý và huy động lực lượng dự bị bảo vệ an ninh
+mạng được thực hiện trên cơ sở tự nguyện, chương trình, kê hoạch, hợp đông,
+thỏa thuận, đặt hàng, giao nhiệm vụ hoặc hình thức hợp pháp khác; bảo đảm
+đúng thâm quyên, đúng mục đích, đúng phạm vi, phù hợp với năng lực của tô
+chức, cá nhân được huy động và yêu câu bảo vệ an ninh mạng.
+
+4. Lực lượng dự bị bảo vệ an ninh mạng có thể được huy động tham gia
+một hoặc một sô hoạt động sau đây:
+
+a) Tư vấn, hỗ trợ kỹ thuật, nghiên cứu, phát triển giải pháp bảo vệ an
+ninh mạng;
+
+b) Hỗ trợ kiểm tra, đánh giá, phát hiện, cảnh báo điểm yếu, lỗ hổng bảo
+mật, mã độc, nguy cơ mât an ninh mạng;
+
+c) Hỗ trợ ứng phó, khắc phục sự cố an ninh mạng; phục hồi, phân tích dữ
+liệu điện tử, chứng cứ điện tử theo quy định của pháp luật;
+
+đ) Hỗ trợ đào tạo, bồi dưỡng, tập huấn kiến thức, kỹ năng bảo vệ an ninh mạng:
+
+đ) Thực hiện nhiệm vụ khác phục vụ bảo vệ an ninh mạng theo quyết định,
+chương trình, kê hoạch, hợp đông hoặc thỏa thuận hợp pháp với cơ quan, tổ
+chức có thâm quyên.
+
+5. Tổ chức, cá nhân thuộc lực lượng dự bị bảo vệ an ninh mạng có trách nhiệm:
+
+=== Trang 6 ===
+a) Thực hiện đúng phạm vi, nội dung, thời hạn, phương thức và yêu cầu
+được giao, được đặt hàng, được thỏa thuận hoặc được cơ quan có thâm quyên
+cho phép;
+
+b) Tuân thủ quy định của pháp luật về bảo vệ bí mật nhà nước, bảo vệ dữ
+liệu cá nhân, bảo vệ bí mật kinh doanh, bí mật công tác và quyền, lợi ích hợp
+pháp của cơ quan, tô chức, cá nhân có liên quan;
+
+c) Không lợi dụng việc tham gia bảo vệ an ninh mạng để thu thập, khai
+thác, sử dụng, công bô, chia sẻ, mua bán, chuyên giao trái phép thông tin, dữ
+liệu, tài liệu, mã độc, điểm yêu, lỗ hông bảo mật hoặc bí mật khác mà mình biệt
+được trong quá trình tham gia;
+
+d) Chịu trách nhiệm trước pháp luật về hành vi vi phạm trong quá trình
+tham gia bảo vệ an ninh mạng.
+
+6. Trong trường hợp khẩn cấp để bảo vệ an ninh quốc gia, bảo đảm trật tự,
+an toàn xã hội trên không gian mạng, việc huy động chuyên gia, nhà khoa học,
+cán bộ chuyên sâu và trưng dụng hệ thông, phương tiện, thiệt bị được thực hiện
+theo Điêu 39 Luật An ninh mạng và quy định của pháp luật có liên quan.
+
+7. Kinh phí, chi phí, thù lao, hỗ trợ hoặc chế độ khác đối với tổ chức, cá
+nhân thuộc lực lượng dự bị bảo vệ an ninh mạng được thực hiện theo chương
+trình, kê hoạch, hợp đông, thỏa thuận, đặt hàng, giao nhiệm vụ, quyết định huy
+động, quyết định trưng dụng hoặc nguôn kinh phí hợp pháp khác theo quy định
+của pháp luật.
+
+8. Bộ Công an chủ trì, phối hợp với Bộ Quốc phòng, Bộ Tài chính và cơ
+quan có liên quan hướng dân điều kiện, trình tự, thủ tục, phương thức xây dựng,
+quản lý, huy động và phôi hợp lực lượng dự bị bảo vệ an ninh mạng; cơ chê
+quản lý, sử dụng, bảo mật thông tin; trách nhiệm của tô chức, cá nhân được huy
+động; kinh phí, chi phí, thù lao, hỗ trợ và các nội dung cân thiệt khác theo quy
+định của pháp luật.
+
+Điều 8. Tiêu chuẩn đối với cá nhân tham gia lực lượng bảo vệ an
+ninh mạng
+
+1. Cá nhân tham gia lực lượng chuyên trách bảo vệ an ninh mạng và lực
+lượng thường trực bảo vệ an ninh mạng bô trí tại bộ, ngành, Ủy ban nhân dân
+cấp tỉnh, cơ quan, tô chức quản lý trực tiếp hệ thông thông tin quan trọng về an
+ninh quôc gia phải bảo đảm tiêu chuân theo quy định của Luật An ninh mạng,
+quy định pháp luật có liên quan và các tiêu chuân sau:
+
+a) Tiêu chuẩn chuyên môn theo vị trí việc làm bao gồm khung năng lực,
+yêu câu về văn băng, chứng chỉ chuyên môn, kỹ năng, kinh nghiệm và sản
+phâm công việc theo quy định của cơ quan có thâm quyên;
+
+=== Trang 7 ===
+b) Đối với vị trí tiếp cận hệ thống thông tin quan trọng, dữ liệu nhạy cảm
+hoặc thực hiện điều tra sô, cơ quan quản lý thực hiện thâm định độ tin cậy, kiêm
+soát xung đột lợi ích và quản trị truy cập theo nguyên tặc tôi thiêu.
+
+2. Cá nhân tham gia lực lượng dự bị và lực lượng thường trực bảo vệ an
+ninh mạng không thuộc quy định tại khoản 1 Điêu này đáp ứng các tiêu chuân
+sau đây:
+
+a) Có phẩm chất chính trị, đạo đức, ý thức kỷ luật phù hợp với yêu cầu
+nhiệm vụ;
+
+b) Không thuộc trường hợp có xung đột lợi ích theo quy định của pháp luật;
+
+c) Có năng lực chuyên môn phù hợp với nhiệm vụ được giao;
+
+d) Có ý thức tuân thủ các quy định, cam kết về bảo vệ bí mật nhà nước, bí
+mật công tác, bảo mật thông tin.
+
+3. Bộ Công an chủ trì, phối hợp với Bộ Quốc phòng và cơ quan có liên
+quan ban hành theo thâm quyên hoặc trình câp có thâm quyên ban hành quy
+định vê khung năng lực, tiêu chuân vị trí việc làm, tiêu chí đánh giá kêt quả
+thực hiện nhiệm vụ, quy trình thâm định độ tin cậy và kiêm soát xung đột lợi
+ích đôi với lực lượng bảo vệ an ninh mạng.
+
+Điều 9. Phối hợp giữa các lực lượng bảo vệ an ninh mạng
+
+1. Việc phối hợp trong bảo vệ an ninh mạng phải bảo đảm nguyên tắc sau:
+
+a) Kịp thời, hiệu quả, đúng chức năng, nhiệm vụ, thâm quyền; chia sẻ
+thông tin có kiêm soát, đúng mục đích, đúng đôi tượng; không làm gián đoạn
+trái pháp luật hoạt động bình thường của cơ quan, tô chức, doanh nghiệp;
+
+b) Thực hiện trên cơ sở quy định của pháp luật, hợp đồng, thỏa thuận; xác
+định rõ trách nhiệm của các bên, phạm vi chia sẻ dữ liệu, yêu câu bảo mật và
+cơ chê xử lý rủi ro theo quy định của pháp luật.
+
+2. Nội dung phối hợp bao gồm:
+
+a) Trao đổi, cung cấp thông tin, dữ liệu phục vụ phối hợp bảo vệ an
+ninh mạng;
+
+b) Tham gia xử lý tình huống nguy hiểm về an ninh mạng; ứng cứu, khắc
+phục sự cô an ninh mạng;
+
+c) Triển khai các biện pháp bảo vệ an ninh mạng theo quy định của pháp luật;
+
+d) Đào tạo, tập huấn, diễn tập, nghiên cứu, thử nghiệm trong bảo vệ an
+ninh mạng;
+
+đ) Hoạt động khác phục vụ trực tiếp bảo vệ an ninh mạng, an ninh dữ liệu.
+
+=== Trang 8 ===
+H §
+
+3. Việc phối hợp giữa lực lượng chuyên trách bảo vệ an ninh mạng thuộc
+Bộ Công an và Bộ Quốc phòng được thực hiện trên nguyên tắc chủ động, hiệp
+đồng, phân công rõ ràng, không chồng chéo chức năng, nhiệm vụ, bảo đảm
+an ninh quốc gia, trật tự, an toàn xã hội trên không gian mạng, cụ thể như sau:
+
+a) Lực lượng chuyên trách thuộc Bộ Công an là lực lượng nòng cốt, chủ
+trì triển khai công tác bảo vệ an ninh mạng trên phạm vi toàn quốc; chủ trì, phối
+hợp với cơ quan, tổ chức có liên quan trong phòng ngừa, phát hiện, ngăn chặn,
+xử lý hành vi vi phạm pháp luật trên không gian mạng và bảo vệ hệ thông thông
+tỉn quan trọng về an ninh quốc gia (trừ hệ thống thông tin quân sự và hệ thống
+thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ theo quy định của pháp luật);
+
+b) Lực lượng chuyên trách thuộc Bộ Quốc phòng chủ trì bảo vệ an ninh
+mạng đối với hệ thống thông tin quân sự; phát hiện, ngăn chặn, xử lý theo thâm
+quyền các hành vi vi phạm pháp luật về an ninh mạng đối với hệ thống thông
+tin quân sự.
+
+4. Hình thức và nội dung phối hợp giữa các lực lượng bảo vệ an ninh mạng
+được thực hiện như sau:
+
+a) Phối hợp theo yêu cầu được thực hiện khi có yêu cầu, chỉ đạo của cơ
+quan có thâm quyền hoặc theo đề nghị của cơ quan chủ trì, bao gồm: ứng phó,
+xử lý tấn công mạng, khủng bố mạng, sự cố an ninh mạng: bảo vệ hệ thống
+thông tin quan trọng về an ninh quốc gia; điều tra, xử lý hành vi vi phạm pháp
+luật trên không gian mạng; tổ chức diễn tập phòng thủ không gian mạng;
+
+b) Phối hợp không theo yêu cầu được thực hiện trên cơ sở trao đổi, chia
+sẻ thông tin, dữ liệu và hiệp đồng tác chiến, bao gồm: chia sẻ thông tin về nguy
+cơ, tình huống tấn công mạng, khủng bố mạng, sự cố an ninh mạng; phối hợp
+phòng ngừa, phát hiện, ngăn chặn, điều tra, xử lý hành vi vi phạm pháp luật
+trên không gian mạng; bảo vệ hệ thống thông tin quan trọng về an ninh quốc
+gia; tổ chức diễn tập, huấn luyện phòng thủ không gian mạng.
+
+5. Bộ Công an chủ trì thiết lập và duy trì cơ chế, hệ thống điều phối chung
+giữa các lực lượng bảo vệ an ninh mạng; việc tiếp nhận, xác thực thông tin,
+điều phối ứng cứu sự cố được thực hiện trên nguyên tắc không làm thay đổi
+thấm quyền quản lý, vận hành, xử lý của Bộ Quốc phòng đối với hệ thống thông
+tin quân sự và Ban Cơ yếu Chính phủ đối với hệ thống thông tin cơ yếu; cơ
+quan, tổ chức, doanh nghiệp có hệ thống thông tin quan trọng có trách nhiệm
+công bố đầu mối liên hệ 24/7 để phối hợp.
+
+Điều 10. Trao đổi, cung cấp thông tin, dữ liệu phục vụ phối hợp bảo
+vệ an ninh mạng
+
+1. Thông tin, dữ liệu chia sẻ bao gồm nhật ký kỹ thuật; thông tin, dữ liệu
+kỹ thuật phản ánh dấu hiệu, đặc điểm, phương thức, thủ đoạn tấn công mạng
+hoặc hành vi khác xâm phạm an ninh mạng; mẫu mã độc; khuyến nghị cấu
+
+=== Trang 9 ===
+' : 9
+hình; thông tin rủi ro; biện pháp khắc phục và dữ liệu cần thiết khác phục vụ
+trực tiêp hoạt động bảo vệ an ninh mạng.
+
+2. Việc trao đổi, cung cấp thông tin, dữ liệu trong phối hợp lực lượng
+bảo vệ an ninh mạng phải bảo đảm tuân thủ quy định của pháp luật vê bảo
+vệ bí mật nhà nước, bảo vệ dữ liệu cá nhân, bảo vệ bí mật kinh doanh và quy
+định khác của pháp luật có liên quan, đúng mục đích, phân loại mức độ nhạy
+cảm, bảo mật, lưu vêt và không tái phân phôi trái phép.
+
+3. Cơ quan, tổ chức, cá nhân nhận thông tin, dữ liệu có trách nhiệm Sử
+dụng đúng mục đích, áp dụng biện pháp bảo mật, lưu vêt và thực hiện yêu câu
+của cơ quan điêu phôi hoặc chủ thê cung câp dữ liệu.
+
+4. Hình thức trao đổi, cung cấp thông tin, dữ liệu bao gồm văn bản, điện
+thoại, phương thức điện tử hoặc hình thức khác theo quy định của pháp luật.
+
+5. Bộ Công an thiết lập, quản lý công kết nối trực tuyến phục vụ trao đổi,
+cung câp thông tin, dữ liệu phục vụ phôi hợp bảo vệ an ninh mạng.
+
+6. Việc trao đổi, cung cấp thông tin, dữ liệu liên quan đến thông tin quân
+sự, hệ thông thông tin quân sự của Bộ Quốc phòng, hệ thông thông tin cơ yêu
+của Ban Cơ yêu Chính phủ tuân thủ pháp luật về bảo vệ bí mật nhà nước, pháp
+luật về cơ yêu, pháp luật vê quôc phòng và quy định chuyên ngành có liên
+quan, đồng thời bảo đảm yêu câu phôi hợp, chia sẻ thông tin phục vụ bảo vệ
+an ninh mạng.
+
+Điều 11. Huy động và khuyến khích tổ chức, cá nhân tham gia bảo vệ
+an ninh mạng
+
+1. Việc huy động, khuyến khích tổ chức, cá nhân tham gia bảo vệ an ninh
+mạng được thực hiện trong các trường hợp sau đây:
+
+a) Xử lý tình huống khẩn cấp, nghiêm trọng về an ninh mạng; tình huống
+nguy hiểm về an ninh mạng có nguy cơ ảnh hưởng đên an ninh quốc gia, trật
+tự, an toàn xã hội, quyên và lợi ích hợp pháp của cơ quan, tô chức, cá nhân;
+
+b) Bảo vệ hệ thống thông tin quan trọng về an ninh quốc gia; hệ thống thông
+tin, cơ sở dữ liệu, hạ tâng sô, nên tảng sô có vai trò trọng yêu, thiết yếu đối với
+hoạt động của cơ quan nhà nước, quốc phòng, an ninh, kinh tế - xã hội;
+
+._.©) Phòng ngừa, phát hiện, ngăn chặn, xử lý mã độc, lỗ hổng bảo mật, điểm
+yêu kỹ thuật, nguy cơ tân công mạng, sự cô an ninh mạng và các hành vi xâm
+phạm an ninh mạng;
+
+d) Bảo vệ bí mật nhà nước, bí mật công tác, bí mật kinh doanh, dữ liệu cá
+nhân, dữ liệu cá nhân nhạy cảm, dữ liệu quan trọng và dữ liệu khác cần được
+bảo vệ theo quy định của pháp luật;
+
+=== Trang 10 ===
+: 10
+
+đ) Phòng, chống khủng bố mạng, gián điệp mạng, tấn công mạng, phá hoại
+hệ thông thông tin, xâm hại trẻ em trên không gian mạng và các hành vi sử
+dụng không gian mạng xâm phạm an ninh quốc gia, trật tự, an toàn xã hội;
+
+e) Huấn luyện, diễn tập, kiểm tra, đánh giá an ninh mạng; thử nghiệm, rà
+quét, đánh giá lỗ hông, kiểm thử xâm nhập, đánh giá khả năng ứng phó, phục
+hôi của hệ thông thông tin theo chương trình, kê hoạch, hợp đồng, thỏa thuận
+hoặc yêu câu của cơ quan có thâm quyên;
+
+g) Thực hiện nhiệm vụ chuyên môn khác phục vụ trực tiếp hoạt động bảo
+vệ an ninh mạng theo quyết định, yêu câu hoặc văn bản giao nhiệm vụ của cơ
+quan có thâm quyên.
+
+2. Việc huy động, khuyến khích tổ chức, cá nhân tham gia bảo vệ an ninh
+mạng quy định tại khoản 1 Điêu này phải bảo đảm đúng thâm quyên, đúng mục
+đích, đúng phạm vi, có thời hạn, có yêu câu bảo mật, chê độ báo cáo và trách
+nhiệm cụ thê theo quy định của pháp luật.
+
+3. Hình thức tham gia bảo vệ an ninh mạng
+
+a) Huy động thông qua quyết định của cơ quan, người có thẩm quyền;
+
+b) Hợp đồng, thỏa thuận, đặt hàng, giao nhiệm vụ, cơ chế cộng đồng hoặc
+hình thức hợp pháp khác theo quy định của pháp luật;
+
+©) Qua nền tảng kết nối tham gia bảo vệ an ninh mạng quy định tại khoản
+8 Điêu này.
+
+4. Thẩm quyền huy động
+
+a) Bộ trưởng Bộ Công an quyết định hoặc ủy quyền việc ban hành quyết
+định theo quy định tại điềm a khoản 3 Điêu này, trường hợp cân huy động đơn
+vị thuộc Bộ Quốc phòng có hoạt động dân sự, kinh tê, Bộ trưởng Bộ Công an
+trao đôi thông nhât với Bộ trưởng Bộ Quôc phòng trước khi quyêt định huy
+động theo quy định tại Nghị định này, trừ trường hợp quy định tại điểm b khoản
+4 Điêu này;
+
+b) Bộ trưởng Bộ Quốc phòng quyết định hoặc ủy quyền việc ban hành
+quyết định theo quy định tại điểm a khoản 3 Điêu này đề phục vụ nhiệm vụ
+quân sự, quôc phòng;
+
+c) Lực lượng chuyên trách bảo vệ an ninh mạng huy động tổ chức, cá nhân
+tham gia bảo vệ an ninh mạng theo quy định tại điểm b hoặc điểm c khoản 3
+Điêu này.
+
+5. Quyết định huy động phải xác định rõ căn cứ huy động, mục tiêu, phạm
+vi, nhiệm vụ, tô chức, cá nhân tham gia, thời gian, thời hạn, yêu câu bảo mật,
+chê độ báo cáo, nghĩa vụ, trách nhiệm có liên quan.
+
+=== Trang 11 ===
+SỐ SỐ H
+
+6. Chủ quản hệ thống thông tin hợp tác với tổ chức, cá nhân tham gia bảo
+vệ an ninh mạng theo quy định tại điêm b hoặc điêm c khoản 3 Điêu này đôi
+với hệ thông thông tin, cơ sở dữ liệu thuộc phạm vi quản lý theo nguyên tắc tự
+nguyện, bình đăng, phôi hợp, chia sẻ thông tin, hô trợ kỹ thuật và tuân thủ quy
+định của pháp luật.
+
+7. Hợp tác tự nguyện tham gia bảo vệ an ninh mạng
+
+a) Khuyến khích cơ quan, tổ chức, doanh nghiệp, tổ chức xã hội nghề
+nghiệp, cơ sở nghiên cứu, cơ sở đào tạo, chuyên gia và cá nhân có năng lực
+chuyên môn hình thành mạng lưới, liên minh tham gia bảo vệ an ninh mạng
+theo nguyên tắc tự nguyện, bình đăng, phôi hợp, chia sẻ thông tin, hỗ trợ kỹ
+thuật và tuân thủ quy định của pháp luật;
+
+b) Mạng lưới, liên minh tham gia bảo vệ an ninh mạng được tổ chức theo
+ngành, lĩnh vực, địa bàn, khu vực, nhóm hệ thông thông tin, chuỗi cung ứng sô,
+hạ tâng sô hoặc theo chuyên đê, chuyên môn kỹ thuật, mục tiêu hồ trợ bảo vệ
+an ninh mạng cụ thê;
+
+c) Quy chế hoạt động hoặc thỏa thuận tham gia mạng lưới, liên minh bảo
+vệ an ninh mạng phải xác định tôi thiêu mục tiêu, phạm vi hoạt động; (hành
+viên, điêu kiện tham gia, châm dứt tham gia; đâu môi điêu phôi; cơ chê phôi
+hợp và chia sẻ thông tin; nguyên tặc bảo mật; cơ chê huy động nguồn lực, hồ
+trợ kỹ thuật, huân luyện, diễn tập, cảnh báo và giải quyêt vướng mắc.
+
+8. Nền tảng kết nối tham gia bảo vệ an ninh mạng
+
+D8) Nền tảng kết nối là sản phẩm, dịch vụ công nghệ thông tin hỗ trợ liên
+kêt, chia sẻ thông tin, dữ liệu, phôi hợp hành động, phân phôi nhiệm vụ, kêt nôi
+chuyên gia, huy động cộng đồng trên không gian mạng tham gia nhiệm vụ bảo
+vệ an ninh mạng, an ninh dữ liệu;
+
+b) Tổ chức, doanh nghiệp cung cấp nền tảng kết nối tham gia bảo vệ an
+ninh mạng phải có giây phép kinh doanh dịch vụ an ninh mạng.
+
+9. Tổ chức, doanh nghiệp, cá nhân được huy động tham gia bảo vệ an ninh
+mạng theo nhiệm vụ cụ thê, trong thời hạn xác định và được bảo đảm quyền,
+lợi ích hợp pháp.
+
+Điều 12. Huy động, phối hợp lực lượng bảo vệ an ninh mạng tham gia
+săn tìm, phát hiện và báo cáo điểm yếu, lỗ hồng bảo mật
+
+1. Khuyến khích lực lượng bảo vệ an ninh mạng, cơ quan, tổ chức, doanh
+nghiệp chủ quản hệ thông thông tin thiết lập cơ chế, chương trình, kế hoạch
+hoặc hoạt động săn tìm, phát hiện, xác minh, phân loại, báo cáo và điều phối
+xử lý điểm yêu, lỗ hông bảo mật đôi với hệ thông thông tin, cơ sở dữ liệu, nền
+tảng sô thuộc phạm vi quản lý theo quy định của pháp luật.
+
+=== Trang 12 ===
+: : 12
+
+2. Việc huy động, phối hợp lực lượng bảo vệ an ninh mạng, tổ chức, cá
+nhân có năng lực phù hợp tham gia săn tìm, phát hiện và báo cáo điêm yêu, lỗ
+hông bảo mật chỉ được thực hiện trong phạm vi hệ thông thông tin, cơ sở dữ
+liệu, nên tảng sô được cơ quan, tô chức, doanh nghiệp chủ quản cho phép theo
+chương trình, kê hoạch, hợp đông, thỏa thuận, đặt hàng, giao nhiệm vụ hoặc
+hình thức hợp pháp khác.
+
+.. 3. Việc công bố chương trình săn tìm, phát hiện và báo cáo điểm yếu, lỗ
+hông bảo mật được thực hiện thông qua nên tảng quy định tại khoản 8 Điều I1
+Nghị định này, thông qua dịch vụ an ninh mạng theo quy định của pháp luật
+hoặc thông qua hình thức công bô chính thức khác của cơ quan, tô chức, doanh
+nghiệp chủ quản hệ thông thông tin.
+
+4, Tổ chức, cá nhân tham gia săn tìm, phát hiện và báo cáo điểm yếu, lỗ
+hông bảo mật có trách nhiệm:
+
+a) Thực hiện đúng phạm vị, thời hạn, phương thức và yêu cầu kỹ thuật
+được cơ quan, tô chức, doanh nghiệp chủ quản hệ thông thông tin cho phép;
+
+._b) Không công bố, chia sẻ, mua bán, chuyển giao trái phép thông tin về
+điêm yêu, lỗ hông bảo mật;
+
+._.©) Không khai thác vượt quá mức cần thiết để chứng minh sự tổn tại của
+điêm yêu, lỗ hông bảo mật;
+
+d) Không làm gián đoạn, cản trở, phá hoại hoặc gây ảnh hưởng đến hoạt
+động bình thường của hệ thông thông tin, cơ sở dữ liệu, nên tảng số;
+
+đ) Tuân thủ quy định của pháp luật về bảo vệ bí mật nhà nước, bảo vệ dữ
+liệu cá nhân, bảo vệ bí mật kinh doanh, bảo vệ quyên và lợi ích hợp pháp của
+cơ quan, tô chức, cá nhân có liên quan.
+
+5. Cơ quan, tổ chức, doanh nghiệp chủ quản hệ thống thông tin có
+trách nhiệm:
+
+a) Xác định rõ phạm vi, điều kiện, phương thức, yêu cầu kỹ thuật và giới
+hạn được phép săn tìm, phát hiện điềm yêu, lỗ hông bảo mật trong chương trình,
+kê hoạch, hợp đông, thỏa thuận, đặt hàng hoặc giao nhiệm vụ;
+
+__ b) Tiếp nhận, xác minh, phân loại, xử lý hoặc phối hợp xử lý thông tin về
+điểm yêu, lỗ hông bảo mật được báo cáo;
+
+c) Áp dụng kịp thời biện pháp khắc phục đối với điểm yếu, lỗ hỗng bảo
+mật đã được xác minh;
+
+d) Bảo mật thông tin về tổ chức, cá nhân báo cáo điểm yếu, lỗ hổng bảo
+mật theo quy định của pháp luật;
+
+=== Trang 13 ===
+N c 13
+
+đ) Báo cáo lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công
+an trong trường hợp điêm yêu, lô hông bảo mật có khả năng ảnh hưởng đên an
+ninh quôc gia, trật tự, an toàn xã hội, hệ thông thông tin quan trọng về an ninh
+quốc gia, dữ liệu quan trọng hoặc dữ liệu cá nhân theo quy định của pháp luật.
+
+__ 6, Cơ quan, tổ chức, doanh nghiệp, cá nhân khi phát hiện điểm yếu, lỗ
+hông bảo mật của hệ thông thông tin, cơ sở dữ liệu, nên tảng sô không thuộc
+phạm vi quản lý hoặc không thuộc phạm vi được cho phép săn tìm, phát hiện
+có trách nhiệm thông báo cho chủ quản hệ thông thông tin, lực lượng chuyên
+trách bảo vệ an ninh mạng thuộc Bộ Công an hoặc cơ quan có thâm quyên khác
+theo quy định của pháp luật; không được tự ý khai thác, công bô, chia sẻ, mua
+bán, chuyên giao thông tin vê điêm yêu, lỗ hông bảo mật.
+
+7. Việc ghi nhận kết quả, chỉ trả thù lao, hỗ trợ chỉ phí hoặc tiền thưởng
+cho tô chức, cá nhân phát hiện, báo cáo điêm yêu, lỗ hông bảo mật được thực
+hiện trên cơ sở chương trình, kê hoạch, hợp đông, thỏa thuận, đặt hàng, giao
+nhiệm vụ hoặc nguồn kinh phí hợp pháp khác; bảo đảm đúng thâm quyên, đúng
+đôi tượng, đúng nội dung chi, công khai, minh bạch và phù hợp với quy định
+của pháp luật.
+
+8. Bộ Công an chủ trì, phối hợp với Bộ Quốc phòng, Bộ Tài chính và cơ
+quan có liên quan hướng dẫn điêu kiện, quy trình, thủ tục huy động, phôi hợp
+lực lượng bảo vệ an ninh mạng tham gia săn tìm, phát hiện và báo cáo điểm
+yêu, lỗ hông bảo mật; việc tiêp nhận, xác minh, phân loại, lưu vết, bảo toàn dữ
+liệu, báo cáo, xử lý, khăc phục lỗ hông bảo mật; việc ghi nhận kêt quả, hỗ trợ
+chi phí, chi trả thù lao hoặc tiên thưởng theo quy định của pháp luật.
+
+„ „ - Chương II
+CHINH SÁCH ĐÁI NGỌ, THU HUT NHÂN TÀI ĐÓI VỚI
+
+LỰC LƯỢNG CHUYÊN TRÁCH BẢO VỆ AN NINH MẠNG
+
+Điều 13. Nguyên tác áp dụng chính sách đãi ngộ, thu hút nhân tài
+trong lực lượng chuyên trách bảo vệ an ninh mạng
+
+1. Chính sách đãi ngộ, thu hút nhân tài trong lực lượng chuyên trách bảo
+vệ an ninh. mạng được áp dụng đôi với các đôi tượng quy định tại Nghị định
+này, bao gôm:
+
+a) Người đang thuộc lực lượng chuyên trách bảo vệ an ninh mạng:
+
+b) Người chưa thuộc lực lượng chuyên trách bảo vệ an ninh mạng nhưng
+được xem xét tuyên dụng, tiệp nhận, bô trí, sử dụng hoặc ký hợp đồng để tham
+gia thực hiện nhiệm vụ trong lực lượng chuyên trách bảo vệ an ninh mạng.
+
+2. Việc áp dụng tiền lương, tiền công, thù lao, hỗ trợ tăng thêm, thu nhập
+và chính sách khác đôi với từng đôi tượng được thực hiện theo hình thức tuyển
+
+=== Trang 14 ===
+" : 14
+dụng, tiếp nhận, bố trí, sử dụng hoặc ký kết hợp đồng, bảo đảm không trùng
+lặp chê độ, chính sách và phù hợp với nguôn kinh phí hợp pháp.
+
+3. Việc áp dụng chính sách phải bảo đảm các nguyên tắc sau đây:
+
+a) Đúng đối tượng, đúng tiêu chí, tiêu chuẩn, điều kiện, đúng thâm quyền
+và đúng quy định của pháp luật;
+
+b) Phù hợp với vị trí việc làm, chức danh, chức vụ, tính chất nhiệm vụ,
+mức độ công hiên, kêt quả thực hiện nhiệm vụ và yêu câu xây dựng, phát triển
+lực lượng chuyên trách bảo vệ an ninh mạng;
+
+c) Công khai, minh bạch, khách quan, công bằng, hiệu quả;
+
+d) Gắn với yêu cầu bảo vệ bí mật nhà nước, bảo đảm an ninh mạng, an
+ninh dữ liệu, an ninh thông tin mạng và yêu câu bảo vệ chính trị nội bộ.
+
+4. Việc tiếp tục áp dụng, điều chỉnh, gia hạn, tạm dừng hoặc chấm dứt áp
+dụng chính sách được thực hiện trên cơ sở kết quả rà soát, đánh giá định kỳ
+hoặc khi có thay đôi vê vị trí việc làm, nhiệm vụ được giao, tô chức bộ máy,
+biên chê hoặc điêu kiện áp dụng chính sách.
+
+5. Không áp dụng hoặc chấm dứt áp dụng chính sách quy định tại Chương
+này đôi với trường hợp không còn đáp ứng tiêu chí, tiêu chuân, điêu kiện; vi
+phạm pháp luật; vi phạm quy định về bảo vệ bí mật nhà nước, bảo đảm an
+ninh mạng, an ninh dữ liệu, an ninh thông tin mạng; hoặc đang bị xem xét xử
+lý kỷ luật, đang châp hành hình thức kỷ luật, trừ trường hợp pháp luật có quy
+định khác.
+
+Điều 14. Tiêu chí, tiêu chuẩn, điều kiện áp dụng chính sách đãi ngộ
+đối với lực lượng chuyên trách bảo vệ an ninh mạng
+
+1. Đối tượng áp dụng chính sách đãi ngộ theo Điều này là người đang
+thuộc lực lượng chuyên trách bảo vệ an ninh mạng và đáp ứng các tiêu chí, tiêu
+chuân, điêu kiện sau đây:
+
+a) Được cơ quan có thâm quyền tuyển dụng, tiếp nhận, bồ trí vào biên chế,
+vị trí việc làm, chức danh, chức vụ hoặc giao nhiệm vụ trong lực lượng chuyên
+trách bảo vệ an ninh mạng;
+
+_b) Có phẩm chất chính trị, đạo đức, ý thức tổ chức kỷ luật, trách nhiệm
+nghề nghiệp đáp ứng yêu câu nhiệm vụ;
+
+c) Có trình độ chuyên môn, nghiệp vụ, kỹ năng phù hợp với lĩnh vực an
+ninh mạng, an ninh thông ũn mạng, công nghệ thông tin, điện tử, viễn thông,
+mật mã, điều tra sô, pháp y số, ứng cứu sự cô mạng, phân tích mã độc, nghiên
+cứu lỗ hông bảo mật, bảo đảm an ninh dữ liệu hoặc lĩnh vực công nghệ cao
+khác có liên quan trực tiêp;
+
+=== Trang 15 ===
+R.Ẻ Q 15
+
+d) Trực tiếp thực hiện nhiệm vụ bảo vệ an ninh mạng theo quy định tại
+khoản 2 Điêu 5 Nghị định này.
+
+2. Việc xác định mức đãi ngộ đối với đối tượng quy định tại khoản 1 Điều
+này phải gắn với tính chât nhiệm vụ, cường độ công việc, mức độ phức tạp về
+kỹ thuật, yêu câu trực sẵn sàng, ứng cứu, xử lý khân câp và yêu câu bảo mật
+đặc biệt.
+
+3. Chính sách đãi ngộ theo Điều này không áp dụng đối với người chưa
+thuộc lực lượng chuyên trách bảo vệ an ninh mạng và đang được xem xét áp
+dụng chính sách thu hút nhân tài quy định tại Điều 15 của Nghị định này.
+
+Điều 15. Tiêu chí, tiêu chuẩn, điều kiện áp dụng chính sách thu hút
+nhân tài vào lực lượng chuyên trách bảo vệ an ninh mạng
+
+1. Đối tượng áp dụng chính sách thu hút nhân tài theo Điều này là người
+chưa thuộc lực lượng chuyên trách bảo vệ an ninh mạng, được xem xét tuyên
+dụng, tiêp nhận, bô trí, sử dụng hoặc ký hợp đông đề tham gia thực hiện nhiệm
+vụ trong lực lượng chuyên trách bảo vệ an ninh mạng, khi đáp ứng một trong
+các tiêu chí, tiêu chuẩn, điêu kiện sau đây:
+
+a) Là chuyên gia, nhà khoa học, kỹ sư, lập trình viên, chuyên gia dữ liệu,
+chuyên gia trí tuệ nhân tạo, chuyên gia mật mã, chuyên gia điện tử - viễn
+thông, chuyên gia bán dẫn, chuyên gia công nghệ lượng tử, chuyên gia phân
+tích mã độc, chuyên gia điêu tra số, chuyên gia ứng cứu sự cô mạng hoặc
+người có trình độ chuyên môn cao trong lĩnh vực có liên quan trực tiếp đến
+bảo vệ an ninh mạng;
+
+.__ b) Có công trình nghiên cứu, sáng chế, giải pháp, sản phẩm, phần mềm,
+nên tảng, mô hình, kêt quả thực tiễn hoặc thành tích nghệ nghiệp được cơ quan,
+tô chức có thâm quyên hoặc giới chuyên môn trong nước, quốc tế ghi nhận;
+
+e) Là sinh viên tốt nghiệp hạng xuất sắc, nhà khoa học trẻ, kỹ sư trẻ tài
+năng, người có thành tích đặc biệt xuât sắc trong học tập, nghiên cứu, thi đấu,
+sáng tạo, phát triên công nghệ thuộc ngành, chuyên ngành phù hợp;
+
+: đ) Có thành tích đặc biệt xuất sắc, vượt trội so với yêu cầu của vị trí dự
+kiên bô trí hoặc có sáng kiên, giải pháp đột phá, tạo ra sản phẩm, kết quả cụ thể
+Có giá trị cao, đóng góp thiết thực cho công tác bảo vệ an ninh mạng;
+
+„ đ) Có uy tín chuyên môn, kinh nghiệm thực tiễn nỗi trội, có khả năng giải
+quyêt các vân đề phức tạp, mới, khó, cấp bách trong lĩnh vực an ninh mạng.
+
+2. Việc áp dụng chính sách thu hút nhân tài phải bảo đảm đúng đối tượng,
+đúng tiêu chuẩn, đúng thâm quyên, công khai, minh bạch, khách quan, hiệu
+quả và găn với yêu câu xây dựng, phát triển lực lượng chuyên trách bảo vệ an
+ninh mạng.
+
+=== Trang 16 ===
+ì l 16
+
+3. Người được xem xét áp dụng chính sách thu hút nhân tài theo Điều này
+chỉ được áp dụng chính sách đãi ngộ quy định tại Điêu 16 của Nghị định này
+sau khi đã được tuyên dụng, tiêp nhận, bô trí hoặc giao nhiệm vụ trong lực
+lượng chuyên trách bảo vệ an ninh mạng theo quy định của pháp luật.
+
+` Điều 16. Chính sách tiền lương, tiền công, thù lao và hỗ trợ tăng thêm
+hăng tháng
+
+1. Người được tuyển chọn, tiếp nhận, bế trí, sử dụng, giao nhiệm vụ hoặc
+ký kết hợp đồng để thực hiện nhiệm vụ trong lực lượng chuyên trách bảo vệ an
+ninh mạng được hưởng tiền lương, tiền công, thù lao, phụ cấp, hỗ trợ và chế độ
+khác theo quy định của pháp luật, phù hợp với hình thức sử dụng, vị trí việc
+làm, chức danh, chức vụ, tính chất nhiệm vụ và kết quả thực hiện nhiệm vụ.
+
+2. Người thuộc biên chế lực lượng chuyên trách bảo vệ an ninh mạng hoặc
+thuộc diện đãi ngộ, thu hút nhân tài, ngoài chế độ tiền lương, phụ cấp và chế
+độ khác theo quy định của pháp luật, được xem xét hưởng hỗ trợ tăng thêm
+hằng tháng theo một trong các mức sau đây:
+
+a) Mức l, tối đa bằng 100% mức lương theo hệ số lương hiện hưởng đối
+với trường hợp thực hiện nhiệm vụ chuyên môn, nghiệp vụ trong lực lượng
+chuyên trách bảo vệ an ninh mạng, có yêu cầu về trình độ, chuyên môn và kết
+quả công việc không thuộc diện quy định tại điểm b và điểm e khoản này;
+
+b) Mức 2, tối đa bằng 200% mức lương theo hệ số lương hiện hưởng đối
+VỚI người trực tiếp thực hiện những nhiệm vụ trong lĩnh vực tham mưu chiến
+lược về bảo vệ an ninh mạng hoặc dự án công nghệ chiến lược; trực tiếp thực
+hiện nhiệm vụ yêu cầu trình độ chuyên môn, nghiệp vụ chuyên sâu, tổ chức
+công tác huấn luyện, đào tạo bảo vệ an ninh mạng; trực tiếp đấu tranh phòng,
+chống hoạt động sử dụng không gian mạng xâm phạm an ninh quốc gia, phòng
+chống gián điệp mạng, khủng bố mạng, chiến tranh mạng, tội phạm mạng; xây
+dựng, triển khai quy trình nghiệp vụ quan trọng có yêu cầu bảo mật, kỹ thuật
+cao; nghiên cứu, phát triển, vận hành, bảo vệ hệ thống, nền tảng, công cụ, giải
+pháp công nghệ chiến lược phục vụ bảo vệ an ninh mạng, giám sát, phân tích,
+đánh giá, cảnh báo sớm các nguy cơ đe dọa an ninh mạng quốc gia; thực hiện
+nhiệm vụ có cường độ cao, trực sẵn sàng, xử lý khẩn cấp phục vụ bảo vệ an
+ninh mạng; tổ chức thực hiện nhiệm vụ bảo vệ hệ thống thông tin quan trọng
+về an ninh quốc gia, bảo đảm an ninh dữ liệu, an ninh thông tin mạng; hoặc có
+sản phẩm đầu ra phục vụ trực tiếp công tác quản lý, chỉ đạo, điều hành, tác
+chiến, bảo vệ an ninh mạng;
+
+c) Mức 3, tối đa bằng 300% mức lương theo hệ số lương hiện hưởng đối
+với người trực tiếp nghiên cứu, phát triển, làm chủ ứng dụng công nghệ chiến
+
+=== Trang 17 ===
+: 17
+lược, sản phẩm công nghệ chiến lược hoặc công nghệ mới có tác động trực tiếp
+đến an ninh quốc gia; trực tiếp nghiên cứu, phát triển sản phẩm, giải pháp công
+nghệ, mô hình, đề án, dự án chiến lược có giá trị đột phá đối với bảo vệ an ninh
+mạng; thực hiện nhiệm vụ có yêu cầu bảo mật đặc biệt, cường độ đặc biệt cao,
+tự chủ ứng dụng, xử lý tình huống khẩn cấp 24/7 hoặc nhiệm vụ có ảnh hưởng
+lớn đến an ninh quốc gia, trật tự, an toàn xã hội.
+
+3. Trường hợp người được hưởng hỗ trợ tăng thêm hằng tháng không áp
+dụng chế độ tiền lương theo hệ số lương hoặc pháp luật về tiền lương thay đôi
+căn cứ tính lương, mức hỗ trợ được xác định theo căn cứ tương ứng phù hợp
+với quy định của pháp luật về tiền lương, ngân sách nhà nước.
+
+4. Người không thuộc biên chế nhưng được bố trí, sử dụng, giao nhiệm vụ
+hoặc ký kết hợp đồng để thực hiện nhiệm vụ trong lực lượng chuyên trách bảo
+vệ an ninh mạng được hưởng, tiền công, thù lao, hỗ trợ chi phí trực tiếp, hợp lý,
+cần thiết và chế độ khác phù hợp với trình độ chuyên môn, tính chất nhiệm vụ,
+mức độ đóng góp, kết quả thực hiện nhiệm vụ, theo thỏa thuận, hợp đồng, quyết
+định giao nhiệm vụ hoặc quyết định của cơ quan có thâm quyền.
+
+5. Việc áp dụng chính sách quy định tại Điều này phải bảo đảm đúng đối
+tượng, đúng điều kiện, đúng thâm quyền, phù hợp với vị trí việc làm, chức
+danh, chức vụ, tính chất nhiệm vụ, mức độ cống hiến và kết quả thực hiện
+nhiệm vụ; phù hợp với khả năng cân đối ngân sách nhà nước và nguôồn kinh phí
+hợp pháp khác theo quy định của pháp luật.
+
+6. Trường hợp một người đồng thời đáp ứng điều kiện hưởng nhiều mức
+hỗ trợ tăng thêm hằng tháng hoặc nhiều chính sách hỗ trợ, đãi ngộ có cùng tính
+chất, mục đích thì chỉ được hưởng một mức cao nhất, trừ trường hợp pháp luật
+có quy định khác.
+
+7. Khoản hỗ trợ hằng tháng quy định tại khoản 2 Điều này được trả cùng
+kỳ lương; không dùng làm căn cứ để tính đóng, hưởng chế độ bảo hiểm xã hội
+và được miễn thuế thu nhập cá nhân cùng các nghĩa vụ tài chính khác đối với
+Nhà nước.
+
+8. Kinh phí thực hiện chính sách quy định tại Điều này được bảo đảm từ
+ngân sách nhà nước trong phạm vi dự toán được cấp có thâm quyền giao và
+nguồn kinh phí hợp pháp khác theo quy định của pháp luật. Việc lập dự toán,
+phân bồ, quản lý, sử dụng, thanh toán, quyết toán kinh phí thực hiện theo quy
+định của pháp luật về ngân sách nhà nước và pháp luật có liên quan.
+
+9. Bộ trưởng Bộ Công an, Bộ trưởng Bộ Quốc phòng, trong phạm vi chức
+năng, nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Tài chính và cơ
+
+=== Trang 18 ===
+: : 18
+quan có liên quan quy định hoặc hướng dẫn tiêu chí xác định đối tượng, nhóm
+vị trí việc làm, mức hỗ trợ, thời gian hưởng, nguồn kinh phí, trình tự, thủ tục,
+thâm quyền quyết định, cơ chế rà soát, kiểm tra, đánh giá, thanh toán và quyết
+toán việc thực hiện chính sách quy định tại Điều này.
+
+Điều 17. Chính sách đào tạo, bồi dưỡng, sử dụng và phát triển
+
+1. Đối tượng thuộc diện đãi ngộ, thu hút nhân tài trong lực lượng chuyên
+trách bảo vệ an ninh mạng được ưu tiên đào tạo, bôi dưỡng, cập nhật kiến thức,
+nâng cao trình độ chuyên môn, kỹ năng nghiệp vụ, năng lực quản lý, chỉ huy,
+nghiên cứu, phát triên và hợp tác quốc tê phù hợp với yêu cầu nhiệm vụ.
+
+2. Căn cứ phẩm chất, năng lực, trình độ, kết quả thực hiện nhiệm vụ và
+yêu câu xây dựng lực lượng, đôi tượng thuộc diện đãi ngộ, thu hút nhân tài
+được xem xét bô trí, sử dụng vào vị trí việc làm phù hợp; được quy hoạch, bồ
+nhiệm, giao nhiệm vụ, giao đề án, giao nhiệm vụ trọng điêm, biệt phái, luân
+chuyên hoặc tạo điều kiện phát triên nghệ nghiệp theo quy định của pháp luật.
+
+3. Đối tượng có thành tích đặc biệt xuất sắc, năng lực nổi trội, có sản phẩm,
+công trình hoặc kêt quả công tác có giá trị cao được ưu tiên xem xét đưa vào
+diện trọng dụng, giao nhiệm vụ quan trọng, chiên lược hoặc xem xét tiêp tục
+áp dụng cơ chê, chính sách phù hợp theo quy định của pháp luật.
+
+4. Việc đào tạo, bồi dưỡng, SỬ dụng và phát triển phải bảo đảm đúng mục
+tiêu, đúng đôi tượng, hiệu quả, thiệt thực, găn với yêu câu nhiệm vụ, vị trí việc
+làm và định hướng xây dựng nguôn nhân lực chất lượng cao trong lực lượng
+chuyên trách bảo vệ an ninh mạng.
+
+- Chương IV
+TÔ CHỨC THỰC HIỆN
+
+Điều 18. Kinh phí thực hiện
+
+1. Kinh phí thực hiện Nghị định được bảo đảm từ ngân sách nhà nước theo
+phân câp ngân sách hiện hành, trong dự toán hăng năm của cơ quan, đơn vị
+được giao nhiệm vụ; vôn đâu tư công theo kê hoạch được câp có thâm quyên
+phê duyệt; và các nguôn kinh phí hợp pháp khác theo quy định của pháp luật.
+
+2. Các khoản hỗ trợ tăng thêm hằng tháng, tiền công, thù lao, hỗ trợ và thu
+nhập đôi với cá nhân thuộc chỉ thường xuyên, được bô trí trong dự toán chỉ
+thường xuyên hăng năm của cơ quan, đơn vị; không sử dụng vốn đầu tư công
+đê ch trả các khoản này.
+
+3. Các nhiệm vụ đầu tư hạ tầng kỹ thuật, hệ thống công nghệ, cơ sở dữ
+liệu, trang thiệt bị, công cụ kỹ thuật chuyên dụng và các dự án đâu tư khác phục
+vụ bảo vệ an ninh mạng được bô trí từ nguôn vôn đâu tư theo quy định của
+pháp luật vê đâu tư công và pháp luật có liên quan.
+
+=== Trang 19 ===
+¬ 19
+
+Điều 19. Tổ chức thực hiện
+
+1. Bộ Công an chủ trì, phối hợp với Bộ Quốc phòng, bộ, ngành, địa phương
+tô chức thực hiện Nghị định này; ban hành theo thâm quyên hoặc trình câp có
+thâm quyên ban hành văn bản hướng dẫn các nội dung được giao trong Nghị
+định này.
+
+2. Bộ Quốc phòng chủ trì thực hiện các nhiệm vụ thuộc phạm vi chức
+năng, nhiệm vụ, quyên hạn và hệ thông thông tin quân sự; phôi hợp với Bộ
+Công an và các cơ quan liên quan trong tô chức thực hiện Nghị định này.
+
+Ban Cơ yếu Chỉnh phủ giúp Bộ trưởng Bộ Quốc phòng tổ chức thực hiện
+Nghị định này trong phạm vi chức năng, nhiệm vụ, quyên hạn được giao.
+
+`3. Bộ Nội vụ, Bộ Tài chính, Bộ Khoa học và Công nghệ và các bộ, cơ
+quan:có liên quan trong phạm vi chức năng, nhiệm vụ, quyên hạn của mình có
+trách nhiệm phôi hợp, hướng dân và tô chức thực hiện Nghị định này theo quy
+định của pháp luật.
+
+4. Các bộ, ngành, địa phương, cơ quan, tô chức, doanh nghiệp có trách
+nhiệm tô chức thực hiện; xác định đâu môi phôi hợp; xây dựng, rà soát, cập
+nhật quy chê nội bộ và bảo đảm điều kiện đề thực hiện nhiệm vụ bảo vệ an ninh
+mạng theo quy định của pháp luật.
+
+5. Cơ quan, đơn vị trực tiếp thực hiện chính sách, nhiệm vụ quy định tại
+Nghị định này chịu trách nhiệm vê việc xác định đôi tượng, điêu kiện, mức
+hưởng, phạm vi nhiệm vụ, thời hạn, kêt quả thực hiện; quản lý, sử dụng kinh
+phí đúng mục đích, đúng chê độ, hiệu quả và đúng quy định của pháp luật.
+
+6. Tổ chức, cá nhân được tuyển chọn, tiếp nhận, bố trí, sử dụng, giao
+nhiệm vụ, đặt hàng, ký hợp đồng hoặc huy động tham gia bảo vệ an ninh mạng
+có trách nhiệm thực hiện đúng phạm vi, nội dung, thời hạn, yêu câu chuyên
+môn, yêu câu bảo mật và kêt quả đầu ra đã được xác định; chịu trách nhiệm
+pháp lý đôi với hành vi vi phạm và kết quả thực hiện nhiệm vụ theo quy định
+của pháp luật.
+
+7. Việc thực hiện Nghị định này phải bảo đảm đúng đối tượng, đúng mục
+tiêu, đúng thâm quyên, công khai, minh bạch trong phạm vi phù hợp với yêu
+câu bảo vệ bí mật nhà nước, bí mật công tác; không làm phát sinh tô chức, bộ
+máy, biên chê mới trái quy định; không chỗng lặp, không hưởng trùng chế độ,
+chính sách có cùng tính chất, mục đích.
+
+Điều 20. Hiệu lực thi hành
+
+1. Nghị định này có hiệu lực thi hành từ ngày 19 tháng 8 năm 2026.
+
+2. Kế từ ngày Nghị định này có hiệu lực thi hành, các quy định trước đây
+trái với Nghị định này hết hiệu lực thi hành.
+
+=== Trang 20 ===
+l 20
+Điều 21. Trách nhiệm thi hành
+Bộ trưởng các Bộ: Công an, Quốc phòng, Tài chính, Nội vụ; Bộ trưởng,
+
+Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân cấp tỉnh và cơ quan,
+tô chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.
+
+Nơi nhận: TM. CHÍNH PHỦ
+
+- Ban Bí thư Trung ương Đảng; § ỚN
+
+- Thủ tướng, các Phó Thủ tướng Chính phủ; ve. Ta ÔNG
+
+- Các bộ, cơ quan ngang bộ; ZẨäG TNG
+
+- HĐND, UBND các tỉnh, thành phố trực thuộc trung ương,Z“<9 xà \
+
+- Văn phòng Trung ương và các Ban của Đảng; ý Z4 “ày <<
+
+- Văn phòng Tổng Bí thư; [>/ X? *% t \
+
+- Văn phòng Chủ tịch nước; : bị Kế „DU V21 _—
+- Hội đông Dân tộc và các Uy ban của Quốc hội; \= Kiáa 2⁄4 J
+
+- NƯời R "Am CÁC CS. 2U AC”
+
+Văn phòng Quôc hội; =-= Ý
+
+- Tòa án nhân dân tôi cao; về s) 7
+
+- Viện kiểm sát nhân dân tối cao; =*“thấm Gia Túc
+
+ˆ Kiểm toán nhà nước; - l
+
+- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+
+- Cơ quan trung ương của các tô chức chính trị - xã hội;
+
+- VPCP: BTCN, các PCN, Trợ lý TTg,
+
+các Vụ, Cục, Công báo;
+- Lưu: VT, TCCV (2b). ¿w
+

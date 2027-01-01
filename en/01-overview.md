@@ -1,6 +1,6 @@
 # Legal Landscape and Compliance Roadmap
 
-> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026; instruments table synced with the catalog §4b on 01/12/2026.
+> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026; instruments table synced with the catalog §4b on 01/12/2026; instruments and deadlines synced 01/01/2027.
 > **Vietnamese source:** [docs/00-tong-quan/tong-quan-luat-116.md](../docs/00-tong-quan/tong-quan-luat-116.md) · [docs/00-tong-quan/danh-muc-van-ban.md](../docs/00-tong-quan/danh-muc-van-ban.md) · [docs/00-tong-quan/lo-trinh-tuan-thu.md](../docs/00-tong-quan/lo-trinh-tuan-thu.md) · [docs/00-tong-quan/README.md](../docs/00-tong-quan/README.md)
 
 This page answers three questions: which instruments apply, when they took effect, and which deadlines an organization must plan for. Vietnamese pages checked against the original texts on 24/09/2026. Full Vietnamese texts: [sources/van-ban-goc/](../sources/van-ban-goc/README.md).
@@ -17,8 +17,12 @@ This page answers three questions: which instruments apply, when they took effec
 | **Decree 356/2025** guiding the PDPL — issued 31/12/2025 | **01/01/2026** (Art. 42.1 Decree 356) | **Decree 13/2023 ceases to be effective on 01/01/2026** (Art. 42.2 Decree 356) | Lists of basic and sensitive data (Art. 3–4), staff requirements (Art. 13–14), impact assessment and transfer dossiers (Art. 17–20), processing services (Art. 21–27), breach notices (Art. 28–29) |
 | **Resolution 22/2026** — issued 29/4/2026 | **29/4/2026 to the end of 01/3/2027** (Art. 6.1 Resolution 22) | Prevails over other texts on the same procedures while in force (Art. 6.2) | Appendix I.7: licensing of network information security products and services, certificate for personal data processing services, filing of personal data impact assessments moved from MPS to provincial police |
 | **TCVN 14423:2026** — published by Decision 3243/QĐ-BKHCN of 24/7/2026 [TO VERIFY number and date] | Per the publishing decision | Replaces **TCVN 14423:2025 and TCVN 11930:2017** (foreword) | Basic requirements per level: clause 3 (Level 1), 4 (Level 2), 5 (Level 3), 6 (Level 4), 7 (Level 5), Appendix A (physical security). Referred to in Art. 28.1, 28.4, 29.1, 30.1 Decree 331. Copyrighted — not stored in the repository |
-| Decree 329/2026 (cybersecurity forces) and Decree 332/2026 (cybersecurity products and services business) | [TO VERIFY] | [TO VERIFY] | Full texts not in the repository; the toolkit does not cite their articles |
-| **Law on Data Security** — passed 20/11/2026 (law number not yet known) | **01/7/2027** as reported [TO VERIFY] | [TO VERIFY] | Five data risk levels, data security audits from level 3. Full text not in the repository; the toolkit does not cite its articles — see [gray-areas.md](gray-areas.md) C20. Other instruments detected but not yet available in full (Decrees 327, 341, 343/2026; Decision 1964/QĐ-TTg on the Cybersecurity Assurance Index): Vietnamese catalog §4b |
+| **Decree 329/2026** (cybersecurity forces) | **19/8/2026** (Art. 20.1) | Earlier contrary rules end (Art. 20.2) | Standing forces include units in enterprises (Art. 6.1); the system owner decides staffing and issues operating rules (Art. 6.5); outsourcing allowed (Art. 6.2(c)) |
+| **Decree 332/2026** (cybersecurity products and services business) | **19/8/2026** (Art. 20) | No repeal clause for Decree 108/2016 [TO VERIFY] | Licensing of vendors (Art. 5–9). Fees: Circular 152/2026/TT-BTC |
+| **Decree 327/2026** (handling unlawful information and acts in cyberspace) | **19/8/2026** (Art. 15) | — | Duties of system owners and service providers (Art. 5–7) — see [04-enterprise-obligations.md](04-enterprise-obligations.md) |
+| **Decree 392/2026** (procedures on security and social order) | **15/11/2026** (Art. 48) | **Amends Decree 356** Art. 17–20, 25, 26; replaces the matching part of Resolution 22 | DPIA, cross-border and certificate procedures — see [06-personal-data.md](06-personal-data.md) §3.2 |
+| **Law on Data Security** (Law 39/2026/QH16) — passed 20/11/2026 | **01/7/2027** (Art. 27.1) | Amends Law 116 (Art. 2.3, 26, 28), the Law on Data and the Law on Cipher (Art. 26) | Five data risk levels, impact assessment and audit from level 3, cross-border rules by level, 24/36-month transition — see [gray-areas.md](gray-areas.md) C20 |
+| **Law 24/2026/QH16** and **Law 34/2026/QH16** amending the Law on Investment | **01/3/2027**; 31/3/2027 with later dates for some items | Law 24 **replaces Appendix IV** (137 items instead of 198) | Renumbers the list behind the Level 2/3 boundary — see [02-security-levels.md](02-security-levels.md) §7 |
 | **Law on Investment 2025** (Law 143/2025/QH15) — passed 11/12/2025 | **01/3/2026**; Art. 7 and **Appendix IV** (list of conditional business lines) from **01/7/2026** (Art. 51.1–51.2) | Law on Investment 61/2020 ends 01/3/2026, except its Art. 7 and old Appendix IV, which end 01/7/2026 (Art. 51.4) | Appendix IV is the list referred to by Art. 12.2(a), 13.2(a) Decree 331 (Level 2/3 boundary). Relevant items: 98 telecommunications services; 111 cybersecurity products and services; 194–196 data intermediary, data analysis and aggregation, data exchange; 198 personal data processing services |
 
 **External references with full texts in `sources/`** (checked 29/09/2026; list in the Vietnamese catalog §3a): Labor Code 45/2019 as consolidated by 18/VBHN-VPQH (Art. 21.2, 118–119, 123–125, 129–130); Criminal Code as consolidated by 135/VBHN-VPQH (Art. 159, 286–289 — no separate personal data offence); Law 04/2017 on SME support (scanned PDF only) and Decree 80/2021 (SME thresholds); Decree 30/2020 on clerical work (binding only on state bodies and state-owned enterprises, Art. 2.1); Law on Enterprises 59/2020 Art. 43 (seals; not amended by Law 03/2022 or Law 76/2025). Sector texts available but not yet reviewed into the toolkit: Law on E-commerce 122/2025/QH15 (effective 01/7/2026), Decree 147/2024 on Internet services and online information, Circular 09/2020/TT-NHNN on information system security in banking.
@@ -33,7 +37,7 @@ flowchart TD
     N333["Decree 333/2026<br/>measures, service providers,<br/>IP, training"]
     N330["Decree 330/2026<br/>penalties (cyber + personal data)"]
     N356["Decree 356/2025<br/>guides PDPL"]
-    NQ22["Resolution 22/2026<br/>MPS procedures<br/>29/4/2026 – 01/3/2027"]
+    NQ22["Resolution 22/2026<br/>MPS procedures<br/>29/4/2026 – 01/3/2027;<br/>personal data part replaced by<br/>Decree 392 from 15/11/2026"]
     TCVN["TCVN 14423:2026<br/>requirements by level"]
     L116 --> N331 & N333 & N330
     L91 --> N356 & N330
@@ -53,7 +57,7 @@ Key overlap: Level 2 and Level 3 criteria use the number of data subjects of **b
 | Decree 53/2022 (scanned PDF only in `sources/`) | [TO VERIFY] | Appraisal or readiness dossiers accepted before 19/8/2026 (Art. 31 Decree 333) |
 | Decree 13/2023 (personal data) | Ended 01/01/2026 (Art. 42.2 Decree 356) | Existing consents need not be re-collected; filed impact assessments remain usable but must be updated (Art. 39 PDPL) |
 | TCVN 14423:2025, TCVN 11930:2017 | Replaced by TCVN 14423:2026 | Not for new plans. "Network information security" in standards is read as "cybersecurity" under Decree 331 (Art. 39.2 Decree 331) |
-| Decree 108/2016 (security product and service business) | [TO VERIFY] — Resolution 22 still simplifies its procedures | Checking a vendor license issued before 01/7/2026 (Art. 45.2 Law 116) |
+| Decree 108/2016 (security product and service business) | Not for new filings: Decree 332/2026 sets the conditions from 19/8/2026, without a repeal clause [TO VERIFY] | Checking a vendor license issued before 01/7/2026 (Art. 45.2 Law 116) |
 | Circular 12/2022/TT-BTTTT guiding Decree 85/2016 (full text in `sources/`) | Guides Decree 85/2016, which details the expired Law 86/2015; no separate repeal found [TO VERIFY] | Method and precedent only, not a legal basis |
 | Law on Investment 61/2020 (consolidated text 09/VBHN-VPQH, in `sources/`) | Ended 01/3/2026; Art. 7 and old Appendix IV end 01/7/2026 (Art. 51.4 Law 143/2025) | Comparing the old list of conditional business lines; cite Law 143/2025 instead |
 
@@ -72,7 +76,7 @@ Where a law assigns a topic to MPS and no text exists yet, the toolkit writes "p
 | List of information systems critical to national security | Art. 9.1, 9.4 Law 116 (Prime Minister) | Self-review against Art. 16–17 Decree 331 |
 | Specialized training framework and certificates | Art. 24.5, 24.6, 29.1, 29.3 Decree 333 | See [04-enterprise-obligations.md](04-enterprise-obligations.md) |
 | National technical regulation on cybersecurity | Art. 27.5 Law 116 | [TO VERIFY] |
-| Replacement of Resolution 22 procedures before 01/3/2027 | Art. 4.1(b)–(c) Resolution 22 | Monitor before 01/3/2027 |
+| Criteria for forwarding personal data dossiers to provincial Police | Art. 18.5, 19.5 Decree 356 (as amended by Decree 392/2026) | File with the MPS; keep the forwarding notice |
 | Rules of the national incident response network | Art. 9.8 Decree 333 | [TO VERIFY] |
 
 ## 2. Law on Cybersecurity 2025 in brief
@@ -85,7 +89,7 @@ Law 116 has 8 chapters and 45 articles.
 | II Protection of IS | 8–12 | **Five levels** (Art. 8); IS critical to national security (Art. 9, 11); **tasks and measures by level** (Art. 10); MPS inspection of other IS (Art. 12) | Decree 331; Decree 333 Art. 5–9 |
 | III Preventing violations | 13–22 | Harmful content, espionage, children, malware, cyberattacks, cyberterrorism, emergencies | Decree 333 Art. 11, 13 |
 | IV Protection activities | 23–26 | **Duties of service providers** (Art. 25); data security (Art. 26) | Decree 333 Chapter III |
-| V Standards, products, services | 27–29 | Standards; **licensing** of cybersecurity services (Art. 29) | Decree 332/2026 [TO VERIFY] |
+| V Standards, products, services | 27–29 | Standards; **licensing** of cybersecurity services (Art. 29) | Decree 332/2026; Decree 341/2026 (civil cryptography) |
 | VI Forces and resources | 30–38 | Staffing; **specialized training** (Art. 34); **budget** (Art. 38) | Decree 333 Chapter V |
 | VII Responsibilities | 39–42 | **System owner** (Art. 40); **service providers** (Art. 41); users (Art. 42) | Decree 331 Art. 31–33; Decree 333 |
 | VIII Final | 43–45 | Amendments; effect (Art. 44); **transition** (Art. 45) | Decree 331 Art. 39; Decree 333 Art. 31 |
@@ -194,7 +198,9 @@ Users (Art. 42) must protect their digital account details and comply with autho
 | **Within 60 days** of starting to process personal data | Prepare and file the impact assessment (unless exempt); how this applies to processing that began before 01/01/2026 [TO VERIFY] | Controllers, processors | Art. 21 PDPL; Art. 19.4 Decree 356 |
 | **14/12 → 20/12 → 25/12/2026** | Data cut-off; internal reports; first annual report (Form 08) to the MPS — Level 1–2 included | Designated and operating units → owner | Art. 35.3–35.4 Decree 331 |
 | **31/12/2026** (safe date) | IS under investment before 01/7/2026 complete level appraisal and approval | Investor, owner | Art. 39.1 Decree 331 |
-| **01/3/2027** | Resolution 22 ends — watch for the replacement personal data filing procedure | Controllers | Art. 6.1 Resolution 22 |
+| **In force since 15/11/2026** | New personal data filing procedure: result within 11 working days; update procedures and forms that cite Resolution 22 | Controllers, processors | Art. 42–49 Decree 392 |
+| **01/3/2027** | New list of conditional business lines (137 items) — re-check item numbers in level dossiers | Owners of online services | Art. 1.2, 2.1 Law 24/2026 |
+| **01/7/2027** | Law on Data Security takes effect | Data owners | Art. 27 Law 39/2026 |
 | **30/6/2027** (safe date) | Previously classified IS and IS under investment meet level measures; e-commerce websites and apps redo their filings under Law 122/2025 | Owners; e-commerce operators | Art. 45.1, 45.3 Law 116; Art. 39.1 Decree 331; Art. 41 Law 122 |
 
 ### One-off dates
@@ -211,7 +217,10 @@ Users (Art. 42) must protect their digital account details and comply with autho
 | **19/8/2026** | Decrees 330, 331, 333 take effect. Level-based duties apply from this date, except transitional cases; Decree 330 fines apply to acts from this date | Art. 38 Decree 331; Art. 30 Decree 333; Art. 80, 81.1 Decree 330 |
 | **06 months from 01/7/2026** (safe date **31/12/2026**) | IS **under investment before 01/7/2026** complete level appraisal and approval under Decree 85/2016 | Art. 39.1 (first sentence) Decree 331 |
 | **Before 15/01/2027** (and yearly) | MPS publishes the list of IS by type; owners re-check their classification | Art. 9.2(e) Decree 331 |
-| **01/3/2027** | Resolution 22 ends; MPS due to submit/issue replacement texts | Art. 4.1(b)–(c), 6.1 Resolution 22 |
+| **15/11/2026** | Decree 392/2026 amends the personal data procedures of Decree 356 | Art. 48, 49.3 Decree 392 |
+| **01/3/2027** | Resolution 22 ends (its personal data part was replaced on 15/11/2026). New Appendix IV, 137 items. Law 32/2026 on legal instruments replaces Law 64/2025 | Art. 6.1 Resolution 22; Art. 1.2 Law 24/2026; Art. 81 Law 32/2026 |
+| **01/7/2027** | Law on Data Security 39/2026 and Law 28/2026 on SME development take effect | Art. 27.1 Law 39; Art. 31.1 Law 28 |
+| **24 months from 01/7/2027** (safe date **30/6/2029**) | Systems already operating with data from risk level 3: classify, assess, remedy (SMEs: 36 months, **30/6/2030**); levels 4–5: first audit, monitoring, emergency plan | Art. 27.2 Law 39 |
 | **12 months from 01/7/2026** (safe date **30/6/2027**) | (1) IS **already classified under Law 86/2015** keep their level but must meet Law 116 conditions, standards and measures. (2) IS under investment before 01/7/2026 must meet Decree 331 measures. (3) Products and solutions already in use must meet cybersecurity conditions | Art. 45.1, 45.3 Law 116; Art. 39.1 (second sentence) Decree 331 |
 | **End of 30/6/2027** | E-commerce websites and apps notified or registered before 01/7/2026 may operate under their old filing only until this date; the same applies to registered e-contract certification providers | Art. 41.1–41.2 Law 122 |
 | **24 months from 19/8/2026** (19/8/2028) | State bodies and SOEs review and train the persons in Art. 34.1 Law 116 | Art. 24.8(a) Decree 333 |
@@ -262,8 +271,10 @@ timeline
     25/12/2026 : First annual report to MPS
     31/12/2026 : 6-month safe date - IS under investment approved
     01/3/2027 : Resolution 22 ends
+              : New conditional business list, 137 items (Law 24/2026)
     30/6/2027 : 12-month safe date - level measures in place
               : Old e-commerce filings expire (Art. 41 Law 122)
+    01/7/2027 : Law on Data Security 39/2026 in force
     19/8/2028 : Training deadline, Art. 34.1 persons
     19/8/2029 : Training deadline, Level 3-5 state-sector administrators
     31/12/2030 : End of SME option on DPIA and data protection staff

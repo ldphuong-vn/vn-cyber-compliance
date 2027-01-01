@@ -1,6 +1,6 @@
 # Enterprise Obligations and Data Localization
 
-> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026.
+> **Unofficial English guide.** Condensed from the Vietnamese pages listed below; the Vietnamese version prevails. Vietnamese laws have no official English translation — renderings follow the [glossary](glossary.md). **Synced with Vietnamese version:** 29/09/2026; Decree 327 section synced 01/01/2027.
 > **Vietnamese source:** [docs/05-nghia-vu-lien-quan/nd-333-nghia-vu-doanh-nghiep.md](../docs/05-nghia-vu-lien-quan/nd-333-nghia-vu-doanh-nghiep.md) · [docs/05-nghia-vu-lien-quan/luu-tru-du-lieu-tai-viet-nam-website-saas.md](../docs/05-nghia-vu-lien-quan/luu-tru-du-lieu-tai-viet-nam-website-saas.md)
 
 Decree 333/2026 detailing the Law on Cybersecurity (effective 19/8/2026 — Art. 30 Decree 333) covers: the procedure for applying cybersecurity protection measures (Chapter II), **network information security** for enterprises providing services (Chapter III), **IP address identification** (Chapter IV) and **in-depth cybersecurity training** (Chapter V). This page lists obligations of **organizations and enterprises** only, then answers the most frequent question: *does a website, app, e-commerce platform or SaaS product — possibly hosted on a foreign cloud — have to store data in Vietnam?*
@@ -194,6 +194,18 @@ These may impose **stricter** requirements than Decree 333. The first three were
 | Public sector | Art. 30.1 Decree 163/2024; e-Government cloud criteria | State agency data on data centers/cloud **may only** be stored in Vietnam → SaaS sold to the public sector must in practice run in Vietnam |
 
 Consequence: for domestic social networks, general information websites and online games, Decree 147's "at least 01 server system in Vietnam" **already applies independently of Decree 333** and is a licensing condition — whatever reading of the Art. 19.2 scope is taken in section 3.4. These are also conditional business lines (Appendix IV items 103, 104, 106, 108 Law on Investment 143/2025; e-commerce: item 52), so the service-providing system is Level 3 under Art. 13.2(a) Decree 331.
+
+### Additional duties under Decree 327/2026 (details Art. 14 Law 116; effective 19/8/2026)
+
+Applies to information system owners and to "service providers", defined very broadly: hosting, domain names, VPN, cloud, social networks, websites, banks, payment intermediaries, e-commerce platforms, games, AI and other services in cyberspace (Art. 2.2, 3.1).
+
+- Identify and authenticate users before and during the service; detect accounts not held by their real owner (Art. 5.1(a)).
+- **Report within 24 hours** of detection any cyberattack that harms or threatens national sovereignty, interests or security, or seriously harms social order and safety (Art. 5.1(g)). Art. 31.2(d) Decree 331 requires reporting "immediately" in some cases: follow the shorter deadline.
+- Run proactive controls: review, monitoring, a channel for user reports, access control, logs (Art. 6.1–6.2).
+- On signs of a violation: limit the damage, **preserve electronic data**, notify the specialized force (Art. 6.3).
+- Remove unlawful content on request within **24 hours** (urgent: **06 hours**); otherwise the specialized force may access the system to delete it (Art. 7.2(h)).
+
+Failure may lead to restriction of the system or withdrawal of the domain name (Art. 7.3). Open question on scope: [gray-areas.md](gray-areas.md) C21.
 
 ## 4. Action checklist
 

@@ -1,8 +1,8 @@
 # Nhà cung cấp giải pháp AI vision — bộ tài liệu tuân thủ BVDLCN và phương án hỗ trợ khách hàng
 
-> **Căn cứ:** Luật 91/2025/QH15 Đ2, Đ8, Đ9, Đ11, Đ14, Đ17, Đ19–Đ25, Đ30–Đ33, Đ37–Đ39; NĐ 356/2025/NĐ-CP Đ3–Đ7, Đ10, Đ12, Đ13, Đ15, Đ16, Đ19–Đ23, Đ28, Đ29, Đ41; NĐ 330/2026/NĐ-CP Đ7, Đ39, Đ43, Đ52, Đ55, Đ58, Đ59, Đ61, Đ67, Đ69–Đ71; NĐ 331/2026/NĐ-CP Đ12.2.b, Đ13.2; Luật 134/2025/QH15 Đ3, Đ7, Đ9–Đ15, Đ35; NĐ 142/2026/NĐ-CP Đ6, Đ12, Đ19; QĐ 33/2026/QĐ-TTg · **Đối chiếu văn bản gốc:** 29/09/2026 · **Trạng thái:** Bản thảo luận v0.1 — chưa phải mẫu ban hành
+> **Căn cứ:** Luật 91/2025/QH15 Đ2, Đ8, Đ9, Đ11, Đ14, Đ17, Đ19–Đ25, Đ30–Đ33, Đ37–Đ39; NĐ 356/2025/NĐ-CP Đ3–Đ7, Đ10, Đ12, Đ13, Đ15, Đ16, Đ19–Đ23, Đ28, Đ29, Đ41; NĐ 330/2026/NĐ-CP Đ7, Đ39, Đ43, Đ52, Đ55, Đ58, Đ59, Đ61, Đ67, Đ69–Đ71; NĐ 331/2026/NĐ-CP Đ12.2.b, Đ13.2; Luật 134/2025/QH15 Đ3, Đ7, Đ9–Đ15, Đ35; NĐ 142/2026/NĐ-CP Đ6, Đ12, Đ19; QĐ 33/2026/QĐ-TTg · **Đối chiếu văn bản gốc:** 29/09/2026; QĐ 33 01/01/2027 · **Trạng thái:** Bản thảo luận v0.1 — chưa phải mẫu ban hành
 
-> **Cảnh báo nguồn:** QĐ 33/2026/QĐ-TTg trong `sources/` là bản OCR có lỗi chính tả và **thiếu cột "Đánh giá sự phù hợp"**. Mọi trích dẫn mục I.2, I.3, V.1, VI.6 của QĐ 33 trong tài liệu này **[CẦN ĐỐI CHIẾU]** với PDF ký số trước khi dùng làm căn cứ.
+> **Nguồn QĐ 33/2026/QĐ-TTg:** mục I.2, I.3, V.1, VI.6, VI.22, VI.23 và cột "Đánh giá sự phù hợp" đã đối chiếu với **ảnh trang bản PDF ký số** ngày 01/01/2027. Bản text trong `sources/` vẫn là OCR; trích mục khác thì đối chiếu PDF.
 
 Tài liệu này dành cho **nhà cung cấp giải pháp AI vision**: camera giám sát, phần mềm quản lý video (VMS), nhận diện khuôn mặt, nhận diện biển số (LPR), dùng cho kiểm soát ra vào, chấm công, điểm danh, bãi xe. Tài liệu trả lời ba câu hỏi:
 
@@ -104,7 +104,7 @@ Trong phần lớn tình huống, **khách hàng là bên kiểm soát** (hoặc
 | A3 | **Sổ đăng ký hoạt động xử lý** (dữ liệu nhân viên, khách hàng, dữ liệu trên nền tảng cloud, dữ liệu huấn luyện) | Luôn nên có. Là đầu vào cho A4, A5 | NĐ 356 Đ19.3.c |
 | A4 | **Hồ sơ DPIA** của nhà cung cấp (Mẫu 10), nộp trong 60 ngày; cập nhật 06 tháng, 10 ngày | Khi xử lý DLCN, trừ trường hợp được miễn | Luật 91 Đ21–Đ22; NĐ 356 Đ19–Đ20 |
 | A5 | **Hồ sơ chuyển DLCN xuyên biên giới** (Mẫu 09) | Cloud, hỗ trợ, API AI, công ty mẹ ở nước ngoài | Luật 91 Đ20; NĐ 356 Đ17–Đ18 |
-| A6 | **Hồ sơ xin Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ xử lý DLCN** (đơn, văn bản chỉ định bộ phận BVDLCN, đề án, giấy tờ năng lực) | M3, M4; M2 nếu nhận vận hành | NĐ 356 Đ22–Đ25; NQ 22 Phụ lục I.7 |
+| A6 | **Hồ sơ xin Giấy chứng nhận đủ điều kiện kinh doanh dịch vụ xử lý DLCN** (đơn, văn bản chỉ định bộ phận BVDLCN, đề án, giấy tờ năng lực) | M3, M4; M2 nếu nhận vận hành | NĐ 356 Đ22–Đ25 (sửa bởi NĐ 392/2026 Đ46) |
 | A7 | **Quy trình sự cố DLCN** có nhánh sinh trắc học: báo khách hàng ngay (khi là bên xử lý), hỗ trợ khách báo cơ quan chuyên trách và chủ thể trong 72 giờ | M2–M5 | Luật 91 Đ23.1; NĐ 356 Đ28, Đ29 |
 | A8 | **Báo cáo đánh giá tuân thủ BVDLCN hằng năm** cho hệ thống AI (và cho dịch vụ cloud, nếu có) | Mọi mô hình có xử lý DLCN trong hệ thống AI | NĐ 356 Đ10.5.đ, Đ12.3.d; phạt 20–50 tr (NĐ 330 Đ67.1, Đ69.1.đ) |
 | A9 | **Hồ sơ cấp độ HTTT** cho nền tảng cloud. Ngưỡng cấp 3 với dịch vụ trực tuyến là **10.000 chủ thể DLCN nhạy cảm** — nền tảng nhận diện khuôn mặt đạt ngưỡng này rất sớm | M3, M4 | NĐ 331 Đ12.2.b, Đ13.2.c; [`../01-xac-dinh-cap-do/tieu-chi-cap-do.md`](../01-xac-dinh-cap-do/tieu-chi-cap-do.md) |

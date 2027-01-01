@@ -1,6 +1,6 @@
 # Tổng quan Luật An ninh mạng 116/2025/QH15
 
-> **Căn cứ:** Luật 116/2025/QH15 (toàn văn, 8 chương, 45 điều); văn bản hướng dẫn NĐ 331/2026/NĐ-CP, NĐ 333/2026/NĐ-CP, NĐ 330/2026/NĐ-CP · **Đối chiếu văn bản gốc:** 24/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 116/2025/QH15 (toàn văn, 8 chương, 45 điều); văn bản hướng dẫn NĐ 331/2026/NĐ-CP, NĐ 333/2026/NĐ-CP, NĐ 330/2026/NĐ-CP · **Đối chiếu văn bản gốc:** 24/09/2026; Đ26, NĐ 329/332 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 Luật được Quốc hội khóa XV thông qua ngày 10/12/2025, có hiệu lực từ **01/7/2026** (Đ44.1), thay thế Luật An toàn thông tin mạng 86/2015/QH13 và Luật An ninh mạng 24/2018/QH14 (Đ44.2). Tài liệu này tóm tắt cấu trúc luật và các điều doanh nghiệp, chủ quản HTTT cần biết; mỗi ý dẫn điều khoản để tra lại toàn văn tại `sources/van-ban-goc/toan-van/luat-116-2025-qh15-an-ninh-mang.txt`.
 
@@ -14,8 +14,8 @@ Luật được Quốc hội khóa XV thông qua ngày 10/12/2025, có hiệu l�
 | II | Bảo vệ ANM đối với HTTT | Đ8–Đ12 | **5 cấp độ HTTT** (Đ8); HTTT quan trọng về ANQG (Đ9, Đ11); **nhiệm vụ, biện pháp theo cấp** (Đ10); kiểm tra ANM với HTTT không thuộc danh mục quan trọng (Đ12) | NĐ 331 (chi tiết Đ8.2, Đ9.5, Đ10.6, Đ12.5); NĐ 333 Đ5–Đ9 |
 | III | Phòng ngừa, xử lý hành vi xâm phạm ANM | Đ13–Đ22 | Thông tin xâm phạm ANQG (Đ13–Đ14); gián điệp, bí mật (Đ15); trẻ em (Đ16); phần mềm độc hại (Đ17); tấn công mạng (Đ18); khủng bố mạng (Đ19); tình huống nguy hiểm (Đ20); đấu tranh (Đ21); xung đột thông tin (Đ22) | NĐ 333 Đ11, Đ13 |
 | IV | Hoạt động bảo vệ ANM | Đ23–Đ26 | Cơ quan nhà nước, tổ chức chính trị (Đ23); hạ tầng không gian mạng quốc gia, cổng kết nối quốc tế (Đ24); **bảo đảm an ninh thông tin mạng — nghĩa vụ doanh nghiệp cung cấp dịch vụ** (Đ25); an ninh dữ liệu (Đ26) | NĐ 333 Chương III (chi tiết Đ25.2–25.3) |
-| V | Tiêu chuẩn, quy chuẩn, sản phẩm, dịch vụ ANM | Đ27–Đ29 | Tiêu chuẩn, quy chuẩn (Đ27); sản phẩm, dịch vụ ANM (Đ28); **giấy phép kinh doanh** sản phẩm, dịch vụ ANM (Đ29) | NĐ 332/2026 **[CẦN ĐỐI CHIẾU]** — chưa có toàn văn |
-| VI | Lực lượng, điều kiện bảo đảm ANM | Đ30–Đ38 | Lực lượng (Đ30); nhân lực (Đ31); tuyển chọn, đào tạo (Đ32–Đ33); **tập huấn chuyên sâu** (Đ34); phổ biến kiến thức (Đ35); nghiên cứu (Đ36); tự chủ (Đ37); **kinh phí** (Đ38) | NĐ 333 Chương V (chi tiết Đ34.5); NĐ 329/2026 **[CẦN ĐỐI CHIẾU]** |
+| V | Tiêu chuẩn, quy chuẩn, sản phẩm, dịch vụ ANM | Đ27–Đ29 | Tiêu chuẩn, quy chuẩn (Đ27); sản phẩm, dịch vụ ANM (Đ28); **giấy phép kinh doanh** sản phẩm, dịch vụ ANM (Đ29) | NĐ 332/2026 (sản phẩm, dịch vụ ANM); NĐ 341/2026 (mật mã dân sự) |
+| VI | Lực lượng, điều kiện bảo đảm ANM | Đ30–Đ38 | Lực lượng (Đ30); nhân lực (Đ31); tuyển chọn, đào tạo (Đ32–Đ33); **tập huấn chuyên sâu** (Đ34); phổ biến kiến thức (Đ35); nghiên cứu (Đ36); tự chủ (Đ37); **kinh phí** (Đ38) | NĐ 333 Chương V (chi tiết Đ34.5); NĐ 329/2026 (lực lượng bảo vệ ANM) |
 | VII | Trách nhiệm của cơ quan, tổ chức, cá nhân | Đ39–Đ42 | Quản lý nhà nước (Đ39); **chủ quản HTTT** (Đ40); **doanh nghiệp cung cấp dịch vụ trên không gian mạng** (Đ41); người sử dụng (Đ42) | NĐ 331 Đ31–Đ33; NĐ 333 |
 | VIII | Điều khoản thi hành | Đ43–Đ45 | Sửa đổi luật liên quan (Đ43); hiệu lực (Đ44); **chuyển tiếp** (Đ45) | NĐ 331 Đ39; NĐ 333 Đ31 |
 
@@ -88,7 +88,11 @@ Xử phạt hành chính các hành vi vi phạm: NĐ 330/2026 — xem [../05-ng
 
 ### 3.6. An ninh dữ liệu (Đ26)
 
-Nội dung bảo đảm an ninh dữ liệu: chính sách, quy trình; áp dụng tiêu chuẩn, quy chuẩn; dùng mật mã; **kiểm soát chặt chẽ nhân sự trực tiếp xử lý dữ liệu**; **kiểm tra, đánh giá rủi ro định kỳ**; kiểm tra, đánh giá việc **chuyển dữ liệu xuyên biên giới** (Luật 116 Đ26.2). Điểm giao với Luật 91: [../05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md](../05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md).
+Nội dung bảo đảm an ninh dữ liệu: chính sách, quy trình; áp dụng tiêu chuẩn, quy chuẩn; dùng mật mã; **kiểm soát chặt chẽ nhân sự trực tiếp xử lý dữ liệu**; **kiểm tra, đánh giá rủi ro định kỳ**; kiểm tra, đánh giá việc **chuyển dữ liệu xuyên biên giới** (Luật 116 Đ26.2).
+
+> **Từ 01/7/2027:** Luật An ninh dữ liệu 39/2026/QH16 Đ26.1 **bãi bỏ Đ2.3** (định nghĩa an ninh dữ liệu) và **thay toàn bộ Đ26** của Luật 116; nội dung chi tiết chuyển sang Luật 39. Luật 39 cũng thêm "sản phẩm mật mã an ninh" (Đ28.1.a1) và "dịch vụ mật mã an ninh" (Đ28.2.b1). Bản hợp nhất: `sources/van-ban-goc/toan-van/vbhn-201-2026-vpqh-luat-an-ninh-mang.txt`. Xem [../05-nghia-vu-lien-quan/luat-39-an-ninh-du-lieu.md](../05-nghia-vu-lien-quan/luat-39-an-ninh-du-lieu.md).
+
+Điểm giao với Luật 91: [../05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md](../05-nghia-vu-lien-quan/dlcn-giao-thoa-anm.md).
 
 ### 3.7. Tiêu chuẩn và nhà cung cấp dịch vụ ANM (Đ27–Đ29)
 

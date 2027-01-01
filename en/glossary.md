@@ -43,6 +43,9 @@ Legend: **★** = a translation choice decided by the maintainer in v1.0 (altern
 | An ninh mạng (ANM) | **cybersecurity** | |
 | An ninh thông tin mạng | network information security | |
 | An ninh dữ liệu | data security | |
+| Cấp độ rủi ro an ninh dữ liệu | data security risk level | Law 39/2026; separate from "security level" of an information system |
+| Chủ quản dữ liệu | data owner | Law 39/2026, Law on Data |
+| Mật mã an ninh | security cryptography | New in Law 39/2026; different from civil cryptography |
 | An toàn thông tin (mạng) | (network) information security | Term of the former Law 86/2015 regime |
 | Không gian mạng | cyberspace | |
 | Hệ thống thông tin (HTTT) | **information system (IS)** | Plural "information systems"; avoid "IT system" |

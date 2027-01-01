@@ -1,0 +1,1392 @@
+NĐ 343/2026/NĐ-CP
+Nguồn: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/343_2026_nd-cp_03092026-signed.signed.pdf (chinhphu.vn docid 219391), tải 01/01/2027
+SHA-256 tệp PDF: 29b4d31552bd98bbbfb4535c9e7b18dd120b5ee28806d7b9286178b5f17820e0
+CẢNH BÁO: bản PDF ký số là ảnh scan; text dưới đây là OCR (tesseract, vie), có lỗi chính tả, nhất là dấu và bảng biểu. Khi trích nguyên văn vào hồ sơ, đối chiếu bản PDF ký số.
+
+=== Trang 1 ===
+ỔỀ› cơ quan phát hành: VĂN PHÒNG CHÍNH PHÙ ® bai: tong hoanlebidc)nlphn tà THÔNGGINH MU
+kua2 Việt 7 Cơ quan: VĂN PHONG CHÍNH PHÙ
+35” Thời gian ký: 07.09.2026 10:29:16 +07:00
+CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+——==—- Độc lập - Tự do - Hạnh phúc
+Số: 343/2026/NĐ-CP Hà Nội, ngày 03 tháng 9 năm 2026
+NGHỊ ĐỊNH
+Quy định chi tiết một số điều của Luật An ninh mạng
+thuộc phạm vi quản lý của Bộ Quốc phòng
+và ngăn chặn xung đột thông tin trên không gian mạng
+
+Căn cứ Luật Tổ chức Chính phủ số 63/2025/0H15;
+
+Căn cứ Luật An ninh quốc gia số 32/2004/QH11;
+
+Căn cứ Luật Quốc phòng số 22/2018/QH14;
+
+Căn cứ Luật An ninh mạng số 116/2025/QH15;
+
+Theo đề nghị của Bộ trưởng Bộ Quốc phòng;
+
+Chính phủ ban hành Nghị định quy định chi tiết một số điễu của Luật An
+nỉnh mạng thuộc phạm vì quản lý của Bộ Quốc phòng và ngăn chặn xung đột
+thông tin trên không gian mạng.
+
+Chương I
+QUY ĐỊNH CHUNG
+
+Điều 1. Phạm vi điều chỉnh
+
+1. Nghị định này quy định chi tiết một số điều của Luật An ninh mạng, gồm:
+
+a) Điểm a, b, c, d, đ, e, ø, h, ¡, k, I,m khoản 1 Điều 5, khoản 2 Điều §,
+khoản 5 Điêu 9, khoản 6 Điêu 10, khoản 5 Điêu 12, khoản 5 Điều 14, khoản 4
+Điêu 25, khoản 3 Điêu 26, khoản 3 Điêu 28, khoản 3 Điều 29, khoản 2 Điêu
+30, khoản 5 Điêu 34 thuộc phạm vi quản lý của Bộ Quốc phòng:
+
+b) Khoản 4 Điều 22 về ngăn chặn xung đột thông tin trên không gian mạng.
+
+2. Những nội dung chưa được quy định tại Nghị định này thì thực hiện theo
+quy định của pháp luật về an ninh mạng và pháp luật có liên quan.
+
+Điều 2. Đối tượng áp dụng
+
+1. Nghị định này áp dụng đối với cơ quan, đơn vị, tổ chức, doanh
+
+nghiệp, cá nhân thuộc phạm vi quản lý của Bộ Quôc phòng và các chủ thê
+có liên quan đên việc thực hiện các nội dung quy định tại điểm a khoản I
+Điều I Nghị định này.
+
+=== Trang 2 ===
+2
+2.Nghị định này áp dụng đối với cơ quan, tổ chức, doanh nghiệp, cá nhân
+có liên quan đến việc thực hiện các nội dung quy định tại điểm b khoản 1 Điều 1
+Nghị định này.
+
+Điều 3. Giải thích từ ngữ
+
+Trong Nghị định này, từ ngữ dưới đây được hiểu như sau: '
+
+Biện pháp nghiệp vụ bảo vệ an ninh mạng trong Nghị định này là các biện
+pháp quy định tại các điểm e, h, i, k, m khoản 1 Điều 5 Luật An ninh mạng,
+được áp dụng trong phạm vi quản lý của Bộ Quốc phòng theo quy định của
+pháp luật.
+
+Điều 4. Nguyên tắc bảo vệ an ninh mạng thuộc phạm vi quản lý của
+Bộ Quốc phòng và ngăn chặn xung đột thông tin trên không gian mạng
+
+1. Bộ Quốc phòng quản lý về an ninh mạng đối với nhiệm vụ quân sự, quốc
+phòng. Bộ Công an quản lý về an ninh mạng đôi với các đơn vị Quân đội có hoạt
+động dân sự, kinh tê theo thâm quyên. Đối với các nội dung giao thoa, hai Bộ
+thông nhật quy chê phôi hợp.
+
+2. Việc áp dụng các biện pháp bảo vệ an ninh mạng theo Nghị định này
+thực hiện trong phạm vi chức năng, nhiệm vụ, quyền hạn của Bộ Quôc phòng
+và đôi với hệ thông thông tin quân sự, các nội dung thuộc phạm vi quản lý của
+Bộ Quốc phòng theo quy định của pháp luật.
+
+3. Bộ Quốc phòng thống nhất tổ chức thực hiện nhiệm vụ, biện pháp bảo
+vệ an ninh mạng đôi với hệ thông thông tin quân sự theo quy định của pháp luật
+vê an ninh mạng và pháp luật có liên quan; phát huy vai trò của lực lượng
+chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng.
+
+4. Việc kết nối, cung cấp, chia sẻ thông tin, tài liệu phục vụ bảo vệ an ninh
+mạng phải bảo đảm yêu câu bảo vệ bí mật nhà nước và không làm ảnh hưởng
+đến việc thực hiện nhiệm vụ thuộc phạm vi quản lý của Bộ Quốc phòng.
+
+5. Việc bảo đảm an ninh dữ liệu trong lĩnh vực quân sự, quốc phòng phải
+được thực hiện xuyên suôt trong toàn bộ vòng đời dữ liệu; áp dụng biện pháp
+quản lý và biện pháp kỹ thuật phù hợp với mức độ phân loại dữ liệu, câp độ hệ
+thống thông tin quân sự và yêu câu nhiệm vụ quân sự, quốc phòng.
+
+6. Chủ động phòng ngừa, ngăn chặn xung đột thông tin trên không gian
+mạng; kịp thời phát hiện, xử lý các nguy cơ đe dọa an ninh mạng, không để xảy
+ra chiến tranh thông tin, chiến tranh không gian mạng dưới mọi hình thức.
+
+=== Trang 3 ===
+3
+
+7. Nghiêm cấm lợi dụng, lạm dụng các biện pháp bảo vệ an ninh mạng để
+xâm phạm quyên, lợi ích hợp pháp của cơ quan, tô chức, cá nhân hoặc thực
+hiện hành vi vi phạm pháp luật; tổ chức, cá nhân vi phạm tùy theo tính chất,
+mức độ vi phạm bị xử lý theo quy định của pháp luật.
+
+Điều 5. Lực lượng bảo vệ an ninh mạng và huy động lực lượng bảo vệ
+an ninh mạng thuộc phạm vi quản lý của Bộ Quốc phòng
+
+. 1L. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng
+gôm Cục Bảo vệ an ninh Quân đội thuộc Tông cục Chính trị Quân đội nhân
+dân Việt Nam và Bộ Tư lệnh Tác chiến không gian mạng.
+
+2. Trường hợp. cần thiết để xử lý sự có an ninh mạng, tấn công mạng hoặc
+tình huông nguy hiểm vê an ninh mạng đôi với hệ thông thông tin quân sự, Bộ
+Quôc phòng chủ trì, phôi hợp với cơ quan, tổ chức có liên quan huy động lực
+lượng, phương tiện theo quy định của pháp luật.
+
+Điều 6. Hoạt động tập huấn kiến thức, kỹ năng chuyên sâu về an ninh
+mạng thuộc phạm vi quản lý của Bộ Quốc phòng
+
+1. Nội dung về chuẩn kiến thức, kỹ năng chuyên sâu về an ninh mạng;
+chương trình, nội dung, việc chứng nhận tập huấn kiến thức, kỹ năng chuyên
+sâu về an ninh mạng thực hiện theo quy định của pháp luật về an ninh mạng.
+
+2. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng và
+các cơ quan, đơn vị, doanh nghiệp thuộc Bộ Quốc phòng đáp ứng đây đủ các
+điêu kiện theo quy định của pháp luật về an ninh mạng được tô chức hoạt động
+tập huân kiên thức, kỹ năng chuyên sâu về an ninh mạng cho các đối tượng
+thuộc phạm vi quản lý của Bộ Quốc phòng.
+
+3. Cơ quan, đơn vị, doanh nghiệp thuộc Bộ Quốc phòng được tổ chức hoạt
+động tập huân có trách nhiệm gửi thông tin về chứng nhận đã cấp đến Bộ Tư
+lệnh Tác chiên không gian mạng để cập nhật, quản lý theo quy định.
+
+4. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng chịu
+trách nhiệm xây dựng, quản lý cơ sở dữ liệu về học viên, giảng viên tập huân
+an ninh mạng và chứng nhận, chứng chỉ chuyên môn.
+
+5. Bộ Quốc phòng ban hành khung chương trình đào tạo, tập huấn tương
+ứng với từng chuẩn kiên thức, kỹ năng nên tảng và chuân kỹ năng chuyên sâu
+về an ninh mạng làm căn cứ thông nhât đề tô chức tập huấn, đánh giá kết quả
+và câp chứng nhận; hướng dân vê chương trình, nội dung tập huân; tiêu chuân,
+quy trình đánh giá kết quả học tập; mẫu chứng nhận tập huân; thực hiện kiêm
+
+tra, giám sát và xử lý vi phạm trong hoạt động tập huấn kiến thức, kỹ năng
+chuyên sâu về an ninh mạng thuộc phạm vi quản lý.
+
+=== Trang 4 ===
+4
+: - Chương II
+BẢO VỆ AN NINH MẠNG, PHÒNG NGỪA, XỬ LÝ THÔNG TIN,
+HÀANH VI XÂM PHẠM AN NINH MẠNG, BẢO ĐÁM AN NINH
+THONG TIN MẠNG VÀ BẢO ĐẢM AN NINH DỮ LIỆU
+THUỘC PHẠM VI QUẢN LÝ CỦA BỘ QUỐC PHÒNG
+: Mục 1
+BẢO VỆ AN NINH MẠNG
+
+Điều 7. Phân loại cấp độ hệ thống thông tin quân sự
+
+1. Các hệ thống thông tin quân sự phải xác định cấp độ và có giải pháp
+bảo đảm an ninh mạng tương ứng với cấp độ.
+
+2. Việc xác định cấp độ đối với hệ thống thông tin quân sự được thực hiện
+trên cơ sở quy định của pháp luật về an ninh mạng. Bộ Quốc phòng hướng dẫn
+tô chức thực hiện đôi với hệ thống thông tin quân sự thuộc phạm vi quản lý.
+
+3. Thâm quyền, trình tự, thủ tục xác định cấp độ
+
+a) Đối với hệ thống thông tin quân sự được đề xuất cấp độ 1, cấp độ 2: Cơ
+quan, đơn vị, doanh nghiệp trực thuộc Bộ Quôc phòng là chủ quản hệ thông thông
+tin quân sự chủ trì xây dựng, thâm định, phê duyệt hỗ sơ đê xuât câp độ và phương
+án bảo đảm an ninh mạng theo hướng dẫn của lực lượng chuyên trách bảo vệ an
+ninh mạng thuộc Bộ Quôc phòng:
+
+b) Đối với hệ thống thông tin quân sự được đề xuất cấp độ 3: Cơ quan,
+đơn vị, doanh nghiệp trực thuộc Bộ Quốc phòng lập hồ sơ đề xuât cập độ và
+phương án bảo đảm an ninh mạng; gửi 01 bộ hô sơ vê Bộ Tư lệnh Tác chiên
+không gian mạng đề tô chức thâm định. Trong thời hạn 07 ngày làm việc kế từ
+ngày nhận đủ hô sơ hợp lệ, Bộ Tư lệnh Tác chiên không gian mạng chủ trì, phôi
+hợp với các cơ quan, đơn vị liên quan thâm định hồ sơ đê xuât câp độ và phương
+án bảo đảm an ninh mạng. Trên cơ sở kết quả thâm định, cơ quan, đơn vị, doanh
+
+nghiệp trực thuộc Bộ Quôc phòng phê duyệt hồ sơ đề xuất cấp độ và phương
+án bảo đảm an ninh mạng;
+
+c) Đối với hệ thống thông tin quân sự được đề xuất cấp độ 4: Cơ quan,
+đơn vị, doanh nghiệp trực thuộc Bộ Quốc phòng lập hô sơ đê xuât câp độ và
+phương án bảo đảm an ninh mạng; gửi 01 bộ hô sơ vê Bộ Tư lệnh Tác chiên
+không gian mạng đê tô chức thâm định. Trong thời hạn 10 ngày làm việc kế từ
+ngày nhận đủ hồ sơ hợp lệ, Bộ Tư lệnh Tác chiên không gian mạng chủ trì phôi
+hợp với các cơ quan chức năng của Bộ Quốc phòng thẩm định hồ sơ đê xuât
+cấp độ và phương án bảo đảm an ninh mạng; trình Bộ trưởng Bộ Quốc phòng
+phê duyệt hồ sơ đề xuât cấp độ và phương án bảo đảm an ninh mạng;
+
+=== Trang 5 ===
+5
+
+d) Đối với hệ thống thông tin quân sự được đề xuất cấp độ 5 (hệ thống
+thông tin quan trọng về an ninh quốc gia): Cơ quan, đơn vị, doanh nghiệp trực
+thuộc Bộ Quốc phòng lập hồ sơ đề xuất cấp độ và phương án bảo đảm an ninh
+mạng; gửi 01 bộ hồ sơ vê Bộ Tư lệnh Tác chiến không gian mạng để tổ chức
+thâm định. Trong thời hạn 15 ngày làm việc kề từ ngày nhận đủ hồ sơ hợp lệ,
+Bộ Tư lệnh Tác chiên không gian mạng chủ trì, phối hợp với các cơ quan liên
+quan thâm định, báo cáo Bộ trưởng Bộ Quốc phòng phê duyệt phương án bảo
+đảm an ninh mạng; trình Thủ tướng Chính phủ phê duyệt hệ thông thông tin
+quân sự câp độ 5.
+
+4. Cơ quan, đơn vị, doanh nghiệp trực thuộc Bộ Quốc phòng có trách
+nhiệm áp dụng biện pháp, thực hiện nghĩa vụ bảo đảm an ninh mạng tương ứng
+với câp độ hệ thông thông tin quân sự đã được xác định.
+
+Điều 8. Hệ thống thông tin quân sự thuộc Danh mục hệ thống thông
+tin quan trọng về an ninh quốc gia
+
+1. Bộ Quốc phòng chủ trì rà soát, đánh giá, lập hồ sơ đề xuất đưa hệ thống
+thông tin quân sự vào Danh mục hệ thống thông tin quan trọng về an ninh quôc
+gia hoặc đưa hệ thông thông tin quân sự ra khỏi Danh mục hệ thông thông tin
+quan trọng về an ninh quốc gia khi không còn đáp ứng tiêu chí theo quy định.
+
+2. Hệ thống thông tin quân sự thuộc Danh mục hệ thống thông tin quan
+
+trọng về an ninh quôc gia phải đáp ứng các tiêu chí, điều kiện bảo đảm an ninh
+mạng theo quy định của pháp luật và được áp dụng các biện pháp bảo vệ an
+ninh mạng phù hợp với tính chất, yêu cầu quản lý, vận hành của hệ thông.
+
+3. Bộ Quốc phòng hướng dẫn việc rà soát, đánh giá, lập hồ sơ đề xuất đối
+với hệ thông thông tin quân sự.
+
+Điều 9. Thẩm định an ninh mạng hệ thống thông tin quân sự
+
+1. Đối tượng thực hiện thâm định an ninh mạng
+
+a) Đối tượng bắt buộc thực hiện thâm định an ninh mạng: Hệ thống thông
+tin quân sự thuộc Danh mục hệ thống thông tin quan trọng về an ninh quôc gia
+trước khi đưa vào sử dụng hoặc khi đầu tư nâng cấp, mở rộng phải thay đôi
+phương án thiêt kê, phương án bảo đảm an ninh mạng;
+
+b) Hệ thống thông tin quân sự không thuộc đối tượng tại điểm a khoản 1
+Điêu này theo quy định của Bộ Quốc phòng.
+
+2. Đối tượng thẩm định an ninh mạng
+
+a) Hồ sơ thiết kế dự án đầu tư xây dựng mới hệ thống thông tin quân sự;
+
+=== Trang 6 ===
+6
+
+b) Hồ sơ thiết kế dự án đầu tư nâng cấp, mở rộng hệ thống thông tin quân
+sự đối với trường hợp phải thay đổi phương án thiết kế, phương án bảo đảm an
+ninh mạng.
+
+3. Nội dung thâm định an ninh mạng
+
+__8) Việc tuân thủ các quy định, điều kiện về an ninh mạng trong thiết kế hệ
+thông thông tin quân sự;
+__b) Sự phù hợp của phương án bảo vệ, phương án ứng phó, khắc phục sự
+cô và bô trí nhân lực bảo vệ an ninh mạng.
+
+4. Bộ Tư lệnh Tác chiến không gian mạng chủ trì thực hiện thâm định an
+ninh mạng đôi với hệ thông thông tin quân sự.
+
+Điều 10. Trình tự, thủ tục thẫm định an ninh mạng hệ thống thông tin
+quân sự
+
+1. Trình tự thực hiện thâm định an ninh mạng
+
+a) Sau khi hệ thống thông tin quân sự đã được thẩm định cấp độ an ninh
+mạng theo quy định của pháp luật, chủ quản hệ thông thông tin quân sự nộp hồ
+sơ đề nghị thâm định an ninh mạng đến Bộ Tư lệnh Tác chiên không gian mạng;
+
+._b) Bộ Tư lệnh Tác chiến không gian mạng tiếp nhận, kiểm tra hồ Sơ và
+câp giây tiêp nhận trong thời hạn 03 ngày làm việc kê từ ngày nhận đủ hô sơ
+hợp lệ;
+
+c) Bộ Tư lệnh Tác chiến không gian mạng tổ chức nghiên cứu hỗ sơ, tài
+liệu kỹ thuật; đánh giá thực tê hệ thông; kiêm thử, tả soát lô hông bảo mật;
+đánh giá phương án bảo vệ, giám sát, ứng cứu sự cô an ninh mạng và thông
+báo kết quả thâm định an ninh mạng trong thời hạn 10 ngày làm việc kê từ
+ngày câp giây tiêp nhận hồ sơ.
+
+2. Hồ sơ đề nghị thâm định an ninh mạng
+
+a) Văn bản đề nghị thâm định an ninh mạng;
+
+b) Quy định, quy trình, phương án bảo đảm an ninh mạng và nhân sự bảo l
+vệ an ninh mạng; biện pháp bảo đảm an ninh mạng đôi với trang thit bị, phân
+cứng, phần mềm; biện pháp kỹ thuật giám sát, bảo vệ an ninh mạng; biện pháp
+bảo đảm an ninh vật lý, kiêm soát truy cập, chồng rò rỉ dữ liệu;
+
+c) Tài liệu thể hiện kết quả thẩm định cấp độ an ninh mạng của hệ thống
+thông tin quân sự.
+
+=== Trang 7 ===
+7
+3. Trường hợp cần xác định sự phù hợp giữa hiện trạng của hệ thống thông
+tin quân sự và hô sơ đê nghị thâm định, cơ quan có thâm quyên tiền hành khảo
+sát, đánh giá hiện trạng thực tê của hệ thống thông tin quân sự để đối chiếu với
+hô sơ đề nghị thâm định. Việc khảo sát, đánh giá thực tÊ bảo đảm không gây
+ảnh hưởng tới hoạt động bình thường của chủ quản cũng như hệ thống thông tin
+quân sự. Thời gian khảo sát, đánh giá thực tế không quá 07 ngày làm việc.
+4. Kết quả thâm định an ninh mạng được quản lý theo quy định của pháp luật.
+Điều 11. Đánh giá điều kiện an ninh mạng hệ thống thông tin quân sự
+1. Đối tượng thực hiện đánh giá điều kiện an ninh mạng
+„ a) Đối tượng bắt buộc thực hiện đánh giá điều kiện an ninh mạng: Hệ
+thông thông tin quân sự thuộc Danh mục hệ thông thông tin quan trọng về an
+ninh quôc gia trước khi đưa vào sử dụng hoặc khi đầu tư nâng cấp, mở rộng
+phải thay đôi phương án thiết kế, phương án bảo đảm an ninh mạng;
+__ b) Hệ thống thông tin quân sự không thuộc đối tượng tại điểm a khoản 1
+Điêu này theo quy định của Bộ Quốc phòng.
+2. Nội dung đánh giá điều kiện an ninh mạng
+a) Đánh giá điều kiện về tổ chức và nhân sự bảo đảm an ninh mạng, bao
+gôm: Tô chức bộ phận chuyên trách về an ninh mạng: năng lực chuyên môn
+của nhân sự;
+b) Đánh giá điều kiện về hạ tầng kỹ thuật bảo đảm an ninh mạng, bao gồm:
+Hệ thông thiết bị bảo mật; hệ thông giám sát an ninh mạng; hệ thông sao lưu
+và khôi phục dữ liệu;
+e) Đánh giá điều kiện về quy ché, quy trình bảo đảm an ninh mạng:
+d) Đánh giá mức độ tuân thủ tiêu chuẩn, quy chuẩn kỹ thuật về an ninh mạng.
+3. Bộ Tư lệnh Tác chiến không gian mạng chủ trì thực hiện đánh giá, chứng
+nhận đủ điêu kiện an ninh mạng đối với hệ thông thông tin quân sự, bao gồm:
+a) Đánh giá hồ sơ, tài liệu kỹ thuật;
+b) Kiểm tra, đánh giá thực tế tại hệ thống:
+c) Thử nghiệm, kiểm thử, rà soát lỗ hồng, đánh giá xâm nhập;
+đ) Mô phỏng, diễn tập tình huống an ninh mạng (nếu cần thiết).
+4. Hệ thống thông tin quân sự chỉ được đưa vào vận hành, kết nối mạng
+khi được chứng nhận đủ điều kiện an ninh mạng.
+
+=== Trang 8 ===
+§
+
+Điều 12. Trình tự, thủ tục đánh giá điều kiện an ninh mạng hệ thống
+thông tin quân sự
+
+1. Trình tự đánh giá điều kiện an ninh mạng
+
+a) Chủ quản hệ thống thông tin quân sự gửi hồ sơ đề nghị đánh giá điều
+kiện an ninh mạng đến Bộ Tư lệnh Tác chiến không gian mạng;
+
+b) Bộ Tư lệnh Tác chiến không gian mạng tiếp nhận, kiểm tra, hướng dẫn
+hoàn thiện hồ sơ đề nghị đánh giá điều kiện an ninh mạng và cấp giấy tiếp nhận
+ngay sau khi nhận đủ hô sơ;
+
+c) Bộ Tư lệnh Tác chiến không gian mạng tiến hành đánh giá, cấp chứng
+nhận đủ điều kiện an ninh mạng trong thời hạn 10 ngày làm việc sau khi tiếp
+nhận đủ hô sơ hợp lệ. Trường hợp không đủ điêu kiện, trong 03 ngày làm việc
+phải thông báo, yêu câu chủ quản hệ thông thông tin quân sự khắc phục và thực
+hiện lại quy trình đánh giá.
+
+2. Hồ sơ đề nghị chứng nhận đủ điều kiện an ninh mạng đối với hệ thống
+thông tin quân sự
+
+a) Văn bản đề nghị chứng nhận điều kiện an ninh mạng;
+
+__ b) Báo cáo nghiên cứu tiền khả thị, báo cáo nghiên cứu khả thi, báo cáo
+đê xuât chủ trương đâu tư, hô sơ thiệt kê dự án đầu tư xây dựng mới, nâng cấp,
+mở rộng hệ thông thông tin quân sự trước khi phê duyệt;
+
+e) Hồ sơ giải pháp bảo đảm an ninh mạng đối với hệ thống thông tin
+quân sự.
+
+3. Bộ Tư lệnh Tác chiến không gian mạng tổ chức đánh giá đúng trình tự,
+thủ tục; bảo đảm khách quan, chính xác; giữ bí mật thông tin trong quá trình
+đánh giá. Cơ quan, đơn vị đề nghị đánh giá có trách nhiệm phối hợp cung cấp
+đây đủ thông tin, tài liệu; bảo đảm điều kiện kỹ thuật phục vụ đánh giá; thực
+hiện yêu câu của cơ quan đánh giá.
+
+Điều 13. Giám sát an ninh mạng hệ thống thông tin quân sự
+
+1. Hệ thống thông tin quân sự phải được thực hiện giám sát an ninh mạng
+phù hợp với câp độ, tính chất, quy mô, phạm vi hoạt động và yêu cầu nhiệm vụ
+quân sự, quôc phòng.
+
+2. Bộ Quốc phòng chủ trì tổ chức thực hiện hoạt động giám sát an ninh
+mạng hệ thông thông tin quân sự.
+
+3. Trách nhiệm của chủ quản hệ thống thông tỉn quân sự
+
+a) Tổ chức giám sát an ninh mạng đối với hệ thống thông tin thuộc phạm
+vi quản lý;
+
+=== Trang 9 ===
+9
+b) Xây dựng cơ chế tự giám sát, tự cảnh báo và tiếp nhận cảnh báo về
+nguy cơ đe dọa an ninh mạng, sự cố an ninh mạng, điểm yếu, lỗ hồng bảo mật;
+- c) Phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ
+Quôc phòng trong tô chức giám sát an ninh mạng.
+4. Nội dung giám sát an ninh mạng
+a) Theo dõi, giám sát hoạt động của hệ thống thông tin quân sự, hạ tầng
+mạng, thiệt bị công nghệ thông tin và các thành phần liên quan;
+b) Thu thập và phân tích dữ liệu nhật ký hệ thống, lưu lượng mạng và
+thông tin cân thiết phục vụ phát hiện nguy cơ mắt an ninh mạng;
+©) Phát hiện dấu hiệu tấn công mạng, xâm nhập trái phép, phát tán mã độc,
+hành vi gây mắt an ninh mạng;
+d) Giám sát lỗ hồng, điểm yếu an ninh mạng:
+đ) Phân tích, đánh giá mức độ ảnh hưởng của nguy cơ, sự cố an ninh mạng;
+e) Cảnh báo nguy cơ đe dọa an ninh mạng.
+Điều 14. Trình tự, thủ tục, thấm quyền giám sát an ninh mạng hệ
+thông thông tin quân sự
+1. Trình tự, thủ tục thực hiện giám sát an ninh mạng
+a) Thiết lập hệ thống kỹ thuật và cơ chế giám sát an ninh mạng;
+b) Thu thập dữ liệu, thông tin phục vụ hoạt động giám sát an ninh mạng;
+©) Phân tích, đánh giá dữ liệu và thông tin thu thập;
+d) Xác định nguy cơ, mức độ ảnh hưởng của sự cố, hành vi xâm phạm
+an ninh mạng;
+đ) Thực hiện cảnh báo nguy cơ, sự cố an ninh mạng đối với chủ quản hệ
+thông thông tin quân sự;
+e) Áp dụng biện pháp cần thiết để ngăn chặn, xử lý và khắc phục nguy cơ,
+sự cô an ninh mạng theo quy định của pháp luật.
+2. Trách nhiệm của chủ quản hệ thống thông tin quân sự
+a) Tổ chức triển khai hoạt động giám sát an ninh mạng:
+
+=== Trang 10 ===
+10
+
+b) Khi phát hiện dấu hiệu tấn công mạng hoặc nguy cơ đe dọa an ninh
+mạng, tiên hành xác minh thông tin, đánh giá mức độ nguy cơ; thực hiện biện
+pháp kỹ thuật để ngăn chặn, hạn chê ảnh hưởng; thông báo cho các cơ quan,
+đơn vị có liên quan để phối hợp xử lý; báo cáo lực lượng chuyên trách bảo vệ
+an ninh mạng thuộc Bộ Quốc phòng trong trường hợp sự cố nghiêm trọng
+hoặc vượt quá khả năng xử lý;
+
+e) Sau khi xử lý sự cố an ninh mạng tiến hành kiểm tra, đánh giá lại tình
+trạng an ninh mạng của hệ thông; khôi phục hoạt động bình thường của hệ
+thông thông tin; lập hồ sơ, lưu trữ thông tin liên quan đến quá trình xử lý sự cố
+an ninh mạng; báo cáo kêt quả về lực lượng chuyên trách bảo vệ an ninh mạng
+thuộc Bộ Quồc phòng.
+
+„ 3. Trách nhiệm của lực lượng chuyên trách bảo VỆ an ninh mạng thuộc Bộ
+Quôc phòng
+
+a) Chủ trì tổ chức thực hiện giám sát an ninh mạng đối với hệ thống thông
+tin quân sự;
+
+b) Chỉ đạo, hướng dẫn chủ quản hệ thống thông tin quân sự kết nối, duy
+trì hệ thông giám sát an ninh mạng, hệ thông phòng, chống mã độc tập trung về
+Bộ Tư lệnh Tác chiên không gian mạng:
+
+c) Quyết định việc cung cấp thông tin, đữ liệu kỹ thuật cần thiết phục vụ
+hoạt động giám sát theo quy định của pháp luật.
+
+4. Thông tin, dữ liệu thu thập từ hoạt động giám sát an ninh mạng được
+quản lý, khai thác theo pháp luật vê an ninh mạng, bảo vệ bí mật nhà nước và
+quy định của Bộ Quôc phòng.
+
+Điều 15. Kiểm tra an ninh mạng hệ thống thông tin quân sự
+
+1. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng chủ
+trì, phối hợp với cơ quan, đơn vị liên quan tô chức thực hiện kiểm tra an ninh
+mạng hệ thông thông tin quân sự.
+
+2. Trường hợp kiểm tra an ninh mạng
+
+a) Khi đưa phương tiện điện tử, dịch vụ an ninh mạng vào sử dụng trong
+hệ thống thông tin quân sự;
+
+b) Khi có thay đổi hiện trạng hệ thống thông tin quân sự;
+
+c) Thực hiện định kỳ theo quy định;
+
+d) Khi xảy ra sự cố an ninh mạng, hành vi xâm phạm an ninh mạng.
+
+=== Trang 11 ===
+lãi
+3. Đối tượng kiểm tra an ninh mạng
+a) Hệ thống phần cứng, phần mềm, thiết bị số;
+
+b) Quy trình, quy định, biện pháp bảo vệ an ninh mạng;
+
+c) Thông tin lưu trữ, xử lý, truyền đưa;
+
+d) Phương án ứng phó, khắc phục sự cố;
+
+đ) Biện pháp bảo vệ bí mật nhà nước và phòng, chống lộ, mắt dữ liệu;
+
+e) Hồ sơ nhân lực.
+
+4. Nội dung kiểm tra an ninh mạng
+
+a) Việc tuân thủ pháp luật về an ninh mạng, bảo vệ bí mật nhà nước;
+
+b) Triển khai, duy trì và hiệu quả của các phương án, biện pháp bảo đảm
+an ninh mạng, phương án, kê hoạch ứng phó và khắc phục sự cô an ninh mạng;
+
+c) Công tác phát hiện, đánh giá điểm yếu, lỗ hổng bảo mật, mã độc và thử
+nghiệm khả năng xâm nhập hệ thống thông tin quân sự khi cần thiết;
+
+d) Nội dung kiểm tra khác theo quyết định của cơ quan kiểm tra hoặc đề
+nghị của chủ quản hệ thông thông tin quân sự.
+
+5. Chủ quản hệ thống thông tin quân sự có trách nhiệm cung cấp thông tin,
+tài liệu, thực hiện các yêu câu của lực lượng chuyên trách bảo vệ an ninh mạng
+thuộc Bộ Quôc phòng để phục vụ hoạt động kiểm tra an ninh mạng.
+
+Điều 16. Trình tự, thủ tục kiểm tra an ninh mạng hệ thống thông tin
+quân sự
+
+1. Trình tự, thủ tục kiểm tra an ninh mạng
+
+a) Thông báo kế hoạch hoặc quyết định kiểm tra an ninh mạng, trừ trường
+hợp kiêm tra đột xuât nhăm ngăn chặn kịp thời nguy cơ xâm hại an ninh quôc
+gia, an ninh quân đội;
+
+__ b) Tiến hành kiểm tra an ninh mạng, bảo đảm phối hợp với chủ quản hệ
+thông thông tin quân sự và không làm gián đoạn hoạt động bình thường của hệ
+thông, trừ trường hợp cân thiết để bảo vệ an ninh quốc gia, an ninh quân đội;
+
+©) Lập biên bản về quá trình và kết quả kiểm tra an ninh mạng, quản lý và
+bảo quản theo quy định;
+d) Thông báo kết quả kiểm tra an ninh mạng.
+
+=== Trang 12 ===
+12
+
+2. Trường hợp cần giữ nguyên hiện trạng hệ thống thông tin quân sự để
+phục vụ điêu tra, xử lý vi phạm pháp luật, xác minh sự cố an ninh mạng hoặc
+khắc phục điểm yếu, lỗ hông bảo mật thực hiện theo yêu cầu, hướng dẫn của
+lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng.
+
+Điều 17. Ứng phó, khắc phục sự cố an ninh mạng hệ thống thông tin
+quân sự
+
+1. Hoạt động ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống
+thông tin quân sự, bao gồm:
+
+a) Phát hiện, xác định sự cố an ninh mạng;
+
+b) Bảo vệ hiện trường, thu thập thông tin, chứng cứ;
+
+c) Khoanh vùng, hạn chế phạm vi ảnh hưởng của sự cố;
+
+d) Phân tích, đánh giá, phân loại sự cố an ninh mạng;
+
+đ) Triển khai biện pháp ứng phó, khắc phục và khôi phục hệ thống:
+
+e) Xác minh nguyên nhân, truy tìm nguồn gốc sự cố;
+
+g) Điều tra, xử lý theo quy định của pháp luật trong trường hợp có dấu
+hiệu của tội phạm và hành vi vi phạm pháp luật.
+
+2. Trình tự, thủ tục thực hiện ứng phó, khắc phục sự cố an ninh mạng
+
+a) Phát hiện và tiếp nhận thông tin về sự cố an ninh mạng: Phát hiện thông
+qua hệ thông giám sát và tiệp nhận thông tin cảnh báo, báo cáo sự cố của chủ
+quản hệ thông thông tin quân sự;
+
+b) Xác định và đánh giá nguy cơ: Phân tích dữ liệu, dấu hiệu bất thường
+đê xác định sự cô và đánh giá phạm vi, mức độ ảnh hưởng của sự cô đôi với hệ
+thông thông tin quân sự;
+
+c) Tổ chức ứng cứu sự cố: Triển khai các biện pháp kỹ thuật để ngăn chặn,
+hạn chê sự lây lan của sự cô; cô lập thành phần hệ thống bị ảnh hưởng; loại bỏ
+mã độc, phân mêm độc hại hoặc hành vi xâm phạm trái phép;
+
+d) Khắc phục và khôi phục hệ thống: Khắc phục các lỗ hồng, điểm yếu
+an ninh mạng; khôi phục dữ liệu, câu hình hệ thông và dịch vụ bị ảnh hưởng;
+kiểm tra, đánh giá bảo đảm hệ thông hoạt động an toàn trước khi đưa vào vận
+hành trở lại;
+
+đ) Báo cáo về sự cố an ninh mạng; phân tích nguyên nhân và đề xuất biện
+pháp phòng ngừa.
+
+=== Trang 13 ===
+13
+
+3. Chủ quản hệ thống thông tin quân sự có trách nhiệm thực hiện các hoạt
+động quy định tại khoản 1 Điều này. Trường hợp vượt quá khả năng, thông báo
+cho lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng thực
+hiện ứng cứu sự cô an ninh mạng.
+
+4. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng có
+trách nhiệm tiêp nhận, xác minh thông tin về sự cô; hướng dẫn chủ quản hệ
+thông thông tin quân sự thực hiện biện pháp xử lý sự cố; tổ chức lực lượng,
+phương tiện, biện pháp kỹ thuật để triển khai ứng cứu sự cố.
+
+Điều 18. Sử dụng mật mã để bảo vệ thông tin mạng
+
+1. Dữ liệu, thông tin thuộc bí mật nhà nước phải được bảo vệ bằng mật mã
+cơ yêu khi lưu trữ, truyên đưa trên không gian mạng theo quy định của pháp
+luật về cơ yêu, bảo vệ bí mật nhà nước, dữ liệu.
+
+2. Việc lưu trữ, truyền đưa dữ liệu, thông tin trong lĩnh vực quân sự, quốc
+phòng không thuộc bí mật nhà nước thực hiện theo quy định của Bộ Quốc phòng.
+
+Điều 19. Thu thập dữ liệu điện tử trên không gian mạng thuộc phạm
+vi quản lý của Bộ Quốc phòng
+
+1. Việc thu thập dữ liệu điện tử để phục vụ điều tra, xử lý các vụ việc vi
+phạm, tội phạm gây mất an toàn, an ninh, xâm phạm an ninh quôc gia, an ninh
+quân đội trên không gian mạng do lực lượng chuyên trách bảo vệ an ninh mạng
+thuộc Bộ Quôc phòng thực hiện.
+
+2. Trình tự, thủ tục thu thập dữ liệu điện tử để phục vụ điều tra, xử lý các
+vụ việc vi phạm, tội phạm gây mất an toàn, an ninh, xâm phạm an ninh quôc
+gia, an ninh quân đội trên không gian mạng được thực hiện theo quy định
+pháp luật.
+
+3. Cục Bảo vệ an ninh Quân đội quyết định tiến hành biện pháp thu thập dữ
+liệu điện tử đê phục vụ điêu tra, xử lý các vụ việc vi phạm, tội phạm gây mất
+an toàn, an ninh, xâm phạm an ninh quốc gia, an ninh quân đội trên không
+Ølan mạng.
+
+Điều 20. Biện pháp nghiệp vụ bảo vệ an ninh mạng
+
+1. Bộ trưởng Bộ Quốc phòng quyết định áp dụng các biện pháp nghiệp vụ
+bảo vệ an ninh mạng để phục vụ bảo vệ an ninh mạng đôi với hệ thông thông
+tin quân sự và điều tra, xác minh, xử lý các vụ việc trên không gian mạng thuộc
+phạm vi quản lý của Bộ Quốc phòng.
+
+2. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng
+theo thâm quyên chủ trì, tổ chức thực hiện nội dung các biện pháp nghiệp vụ
+bảo vệ an ninh mạng.
+
+=== Trang 14 ===
+14
+3. Trình tự, thủ tục áp dụng các biện pháp nghiệp vụ bảo vệ an ninh mạng
+a) Phát hiện, tiếp nhận thông tin, cảnh báo hoặc xác định dấu hiệu nguy
+cơ, hành vi vi phạm pháp luật về an ninh mạng;
+
+b) Tổ chức đánh giá nguy cơ, mức độ ảnh hưởng, phạm vi tác động;
+
+__©) Đề xuất biện pháp nghiệp vụ bảo vệ an ninh mạng phù hợp với tính
+chât, mức độ, nguy cơ hoặc hành vi vi phạm;
+
+d) Xem xét, quyết định áp dụng biện pháp nghiệp vụ bảo vệ an ninh mạng
+theo thâm quyên;
+
+đ) Tổ chức triển khai biện pháp đã được quyết định;
+
+e) Theo dõi, kiểm tra, đánh giá việc chấp hành thực hiện biện pháp;
+
+8) Tổng hợp, báo cáo kết quả thực hiện nhiệm vụ theo quy định.
+
+4. Thông tin, tài liệu, đữ liệu và kết quả thu được trong quá trình áp dụng
+các biện pháp nghiệp vụ bảo vệ an ninh mạng được quản lý, sử dụng theo quy
+định của pháp luật về bảo vệ bí mật nhà nước và quy định của Bộ Quốc phòng.
+
+: : Mục 2
+BẢO ĐÁM AN NINH DỮ LIỆU
+
+Điều 21. Trách nhiệm bảo đảm an ninh dữ liệu
+
+1. Chủ quản hệ thống thông tin, chủ quản dữ liệu và các tổ chức, cá nhân
+có liên quan có trách nhiệm bảo đảm an ninh dữ liệu thuộc phạm vi quản lý của
+Bộ Quôc phòng; phôi hợp với lực lượng chuyên trách bảo vệ an ninh mạng
+thuộc Bộ Quốc phòng trong bảo đảm an ninh dữ liệu.
+
+2. Đối với đữ liệu được xử lý trên không gian mạng thuộc phạm vi quản
+lý của Bộ Quôc phòng, lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ
+Quôc phòng hướng dẫn chủ quản hệ thống thông tin, chủ quản dữ liệu các tô
+chức, cá nhân có liên quan áp dụng biện pháp kỹ thuật và biện pháp quản lý
+nhăm phòng ngừa, phát hiện và ngăn chặn các hành vi bị nghiêm câm theo quy
+định của Luật An ninh mạng và pháp luật có liên quan.
+
+Điều 22. Nội dung bảo đảm an ninh đữ liệu thuộc phạm vi quản lý của
+Bộ Quốc phòng
+
+Bộ Quốc phòng chủ trì, tổ chức bảo đảm an ninh dữ liệu đối với hệ thống
+thông tin quân sự, các dữ liệu có ảnh hưởng đến nhiệm vụ quân sự, quốc phòng
+theo pháp luật về an ninh mạng, dữ liệu, bảo vệ dữ liệu cá nhân, bảo vệ bí mật
+nhà nước, cơ yêu và các quy định sau:
+
+1. Triển khai các biện pháp quản lý, kỹ thuật và nghiệp vụ để bảo đảm an
+ninh đữ liệu thuộc phạm vi quản lý của Bộ Quốc phòng; phân loại, quản lý và
+áp dụng biện pháp bảo vệ đôi với đữ liệu quân sự, quốc phòng.
+
+=== Trang 15 ===
+15
+
+2. Quy định tiêu chuẩn, quy chuẩn kỹ thuật, yêu cầu bảo đảm an ninh dữ
+liệu phù hợp với hoạt động quân sự, quôc phòng.
+
+3. Giám sát, kiểm tra, đánh giá rủi ro an ninh dữ liệu; phát hiện, phòng
+ngừa, ngăn chặn và xử lý các hành vi xâm phạm an ninh dữ liệu đối với hệ
+thông thông tin quân sự.
+
+4. Bảo vệ, ứng cứu, khắc phục sự cố an ninh dữ liệu đối với hệ thống thông
+tin quân sự.
+
+_- Quyết định việc sử dụng mật mã để bảo đảm an ninh thông tin, dữ liệu
+đôi với hệ thông thông tin quân sự.
+
+6. Thâm định, kiểm tra, đánh giá, quyết định việc lưu trữ, xử lý, chia sẻ
+hoặc chuyên dữ liệu thuộc phạm vi quản lý ra bên ngoài.
+
+1. Áp dụng các biện pháp bảo đảm an ninh nội bộ để phòng ngừa nguy cơ
+lộ, mât dữ liệu.
+
+: "LỚN c ,
+
+,PHONG NGUA, XƯ LÝ THÔNG TIN VÀ HÀNH VI SỬ DỤNG
+
+CÔONGN GHỆ THÔNG TIN, PHƯƠNG TIỀN ĐIỆN TỪ XAM PHẠM
+ANNINH QUÔC GIA, TRẬT TỰ, AN TOÀN XÃ HỘI TRÊN KHÔNG
+GIAN MẠNG, BẢO ĐẢM AN NINH THÔNG TIN MẠNG
+
+Điều 23. Thắm quyền, trách nhiệm của lực lượng chuyên trách
+bảo vệ an ninh mạng thuộc Bộ Quốc phòng
+
+1. Chủ trì xử lý thông tin và đấu tranh phòng, chống hành vi sử dụng công
+nghệ thông tin, phương tiện điện tử xâm phạm an ninh quốc gia, trật tự, an toàn
+xã hội đôi với hệ thông thông tin quân sự.
+
+2. Chủ trì xử lý thông tin và đấu tranh phòng, chống hành vi trên không gian
+mạng trong trường hợp cơ quan có thâm quyền xác định thông tin và hành vi sử
+dụng công nghệ thông tin, phương tiện điện tử xâm phạm an ninh quốc gia, trật
+tự, an toàn xã hội do tô chức, cá nhân thuộc phạm vi quản lý của Bộ Quốc phòng
+thực hiện hoặc cản trở việc thực hiện nhiệm vụ, xâm phạm quyên, lợi ích hợp pháp
+của cơ quan, đơn vị, doanh nghiệp, tổ chức, cá nhân thuộc phạm vi quản lý của
+Bộ Quôc phòng.
+
+3. Phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ
+Công an trong bảo vệ an ninh quốc gia, trật tự, an toàn xã hội trên không gian mạng.
+
+4. Cục Bảo vệ an ninh Quân đội được áp dụng các biện pháp quy định tại .
+khoản 1 Điêu 5 Luật An ninh mạng đê phục vụ phòng ngừa, điều tra, xử lý thông
+tin và hành vi xâm phạm an ninh quôc gia, trật tự, an toàn xã hội, quyên và lợi ích
+hợp pháp của cơ quan, tô chức, cá nhân trên không gian mạng thuộc phạm vi quản
+lý của Bộ Quôc phòng.
+
+=== Trang 16 ===
+16
+
+5. Bộ Tư lệnh Tác chiến không gian mạng được áp dụng các biện pháp
+quy định tại khoản I Điêu 5 Luật An ninh mạng phù hợp với hoạt động tác
+chiên không gian mạng.
+
+6. Việc áp dụng đối với từng biện pháp tại khoản 1 Điều 5 Luật An ninh
+mạng của lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng thực
+hiện theo quy định của pháp luật và quy định của Bộ Quốc phòng.
+
+Điều 24. Trách nhiệm của chủ quản hệ thống thông tin, doanh nghiệp
+cung cấp dịch vụ trên mạng viễn thông, mạng Internet và các dịch vụ gia
+tăng trên không gian mạng
+
+1. Chủ quản hệ thống thông tin, doanh nghiệp trong nước, doanh nghiệp
+nước ngoài cung câp dịch vụ trên mạng viễn thông, mạng Internet, dịch vụ gia
+tăng trên không gian mạng có trách nhiệm phôi hợp với lực lượng chuyên trách
+bảo vệ an ninh mạng thuộc Bộ Quôc phòng theo yêu cầu của cơ quan có thâm
+quyên và theo quy định của pháp luật trong các vụ việc thuộc phạm vi quản lý
+của Bộ Quôc phòng.
+
+2. Doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet và
+dịch vụ gia tăng trên không gian mạng thuộc Bộ Quôc phòng có trách nhiệm
+định danh địa chỉ IP và thực hiện bảo đảm an ninh thông tin mạng theo quy
+định tại các khoản 2 và khoản 3 Điêu 25 Luật An ninh mạng thông qua lực
+lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quôc phòng đề bảo vệ bí
+mật nhà nước, đảm bảo việc thực hiện nhiệm vụ quân sự, quôc phòng.
+
+Điều 25. Trách nhiệm của tô chức, cá nhân soạn thảo, đăng tải, phát
+tán thông tin trên không gian mạng
+
+1. Thực hiện yêu cầu gỡ bỏ, cải chính, chấm dứt phát tán thông tin có nội
+dung thuộc trường hợp theo quy định của pháp luật trong phạm vi quản lý của
+Bộ Quốc phòng và cung câp thông tin, dữ liệu liên quan khi có yêu câu của lực
+lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quôc phòng.
+
+Thời hạn thực hiện nghĩa vụ gỡ bỏ không quá 06 giờ kể từ khi nhận được
+yêu cầu, trường hợp khân cấp thực hiện trong thời hạn không quá 01 giờ; đông
+thời, có trách nhiệm thông báo kêt quả thực hiện theo yêu câu.
+
+2. Chủ động thông báo, tố giác với lực lượng chuyên trách bảo vệ an ninh
+mạng thuộc Bộ Quôc phòng khi phát hiện thông tin hoặc hành vi vi phạm pháp
+luật trên không gian mạng liên quan đên quân sự, quôc phòng.
+
+3. Áp dụng các biện pháp kỹ thuật theo quy định của pháp luật để ngăn
+chặn việc tiếp tục lan truyền thông tin vi phạm trong phạm vi quản lý, bao gôm:
+Vô hiệu hóa chức năng chia sẻ, sao chép, phát tán; ngăn chặn việc đăng tải lại;
+loại bỏ liên kết, dữ liệu về nội dung vi phạm theo yêu câu của lực lượng chuyên
+trách bảo vệ an ninh mạng thuộc Bộ Quôc phòng.
+
+=== Trang 17 ===
+h 17
+
+4. Cung cấp thông tin, tài liệu, dữ liệu điện tử liên quan đến nội dung vi
+phạm bảo đảm toản vẹn, đầy đủ, chính xác theo yêu câu của lực lượng chuyên
+trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng trong thời hạn không quá
+24 giờ, trường hợp khân cấp không quá 06 giờ.
+
+Điều 26. Trách nhiệm của người quản trị, điều hành hội, nhóm, kênh,
+trang, tài khoản trên không gian mạng
+
+1. Quản trị, điều hành hội, nhóm, kênh, trang, tài khoản trên không gian
+mạng theo pháp luật về an ninh mạng và pháp luật có liên quan.
+
+2. Phối hợp, thực hiện theo yêu cầu của lực lượng chuyên trách bảo vệ an
+ninh mạng thuộc Bộ Quốc phòng trong xử lý thông tin và hành vi thuộc trường
+hợp theo quy định của pháp luật trong phạm vi quản lý của Bộ Quốc phòng
+
+a) Gỡ bỏ thông tin vi phạm; cung cấp thông tin, đữ liệu liên quan đến hội,
+nhóm, kênh, trang, tài khoản do mình quản lý;
+
+b) Áp dụng các biện pháp kỹ thuật theo quy định của pháp luật để ngăn
+chặn việc lan truyền, đăng tải lại nội dung vi phạm.
+
+3. Không xóa dấu vết, tiêu hủy dữ liệu hoặc cản trở hoạt động xác minh,
+điều tra.
+
+- Chương IH : : -
+SẢN PHÁM, DỊCH VỤ AN NINH MẠNG VÀ KINH DOANH SẢN PHÁM,
+DỊCH VỤ AN NINH MẠNG PHỤC VỤ NHIỆM VỤ QUÂN SỰ
+
+Điều 27. Sản phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự
+
+1. Sản phẩm an ninh mạng, bao gồm:
+
+a) Sản phẩm kiểm tra, đánh giá an ninh mạng gồm các thiết bị phần cứng,
+phân mêm có các chức năng cơ bản sau: Rà quét, kiêm tra, phân tích câu hình,
+hiện trạng, dữ liệu nhật ký của hệ thông thông tin; phát hiện lỗ hồng, điềm yêu;
+đưa ra đánh giá rủi ro an ninh mạng;
+
+b) Sản phẩm giám sát an ninh mạng gồm các thiết bị phần cứng, phần
+mêm có các chức năng cơ bản sau: Giám sát, phân tích dữ liệu lưu trữ, truyền
+trên hệ thông thông tin; thu thập, phân tích dữ liệu nhật ký theo thời gian thực; phát
+hiện và đưa ra cảnh báo sự kiện bất thường, có nguy cơ gây mât an ninh mạng:
+
+-_©) Sản phẩm chống tấn công, xâm nhập gồm các thiết bị phần cứng, phần
+mêm có chức năng cơ bản ngăn chặn tấn công, xâm nhập vào hệ thông thông tin;
+d) Các sản phẩm an ninh mạng khác theo quy định của Bộ Quốc phòng.
+
+=== Trang 18 ===
+18
+
+2. Dịch vụ an ninh mạng, bao gồm:
+
+a) Dịch vụ kiểm tra, đánh giá an ninh mạng gồm dịch vụ rà quét, kiểm tra,
+phân tích câu hình, hiện trạng, dữ liệu nhật ký của hệ thông thông tin; phát hiện
+lô hông, điêm yêu; đưa ra đánh giá rủi ro mât an ninh mạng;
+
+- b) Dịch vụ bảo mật thông tin không sử dụng mật mã dân sự gồm dịch vụ
+hỗ trợ người sử dụng bảo đảm tính bí mật của thông tin, hệ thông thông tin mà
+không sử dụng hệ thông mật mã dân sự;
+
+c) Dịch vụ tư vấn an ninh mạng gồm dịch vụ hỗ trợ tư vấn, kiểm tra, đánh
+giá, triên khai, thiết kế, xây dựng các giải pháp bảo đảm an ninh mạng:
+
+đ) Dịch vụ giám sát an ninh mạng gồm dịch vụ giám sát, phân tích lưu
+lượng dữ liệu truyền trên hệ thống thông tin; thu thập, phân tích dữ liệu nhật
+ký theo thời gian thực; phát hiện và đưa ra cảnh báo sự kiện bất thường, có
+nguy cơ gây mât an ninh mạng;
+
+đ) Dịch vụ ứng cứu sự cố an ninh mạng để xử lý, khắc phục sự cố gây mắt
+an ninh mạng đôi với hệ thông thông tin;
+
+e) Dịch vụ khôi phục dữ liệu trong hệ thống thông tin đã bị xóa hoặc hư hỏng;
+
+, 8) Dịch vụ phòng ngừa, chống tấn công mạng để ngăn chặn các hành vi
+tân công, xâm nhập vào hệ thông thông tin thông qua việc giám sát, thu thập,
+phân tích các sự kiện đang xảy ra trên hệ thống thông tin;
+
+h) Dịch vụ điều tra và phân tích số gồm dịch vụ thu thập, bảo quản, phân
+tích và phục hồi dữ liệu hoặc chứng cứ điện tử phục vụ xử lý sự cô an ninh
+mạng và các hoạt động khác theo quy định của pháp luật;
+
+1) Dịch vụ đào tạo và diễn tập an ninh mạng gồm dịch vụ đào tạo, huấn
+luyện, nâng cao nhận thức; tô chức diễn tập tình huống để tăng cường năng lực
+bảo đảm an ninh mạng;
+
+k) Các dịch vụ an ninh mạng khác theo quy định của Bộ Quốc phòng.
+
+Điều 28. Quản lý hoạt động kinh doanh, xuất khẩu, nhập khẩu sản
+phẩm, dịch vụ an ninh mạng phục vụ nhiệm vụ quân sự
+
+1. Doanh nghiệp kinh doanh sản phẩm, dịch vụ an ninh mạng phải có giấy
+phép kinh doanh sản phâm, dịch vụ an ninh mạng theo quy định của pháp luật
+về an ninh mạng. Sản phẩm, dịch vụ an ninh mạng cung cấp cho Bộ Quồc
+phòng phục vụ nhiệm vụ quân sự được miền thực hiện thủ tục xin cập phép của
+cơ quan quản lý nhà nước có thâm quyên và không bắt buộc phải thê hiện thông
+tin trên Giây phép kinh doanh sản phẩm, dịch vụ an ninh mạng.
+
+=== Trang 19 ===
+19
+
+2. Bộ Quốc phòng thực hiện quản lý đối với sản phẩm, dịch vụ an ninh
+mạng quy định tại Điêu này và có trách nhiệm sau:
+
+a) Ban hành tiêu chuẩn, quy chuẩn kỹ thuật và quản lý chất lượng;
+
+b) Đăng ký, chỉ định và quản lý hoạt động của các tổ chức chứng nhận
+hợp chuẩn, hợp quy;
+
+c) Quản lý và cấp phép hoạt động xuất khẩu, nhập khẩu sản phẩm an ninh mạng;
+
+d) Kiểm tra, giám sát hoạt động kinh doanh sản phẩm, dịch vụ an ninh
+mạng phục vụ nhiệm vụ quân sự.
+
+: Chương IV `
+NGÀN CHẶN XUNG ĐỘT THÔNG TIN
+TREN KHÔNG GIAN MẠNG
+„ „ Mục 1
+GIAM SÁT, PHÁT HIỆN, CANH BẢO XUNG ĐỘT
+THỐNG TIN TRÊN KHÔNG GIAN MẠNG
+
+Điều 29. Giám sát, phát hiện và cảnh báo xung đột thông tin trên
+không gian mạng
+
+1. Hoạt động giám sát, phát hiện, cảnh báo xung đột thông tin trên không gian
+mạng là một nội dung của hoạt động giám sát an ninh mạng và phải được
+lực lượng chuyên trách bảo vệ an ninh mạng, chủ quản hệ thông thông tin thực
+hiện thường xuyên, liên tục theo quy định của pháp luật về an ninh mạng.
+
+__ 2> Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia, các cổng
+kêt nôi quôc tê có trách nhiệm phôi hợp với lực lượng chuyên trách bảo vệ an
+ninh mạng đê xây dựng, triển khai, huấn luyện, duy trì hệ thông giám sát, phát
+hiện và cảnh báo xung đột thông tin trên không gian mạng.
+
+3. Thông tin giám sát phải được lực lượng chuyên trách bảo vệ an ninh
+mạng tiêp nhận, phân tích, xử lý và cảnh báo đến các tổ chức, cá nhân liên quan.
+
+Điều 30. Tiếp nhận và xử lý xung đột thông tin trên không gian mạng
+
+1. Chủ quản hệ thống thông tỉn có trách nhiệm tiếp nhận, xử lý xung đột thông
+tin trên không gian mạng và phôi hợp với lực lượng chuyên trách bảo vệ an ninh
+mạng đề ứng cứu sự cô và ngăn chặn xung đột thông tin trên không gian mạng.
+
+2. Lực lượng chuyên trách bảo vệ an ninh mạng có trách nhiệm tiếp nhận,
+phân tích, xử lý xung đột thông tin trên không gian mạng giữa các tô chức, cá
+nhân trong nước và nước ngoài được quy định tại khoản 1 Điều 41 và khoản I
+Điêu 42 Nghị định này.
+
+=== Trang 20 ===
+20
+
+3. Việc xử lý xung đột thông tin trên không gian mạng phải được lực lượng
+chuyên trách bảo vệ an ninh mạng thực hiện để không làm gia tăng mức độ
+xung đột và ngăn chặn không để xảy ra chiến tranh dưới mọi hình thức.
+
+4. Bộ Quốc phòng chủ trì thiết lập đầu mối tiếp nhận, xử lý thông tin về
+xung đột thông tin trên không gian mạng thuộc phạm vi quản lý và liên quan
+đên chủ quyền quốc gia trên không gian mạng; phôi hợp với Bộ Công an trong
+xử lý các vụ việc liên quan đến an ninh quốc gia, trật tự, an toàn xã hội.
+
+,„_-Hộ Công an chủ trì xử lý xung đột thông tin trên không gian mạng liên quan
+đên an ninh quôc gia, trật tự, an toàn xã hội và phối hợp với Bộ Quốc phòng xử lý
+các vụ việc liên quan đên quốc phòng và chủ quyền quôc gia trên không gian mạng.
+
+: - Mục 2
+XÁC ĐỊNH NGUÒN GÓC THÔNG TIN TRÊN KHÔNG GIAN MẠNG
+
+Điều 31. Nội dung xác định nguồn gốc xung đột thông tin trên không
+gian mạng
+
+1. Nội dung xác định nguồn gốc xung đột thông tin trên không gian mạng
+bao gôm xác định gói tin, thông tin, địa chỉ nguôn, địa chỉ đích, công dịch vụ, thời
+gian và cách thức, thủ đoạn xung đột thông tin trên không gian mạng; xác định
+đôi tượng, mục đích và mức độ gây xung đột thông tin trên không gian mạng.
+
+2. Việc xác định nguồn gốc xung đột thông tin trên không gian mạng phải
+tuân thủ quy định của pháp luật về an ninh mạng, bảo vệ bí mật nhà nước và
+pháp luật có liên quan.
+
+Điều 32. Kết quả xác định nguồn gốc xung đột thông tin trên không
+gian mạng
+
+1. Kết quả xác định nguồn gốc xung đột thông tin trên không gian mạng
+là các tài liệu, băng chứng, chứng cứ được các lực lượng chuyên trách bảo vệ
+an ninh mạng thu thập bảo đảm tính khách quan, chính xác và khoa học.
+
+2. Kết quả xác định nguồn gốc xung đột thông tin trên không gian mạng
+được sử dụng hợp pháp trong đâu tranh, ngăn chặn xung đột thông tin trên
+không gian mạng.
+
+Điều 33. Vai trò, trách nhiệm trong xác định nguồn gốc xung đột thông
+tin trên không gian mạng
+
+1. Xác định nguồn gốc gây xung đột thông tin trên không gian mạng nhằm
+phát hiện, thu thập, đánh giá, sử dụng làm băng chứng, chứng cứ.
+
+2. Việc xác định nguồn gốc xung đột thông tin trên không gian mạng thuộc
+thấm quyền của lực lượng chuyên trách bảo vệ an ninh mạng.
+
+=== Trang 21 ===
+21
+
+3. Chủ quản hệ thống thông tin liên quan đến xung đột thông tin trên không
+gian mạng có trách nhiệm phôi hợp với các lực lượng chuyên trách bảo vệ an
+ninh mạng đề xác định chính xác nguồn gốc gây xung đột thông tin trên không
+gian mạng.
+
+4. Cơ quan, tổ chức, cá nhân trong phạm vi nhiệm vụ, quyền hạn của mình
+có trách nhiệm cung câp kịp thời và đây đủ cho lực lượng chuyên trách bảo vệ
+an ninh mạng về thông tin, bằng chứng, chứng cứ để phục vụ công tác xác định
+nguồn gôc.
+
+5. Cơ quan, tổ chức, cá nhân tham gia hoặc có liên quan đến xung đột
+thông tin trên không gian mạng phải chịu trách nhiệm cung cập thông tin chính
+xác, không được cung cấp thông tin sai lệch. Trường hợp cố ý cung câp thông
+tin sai lệch tùy theo mức độ vi phạm bị truy cứu trách nhiệm hình sự hoặc xử
+lý hành chính.
+
+_Mục 3
+CHẠN LỌC, KHÁC PHỤC VÀ LOẠI TRỪ
+XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG
+
+Điều 34. Chặn lọc thông tin trên không gian mạng
+
+1. Chặn lọc thông tin được các doanh nghiệp cung cấp dịch vụ viễn thông,
+Internet thực hiện khi có một trong các yếu tố sau:
+
+a) Xác định được nguồn gốc xung đột thông tin trên không gian mạng gây
+ảnh hưởng đến quốc phòng, an ninh và chủ quyên quốc gia trên không gian mạng;
+
+b) Khi xác định rõ tính hợp lý về yêu cầu của bên bị xung đột thông tin
+trên không gian mạng;
+
+c) Có yêu cầu bằng văn bản hoặc yêu cầu thông qua hệ thống kỹ thuật
+phục vụ chỉ huy, điêu hành của lực lượng chuyên trách bảo vệ an ninh mạng.
+
+2. Việc chặn lọc thông tin phải bảo đảm đúng thâm quyền, đúng đối tượng,
+không làm ảnh hưởng đên hoạt động hợp pháp của tô chức, cá nhân.
+
+Điều 35. Khắc phục xung đột thông tin trên không gian mạng
+
+1. Chủ quản hệ thống thông tin chịu trách nhiệm trong việc tổ chức khắc
+phục xung đột thông tin trên không gian mạng thuộc phạm vi quản lý và chịu
+sự điêu hành của lực lượng chuyên trách bảo vệ an ninh mạng trong việc tô
+chức khắc phục xung đột thông tin trên không gian mạng.
+
+=== Trang 22 ===
+22
+
+2. Chủ quản hệ thống thông tin chịu trách nhiệm xây dựng các phương án
+khắc phục xung đột thông tin trên không gian mạng thuộc phạm vi quản lý và
+có trách nhiệm tông hợp, báo cáo tình hình, kết quả khắc phục xung đột thông
+tin trên không gian mạng cho lực lượng chuyên trách bảo vệ an ninh mạng.
+
+3. Lực lượng chuyên trách bảo vệ an ninh mạng có trách nhiệm phối hợp
+với cơ quan chủ quản hệ thông thông tin khắc phục xung đột thông tin liên quan
+tới quôc phòng, an ninh quốc gia và cơ quan nhà nước theo quy định tại khoản 1
+Điêu 41 và khoản 1 Điều 42 Nghị định này.
+
+... Biện pháp khắc phục xung đột thông tin được áp dụng khi có đủ các
+điêu kiện sau đây:
+
+a) Xác định có xung đột thông tin xảy ra;
+
+b) Xung đột thông tin gây ảnh hưởng hoặc có nguy cơ ảnh hưởng đến hoạt
+động của cơ quan, tô chức, cá nhân;
+
+c) Có yêu cầu hoặc chỉ đạo của cơ quan có thâm quyền đối với Vụ Việc
+liên quan đền quốc phòng, an ninh.
+
+Điều 36. Loại trừ xung đột thông tin trên không gian mạng
+
+1. Các lực lượng chuyên trách bảo vệ an ninh mạng chịu trách nhiệm loại
+
+trừ xung đột thông tin trên không gian mạng.
+
+2. Các doanh nghiệp cung cấp dịch vụ viễn thông, Internet có trách nhiệm
+phôi hợp với các lực lượng chuyên trách bảo vệ an ninh mạng đề loại trừ.
+
+3. Loại trừ xung đột thông tin trên không gian mạng được thực hiện khi
+có các yêu tô sau:
+
+a) Xác định rõ nguồn gốc xung đột thông tin trên không gian mạng;
+
+b) Nhân lực, biện pháp công nghệ, kỹ thuật và đấu tranh ngoại giao có đủ
+khả năng đề loại trừ xung đột thông tin trên không gian mạng:
+
+c) Thông báo trực tiếp hoặc gián tiếp qua điện thoại, email hoặc hệ thống
+thông tin đại chúng đến tô chức, cá nhân có liên quan đối với nguôn thông tin
+gây xung đột thông tin trên không gian mạng.
+
+Điều 37. Công tác phối hợp trong chặn lọc, khắc phục và loại trừ xung
+đột thông tin trên không gian mạng
+
+1. Bộ Quốc phòng chủ trì chặn lọc, khắc phục và loại trừ xung đột thông
+tin trên không gian mạng có liên quan đến cơ quan, đơn vị, doanh nghiệp, cá
+nhân, chức năng, nhiệm vụ của Bộ Quốc phòng; phối hợp với Bộ Công an trong
+các vụ việc có liên quan đến an ninh quốc gia, trật tự, an toàn xã hội.
+
+=== Trang 23 ===
+23
+
+2. Bộ Công an chủ trì chặn lọc, khắc phục và loại trừ xung đột thông tin
+trên không gian mạng liên quan đên an ninh quốc gia, trật tự, an toàn xã hội;
+phôi hợp với Bộ Quốc phòng trong các vụ việc có liên quan đên quôc phòng.
+
+3. Bộ Khoa học và Công nghệ có trách nhiệm phối hợp với lực lượng
+chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an, Bộ Quốc phòng theo quy
+định tại khoản 1, 2 Điêu này trong hướng dân, điêu phôi kỹ thuật và yêu cầu
+doanh nghiệp cung cấp dịch vụ viễn thông, Internet thực hiện các biện pháp
+chặn lọc, khăc phục, loại trừ theo yêu cầu của cơ quan có thâm quyền.
+
+4. Bộ Văn hóa, Thể thao và Du lịch có trách nhiệm phối hợp với lực lượng
+chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an, Bộ Quốc phòng theo quy
+định tại khoản 1, 2 Điêu này trong quản lý, chặn lọc, khắc phục và loại trừ thông
+tin xung đột trên báo chí, phát thanh, truyền hình và môi trường thông tin điện
+tử theo quy định của pháp luật.
+
+5. Chủ quản hệ thống thông tin có trách nhiệm phối hợp thực hiện các biện
+pháp chặn lọc, khắc phục và loại trừ xung đột thông tin trong phạm vi quản lý
+theo yêu câu của cơ quan có thâm quyền.
+
+6. Doanh nghiệp cung cấp dịch vụ viễn thông, Internet có trách nhiệm thực
+hiện các biện pháp kỹ thuật, cung cấp thông tin, dữ liệu và phôi hợp với cơ
+quan có thâm quyên trong quá trình chặn lọc, khắc phục và loại trừ xung đột
+thông tin.
+
+Mục 4
+THÔNG TIN, TUYEN TRUYÊN, GIÁO DỤC, ĐỊNH HƯỚNG DƯ LUẬN VÀ
+HỢP TÁC QUỐC TÉ VẺ NGĂN CHẶN XUNG ĐỘT THÔNG TIN
+TREN KHÔNG GIAN MẠNG
+Điều 38. Thông tin, tuyên truyền, giáo dục và định hướng dư luận về
+ngăn chặn xung đột thông tin trên không gian mạng
+
+1. Nội dung thông tin, tuyên truyền, giáo dục và định hướng dư luận
+
+a) Chính sách, pháp luật về ngăn chặn xung đột thông tin trên không gian
+mạng;
+
+b) Vị trí, vai trò, tầm quan trọng của công tác ngăn chặn xung đột thông
+tin trên không gian mạng;
+
+©) Phương thức, thủ đoạn và nguy cơ gây xung đột thông tin trên không
+glan mạng;
+
+d) Kiến thức, kỹ năng chủ động ngăn chặn xung đột thông tin trên không
+ølan mạng;
+
+=== Trang 24 ===
+24
+đ) Biện pháp, kinh nghiệm ngăn chặn xung đột thông tín trên không gian mạng:
+©) Trách nhiệm của cơ quan, tổ chức, doanh nghiệp và cá nhân trong ngăn
+chặn xung đột thông tin trên không gian mạng;
+
+g) Các nội dung khác có liên quan đến ngăn chặn xung đột thông tin trên
+không gian mạng.
+
+2. Hình thức thông tin, tuyên truyền, giáo dục và định hướng dư luận
+
+a) Gặp gỡ, trao đổi, đối thoại, thảo luận trực tiếp;
+
+b) Thông qua các phương tiện thông tin đại chúng;
+
+c) Thông qua hoạt động tại các cơ sở giáo dục, đào tạo, hiệp hội an ninh mạng;
+
+d) Thông qua các cuộc thi tìm hiểu pháp luật, sinh hoạt cộng đồng:
+
+đ) Các hình thức khác phù hợp với quy định của pháp luật.
+
+3. Tăng cường công tác thông tin, tuyên truyền, giáo dục và định hướng
+dư luận đôi với các chủ quản hệ thống thông tin quan trọng về an ninh quôc
+gia; các doanh nghiệp cung cấp hạ tầng mạng và dịch vụ viễn thông, Internet;
+các hiệp hội, câu lạc bộ trong lĩnh vực công nghệ thông tin, an ninh mạng, điện
+tử viễn thông và những địa bàn thường xảy ra nhiêu vụ việc gây xung đột thông
+tin trên không gian mạng.
+
+4. Bộ Quốc phòng, Bộ Công an có trách nhiệm phối hợp với Bộ Giáo dục
+và Đào tạo, các ban, bộ, ngành liên quan tổ chức thông tin, tuyên truyền, giáo
+dục và định hướng dư luận về ngăn chặn xung đột thông tin trên không gian
+mạng theo quyên hạn, trách nhiệm được quy định tại khoản 1 Điều 41 và khoản 1
+Điêu 42 Nghị định này nhằm nâng cao nhận thức, trách nhiệm và hiệu quả ngăn
+chặn xung đột thông tin trên không gian mạng.
+
+Điều 39. Nội dung hợp tác quốc tế về ngăn chặn xung đột thông tin trên
+không gian mạng
+
+1. Hợp tác quốc tế thu thập, nghiên cứu, trao đổi thông tin, kinh nghiệm
+về ngăn chặn xung đột thông tin trên không gian mạng; phối hợp đào tạo, bồi
+dưỡng, huấn luyện nghiệp vụ về ngăn chặn xung đột thông tin trên không gian
+mạng: tổ chức hội nghị, hội thảo quốc tê về các vân đề liên quan đến ngăn chặn
+
+xung đột thông tin trên không gian mạng; hỗ trợ về cơ sở vật chất, kỹ thuật,
+công nghệ nhằm tăng cường lực lượng cho lực lượng chuyên trách bảo vệ an
+ninh mạng.
+
+=== Trang 25 ===
+25
+
+2. Hợp tác quốc tế nhằm loại trừ nguy cơ xung đột thông tin mạng trên
+lãnh thô của một nước nhằm vào nước khác; phối hợp điêu tra khi có yêu cầu
+ngăn chặn xung đột thông tin mạng từ quốc tế, phải tuân thủ quy định của pháp
+luật về an ninh mạng, pháp luật về quốc phòng và điều ước quốc tế mà nước
+Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+
+3. Tham vấn về các hoạt động ngăn chặn xung đột thông tin trên không
+gian mạng và hợp tác giải quyết những vấn đê liên quan đên ngăn chặn xung
+đột thông tin trên không gian mạng với các quốc gia.
+
+Điều 40. Từ chối hợp tác quốc tế về ngăn chặn xung đột thông tin trên
+không gian mạng
+
+Lực lượng chuyên trách bảo vệ an ninh mạng và các cơ quan, tổ chức có
+liên quan của Việt Nam có quyên từ chôi hợp tác đôi với các yêu câu hợp tác có
+nội dung gây phương hại đên chủ quyên, quốc phòng, an ninh quôc gia, lợi ích
+của Nhà nước hoặc có nội dung không phù hợp với quy định của pháp luật
+Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam
+là thành viên.
+
+„ma.
+
+TRÁCH NHIỆM CỦA CƠ QUAN, TÔ CHỮA C, CÁ NHÂN VÀ DOANH NGHIỆP
+CUNG CÁP DỊCH VỤ VIÊN THÓNG, IN TERNET TRONG
+NGẢÀN CHẶN XUNG ĐỘT THÔNG TIN TRÊN KHÔNG GIAN MẠNG
+
+Điều 41. Bộ Quốc phòng
+
+1. Bộ Quốc phòng chịu trách nhiệm trước Chính phủ chủ trì, phối hợp với
+các cơ quan liên quan ngăn chặn xung đột thông tin trên không gian mạng với
+các mục đích sau đây:
+
+a) Phòng, chống chiến tranh thông tin, chiến tranh không gian mạng:
+
+b) Ngăn chặn các lực lượng quân sự nước ngoài hoặc các tổ chức trong
+nước, nước ngoài sử dụng biện pháp công nghệ, kỹ thuật thông tin gây tổn hại
+đên thông tin, hệ thông thông tin quân sự.
+
+„2. Chủ trì ngăn chặn xung đột thông tin trên không gian mạng để bảo vệ chủ
+quyên quôc gia trên không gian mạng theo chức năng, nhiệm vụ của Bộ Quôc
+phòng.
+
+3. Tổ chức xây dựng lực lượng nghiệp vụ có tính chiến đấu cao, điều phối
+và sử dụng các nguôn lực quốc phòng để ngăn chặn xung đột thông tin trên
+không gian mạng với các mục đích quy định tại khoản 1 Điều này.
+
+=== Trang 26 ===
+26
+
+4. Xây dựng, sửa đổi, bổ sung, trình cấp có thẩm quyền ban hành hoặc ban
+hành theo thâm quyên văn bản về hoạt động ngăn chặn xung đột thông tin trên
+không gian mạng.
+
+5. Chủ trì, phối hợp với các cơ quan liên quan tổ chức đào tạo, bồi dưỡng
+nguôn nhân lực thực hiện nhiệm vụ ngăn chặn xung đột thông tin trên không
+g1an mạng.
+
+6. Chỉ đạo lực lượng thuộc quyền chủ trì, phối hợp với lực lượng chuyên
+trách bảo vệ an ninh mạng thuộc Bộ Công an tổ chức huấn luyện, diễn tập
+nghiệp vụ ngăn chặn xung đột thông tin trên không gian mạng.
+
+7. Đầu tư, trang bị phương tiện cho thực hiện nhiệm vụ ngăn chặn xung
+đột thông tin trên không gian mạng.
+
+8. Trao đổi thông tin với Bộ Công an, Bộ Ngoại giao và các ban, bộ, ngành
+liên quan trong ngăn chặn xung đột thông tin trên không gian mạng.
+
+9. Thực hiện hợp tác quốc tế về ngăn chặn xung đột thông tin trên không
+glan mạng.
+
+Điều 42. Bộ Công an
+
+1. Bộ Công an chịu trách nhiệm trước Chính phủ chủ trì, phối hợp với các
+cơ quan liên quan ngăn chặn xung đột thông tin trên không gian mạng giữa hai
+hoặc nhiêu tô chức trong nước và nước ngoài sử dụng biện pháp công nghệ, kỹ
+thuật thông tin gây tôn hại đên an ninh quốc gia, trật tự, an toàn xã hội theo
+chức năng, nhiệm vụ của Bộ Công an.
+
+2. Chủ trì ngăn chặn xung đột thông tin trên không gian mạng nhằm bảo
+vệ an ninh quôc gia, trật tự, an toàn xã hội và phòng, chỗng tội phạm.
+
+3. Chủ trì, phối hợp với Bộ Quốc phòng, các cơ quan, tổ chức liên quan
+xây dựng và tổ chức thực hiện các biện pháp nhắm phát hiện, ngăn chặn, đâu
+tranh, loại trừ các hoạt động trên không gian mạng đe dọa đên an ninh quốc gia,
+trật tự, an toàn xã hội và phòng, chồng tội phạm; xử lý các hành vi xâm phạm
+chủ quyền quốc gia trên không gian mạng theo chức năng, nhiệm vụ được giao
+theo quy định của pháp luật về an ninh mạng và phù hợp với phạm vi quản lý.
+
+4. Chỉ đạo các lực lượng thuộc quyền chủ trì, phối hợp với lực lượng
+chuyên trách bảo vệ an ninh mạng thuộc Bộ Quôc phòng tô chức huấn luyện,
+diễn tập nghiệp vụ ngăn chặn xung đột thông tin trên không gian mạng và bảo
+vệ an ninh quốc gia, trật tự, an toàn xã hội và phòng, chông tội phạm; thực hiện
+hợp tác quốc tế về ngăn chặn xung đột thông tin trên không gian mạng.
+
+=== Trang 27 ===
+27
+
+5. Thường xuyên trao đổi, cung cấp thông tin với Bộ Quốc phòng về tình
+hình, nguy cơ mất an ninh thông tin và các hoạt động có liên quan đến ngăn chặn
+xung đột thông tin trên không gian mạng.
+
+Điều 43. Bộ Ngoại giao
+
+Chủ trì, phối hợp với Bộ Quốc phòng, Bộ Công an tổ chức triển khai giải
+pháp bảo vệ cho hệ thông thông tin trong các cơ quan đại diện nước Cộng hòa
+xã hội chủ nghĩa Việt Nam ở nước ngoài; phối hợp thực hiện công tác đôi ngoại
+liên quan đến hoạt động ngăn chặn xung đột thông tin trên không gian mạng.
+
+Điều 44. Bộ Khoa học và Công nghệ
+
+1. Tham mưu cho Chính phủ xác định các nhiệm vụ khoa học và công nghệ
+liên quan đên hoạt động ngăn chặn xung đột thông tin trên không gian mạng.
+
+2. Chỉ đạo các cơ quan, đơn vị thuộc quyền quản lý phối hợp với lực lượng
+chuyên trách bảo vệ an ninh mạng thuộc Bộ Quộc phòng, Bộ Công an thực hiện
+các nhiệm vụ khoa học và công nghệ, xây dựng tiêm lực khoa học và công nghệ
+trong việc bảo vệ hệ thông thông tin quan trọng về an ninh quốc gia.
+
+Điều 45. Bộ Tài chính
+
+Trên cơ SỞ đề nghị của các bộ, cơ quan trung ương, Bộ Tài chính chủ trì
+trình câp có thâm quyên bô trí kinh phí trong dự toán ngân sách nhà nước hăng
+năm của các ban, bộ, cơ quan trung ương cho các hoạt động ngăn chặn xung
+đột thông tin trên không gian mạng theo quy định của pháp luật về ngân sách
+nhà nước.
+
+Điều 46. Các ban, bộ, ngành và Ủy ban nhân dân tỉnh, thành phố trực
+thuộc trung ương
+
+1. Giao nhiệm vụ cho cơ quan tham mưu quản lý nhà nước về công nghệ
+thông tin, an ninh mạng thực hiện ngăn chặn xung đột thông tin trên không gian
+mạng, bao gôm: Giám sát, phát hiện, cảnh báo, xác định nguồn gốc và khắc
+phục xung đột thông tin trên không gian mạng.
+
+2. Chủ trì, phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng tô
+chức triên khai các phương án bảo vệ các hệ thống thông tin trong phạm vi
+quản lý; sắn sàng huy động lực lượng, phương tiện tham gia hoạt động ngăn
+chặn xung đột thông tin trên không gian mạng theo quy định của pháp luật.
+
+3. Phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng triển khai và
+đôn đôc thực hiện chính sách, chiên lược, kê hoạch ngăn chặn xung đột thông
+tin trên không gian mạng; xử lý, khắc phục các vụ việc liên quan đên xung đột
+thông tin trên không gian mạng trong phạm vi quản lý.
+
+=== Trang 28 ===
+28
+Điều 47. Tổ chức, cá nhân
+__ 1L. Chủ quản hệ thống thông tin phải thực hiện các biện pháp bảo vệ hệ
+thông thông tin và ngăn chặn xung đột thông tin trên không gian mạng thuộc
+quyên quản lý; phôi hợp chặt chế với lực lượng chuyên trách bảo vệ an ninh
+mạng thuộc Bộ Công an, Bộ Quôc phòng để triển khai các biện pháp ngăn chặn
+xung đột thông tin trên không gian mạng.
+
+2. Cơ quan, tô chức, cá nhân phải có trách nhiệm ngăn chặn các hành
+động gây nguy cơ xung đột thông tin trên không gian mạng có nguồn gốc từ
+hệ thông thông tin của mình, cũng như hợp tác xác định nguôn gốc xung đột
+thông tin trên không gian mạng, khắc phục hậu quả xung đột thông tin trên
+không gian mạng.
+
+Điều 48. Doanh nghiệp cung cấp dịch vụ viễn thông, Internet
+
+1. Cung cấp đầy đủ thông tin, phối hợp xác định và ngăn chặn các nguồn
+thông tin gây xung đột trên không gian mạng theo yêu câu của các lực lượng
+chuyên trách bảo vệ an ninh mạng.
+
+2. Triển khai các giải pháp bảo đảm an ninh mạng; tổ chức giám sát, phát
+hiện và kịp thời thông báo đên các lực lượng chuyên trách bảo vệ an ninh mạng
+về các nguôn thông tin gây xung đột trên không gian mạng.
+
+3. Phối hợp với Bộ Quốc phòng, Bộ Công an triển khai các giải pháp, biện
+pháp công nghệ, kỹ thuật thông tin đê ngăn chặn xung đột thông tin trên không
+gian mạng.
+
+Chương V `
+ĐIÊU KHOẢN THỊ HÀNH
+
+Điều 49. Hiệu lực thi hành và điều khoản chuyển tiếp
+
+1. Nghị định này có hiệu lực thi hành từ ngày 03 tháng 9 năm 2026.
+Nghị định số 142/2016/NĐ-CP ngày 01 tháng 12 năm 2016 của Chính phủ quy
+định về ngăn chặn xung đột thông tin trên mạng hết hiệu lực kế từ khi Nghị
+định này có hiệu lực.
+
+2. Hệ thống thông tin quân sự đã được xác định cấp độ thì giữ cấp độ đã
+được xác định kề từ ngày Nghị định này có hiệu lực thi hành; trong thời hạn
+12 tháng kế từ ngày Nghị định này có hiệu lực thi hành thì phải bảo đảm điêu
+kiện, tiêu chuân, biện pháp bảo vệ an ninh mạng tương ứng với câp độ theo
+quy định của Bộ Quôc phòng.
+
+Điều 50. Tổ chức thực hiện
+
+1. Bộ trưởng Bộ Quốc phòng chịu trách nhiệm đôn đốc, kiểm tra, hướng
+dẫn việc thực hiện Nghị định này.
+
+=== Trang 29 ===
+29
+2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân
+tỉnh, thành phổ trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.
+làng nhận: TM. CHÍNH PHỦ
+- Ban Bí thư Trung ương Đảng; L % TƯỚN \
+- Thủ tướng, các Phó Thủ tướng Chính phủ; ZZnG /XINN ó G
+- Các bộ, cơ quan ngang bộ; „ “c5 HỠ TÌN TƯỜNG
+- HĐND, UBND các tỉnh, thành phố trực thuộc trung ương; S7 7N Ề
+- Văn phòng Trung ương và các Ban của Đảng; zí đi E4 đo Ạ
+- Văn phòng Tổng Bí thư; | l0 J7 LZ h
+ụ : =~\ ái x12 ki ⁄
+- Văn phòng Chủ tịch nước; - s.\ So 2S/
+- Hội đông Dân tộc và các Ủy ban của Quốc hội; x=== “®/
+~ Văn phòng Quốc hội; Z5
+- Tòa án nhân dân tôi cao; „ ` .
+- Viện kiểm sát nhân dân tối cao; Phan Văn Giang
+- Kiêm toán nhà nước; ¬
+- Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam;
+- Cơ quan trung ương của các tổ chức chính trị - xã hội;
+- VPCP: BTCN, các PCN, Trợ lý TTg,
+các Vụ, Cục, Công báo;
+- Lưu: VT, CĐS (2b).4h
+

@@ -1,6 +1,6 @@
 # Tiêu chí xác định cấp độ hệ thống thông tin
 
-> **Căn cứ:** Luật 116/2025/QH15 Đ2, Đ8, Đ9; NĐ 331/2026/NĐ-CP Đ2, Đ3, Đ7–Đ16; Luật 91/2025/QH15 Đ2; NĐ 356/2025/NĐ-CP Đ3, Đ4; Luật Đầu tư 143/2025/QH15 Đ7, Đ51, Phụ lục IV; Luật Viễn thông 24/2023/QH15 Đ3 · **Đối chiếu văn bản gốc:** 29/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 116/2025/QH15 Đ2, Đ8, Đ9; NĐ 331/2026/NĐ-CP Đ2, Đ3, Đ7–Đ16; Luật 91/2025/QH15 Đ2; NĐ 356/2025/NĐ-CP Đ3, Đ4; Luật Đầu tư 143/2025/QH15 Đ7, Đ51, Phụ lục IV; Luật Viễn thông 24/2023/QH15 Đ3 · **Đối chiếu văn bản gốc:** 29/09/2026; mục 6.2 (Luật 24/2026, 34/2026) 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 Tài liệu tóm lược tiêu chí để người làm tuân thủ lập luận căn cứ đề xuất cấp độ. Khi trích dẫn trong hồ sơ, dẫn nguyên văn điều khoản từ văn bản gốc. Tài liệu **không kết luận thay** đơn vị thẩm định hoặc cơ quan có thẩm quyền.
 
@@ -179,9 +179,30 @@ Phần này **nêu vấn đề và cách lập luận thận trọng**, không p
   | 198 | Dịch vụ xử lý dữ liệu cá nhân |
 
   Bảng chỉ là các mục hay gặp, **không thay thế việc đọc toàn bộ Phụ lục IV** (ví dụ giáo dục: mục 115–122; lữ hành: 165). Mục 52 không bao gồm mọi website bán hàng: nền tảng TMĐT kinh doanh trực tiếp (website bán hàng của chính doanh nghiệp) không được nêu tên trong mục 52.
+- **Từ 01/3/2027 danh mục được thay toàn bộ** (Luật 24/2026/QH16 Đ1.2, Đ2.1): còn **137 mục, đánh số lại**; Luật 34/2026/QH16 Đ1.20 thêm mục 138 "Kinh doanh dịch vụ định danh điện tử" (từ 01/7/2027) và mục 139 "Dịch vụ tư vấn môi trường" (từ 01/01/2028). Toàn văn: `sources/van-ban-goc/toan-van/vbhn-223-2026-vpqh-luat-dau-tu.txt` (Phụ lục IV). Bảng chuyển số mục:
+
+  | Ngành, nghề | STT đến hết 28/02/2027 | STT từ 01/3/2027 |
+  |---|---|---|
+  | Chứng khoán; bảo hiểm | 22; 24 | 15; 17 (không gồm dịch vụ phụ trợ bảo hiểm) |
+  | Nền tảng TMĐT trung gian, mạng xã hội hoạt động TMĐT, nền tảng TMĐT tích hợp; chứng thực hợp đồng điện tử | 52 | **36** |
+  | Dịch vụ viễn thông (gồm trung tâm dữ liệu, cloud) | 98 | **67** |
+  | Dịch vụ tin cậy | 99 | 68 |
+  | Mạng xã hội; trò chơi trên mạng; trang TTĐT tổng hợp | 103; 104; 106 | 71; 72; 74 |
+  | **Dịch vụ nội dung thông tin trên mạng viễn thông di động, Internet** | 108 | **Không còn** |
+  | **Đăng ký, duy trì tên miền** | 109 | **Không còn** |
+  | Xác thực điện tử | 110 | 76 |
+  | Sản phẩm, dịch vụ ANM; mật mã dân sự | 111; 113 | 77; 79 |
+  | Giáo dục | 115–122 | 80, 81 (giáo dục nghề nghiệp: 37) |
+  | Khám bệnh, chữa bệnh; lữ hành | 150; 165 | 100; 113 |
+  | Ngân hàng thương mại; trung gian thanh toán, tiền di động | 186; 189 | 127; 130 |
+  | Trung gian dữ liệu; phân tích, tổng hợp dữ liệu; sàn dữ liệu | 194, 195; 196 | 133 (gộp); 134 |
+  | Tài sản mã hóa | 197 | 135 |
+  | Xử lý dữ liệu cá nhân | 198 | **136** |
+
+  **Hệ quả:** hồ sơ lập trước 01/3/2027 ghi STT cũ; hồ sơ lập từ 01/3/2027 ghi STT mới và dẫn "Luật 143/2025 (sửa đổi bởi Luật 24/2026)". HTTT được xếp cấp 3 **chỉ vì** mục 108 hoặc 109 thì từ 01/3/2027 không còn căn cứ Đ13.2.a; rà các tiêu chí khác (ngưỡng chủ thể Đ13.2.c, mục khác trong danh mục) trước khi kết luận. Muốn hạ cấp phải làm thủ tục xác định lại như lần đầu (NĐ 331 Đ25); cấp đã phê duyệt không tự giảm. Văn bản không quy định chuyển tiếp riêng cho cấp độ HTTT **[CẦN ĐỐI CHIẾU]**.
 - **Câu hỏi cần trả lời:**
   1. Dịch vụ trực tuyến của tổ chức có **chính là** hoạt động của một mục trong Phụ lục IV không? Ghi STT đã tra hoặc "không thuộc" — **tra danh mục, không suy đoán**.
-  2. Dịch vụ trung tâm dữ liệu, điện toán đám mây: là **dịch vụ viễn thông** (Luật Viễn thông 24/2023 Đ3.9, Đ3.11; NĐ 163/2024 Đ5.2.đ, e — dịch vụ viễn thông giá trị gia tăng; phải đăng ký/thông báo theo Luật Viễn thông Đ20.1, Đ41 và NĐ 163/2024 Đ45.1) ⇒ thuộc Luật 143/2025 Phụ lục IV **mục 98**. HTTT dùng để cung cấp dịch vụ cloud/DC cho khách hàng là dịch vụ trực tuyến thuộc danh mục ⇒ **cấp 3 theo NĐ 331 Đ13.2.a**.
+  2. Dịch vụ trung tâm dữ liệu, điện toán đám mây: là **dịch vụ viễn thông** (Luật Viễn thông 24/2023 Đ3.9, Đ3.11; NĐ 163/2024 Đ5.2.đ, e — dịch vụ viễn thông giá trị gia tăng; phải đăng ký/thông báo theo Luật Viễn thông Đ20.1, Đ41 và NĐ 163/2024 Đ45.1) ⇒ thuộc Luật 143/2025 Phụ lục IV **mục 98** (mục 67 từ 01/3/2027). HTTT dùng để cung cấp dịch vụ cloud/DC cho khách hàng là dịch vụ trực tuyến thuộc danh mục ⇒ **cấp 3 theo NĐ 331 Đ13.2.a**.
   3. **SaaS, ứng dụng thông thường** không tự động thuộc mục 98: việc chạy trên cloud của bên khác không biến ứng dụng thành dịch vụ viễn thông; dịch vụ dùng mạng viễn thông để cung cấp ứng dụng trong lĩnh vực khác là "dịch vụ ứng dụng viễn thông" (Luật Viễn thông Đ3.12), khác với "dịch vụ viễn thông" (Đ3.7). SaaS chỉ thuộc Đ13.2.a khi **nội dung** dịch vụ khớp một mục khác (vd 52, 103, 189, 194–196, 198). **[CẦN ĐỐI CHIẾU]** ranh giới giữa SaaS/PaaS và "dịch vụ điện toán đám mây" (định nghĩa Đ3.11 rộng: xử lý, lưu trữ, truy xuất thông tin "thông qua điện toán đám mây") chưa có hướng dẫn; nhà cung cấp PaaS/hosting nên coi là cloud.
   4. Hệ thống có trực tiếp "cung cấp dịch vụ trực tuyến thuộc" ngành nghề có điều kiện, hay chỉ là công cụ nội bộ của doanh nghiệp có ngành nghề có điều kiện? Đ13.2.a gắn với **dịch vụ trực tuyến**, không gắn với ngành nghề đăng ký của doanh nghiệp: HTTT nội bộ (kế toán, nhân sự) của một doanh nghiệp viễn thông không vì thế mà là cấp 3.
 - **Cách lập luận thận trọng:** Nếu dịch vụ trực tuyến là phương thức thực hiện một ngành nghề trong Phụ lục IV → xếp cấp 3 theo Đ13.2.a, ghi STT mục. Nếu chỉ một phần dịch vụ thuộc danh mục hoặc không chắc → áp dụng Đ8.2 (cấp cao nhất) hoặc xin ý kiến đơn vị thẩm định.
@@ -227,7 +248,7 @@ Phần này **nêu vấn đề và cách lập luận thận trọng**, không p
 - [ ] Đã ghi lập luận phạm vi theo 4 căn cứ Đ7.2.a và xem xét liên thông (Đ7.2.b).
 - [ ] Đã phân loại thông tin (Đ9.1) và loại hình (Đ9.2); tra danh mục Bộ Công an công bố (Đ9.2.e).
 - [ ] Đã đếm chủ thể DLCN cơ bản/nhạy cảm và lưu phương pháp đếm.
-- [ ] Đã tra Phụ lục IV Luật Đầu tư 143/2025/QH15 cho dịch vụ trực tuyến (ghi số thứ tự ngành nghề hoặc "không thuộc").
+- [ ] Đã tra Phụ lục IV Luật Đầu tư 143/2025/QH15 cho dịch vụ trực tuyến, đúng bản có hiệu lực tại ngày lập hồ sơ (danh mục đánh số lại từ 01/3/2027) (ghi số thứ tự ngành nghề hoặc "không thuộc").
 - [ ] Đã xét tiêu chí Đ16 (quan trọng về ANQG).
 - [ ] Đã đánh giá rủi ro sơ bộ (Đ10.3) và áp dụng Đ10.5.
 - [ ] Đã áp dụng Đ8.2 (cấp cao nhất) và ghi các tiêu chí khớp.

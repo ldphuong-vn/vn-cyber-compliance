@@ -1,6 +1,6 @@
 # Lộ trình tuân thủ
 
-> **Căn cứ:** Luật 116/2025/QH15 Đ11.1.b, Đ44, Đ45; NĐ 331/2026/NĐ-CP Đ9.2.e, Đ10, Đ18–Đ24, Đ30.6–30.7, Đ31, Đ35, Đ38, Đ39; NĐ 333/2026/NĐ-CP Đ8.5.b, Đ24.8, Đ30; NĐ 330/2026/NĐ-CP Đ80; Luật 91/2025/QH15 Đ21–Đ23, Đ38; NĐ 356/2025/NĐ-CP Đ18–Đ20, Đ41, Đ42; NQ 22/2026/NQ-CP Đ4, Đ6; Luật 143/2025/QH15 Đ51; Luật 122/2025/QH15 Đ40, Đ41; NĐ 147/2024/NĐ-CP; NĐ 163/2024/NĐ-CP · **Đối chiếu văn bản gốc:** 02/10/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 116/2025/QH15 Đ11.1.b, Đ44, Đ45; NĐ 331/2026/NĐ-CP Đ9.2.e, Đ10, Đ18–Đ24, Đ30.6–30.7, Đ31, Đ35, Đ38, Đ39; NĐ 333/2026/NĐ-CP Đ8.5.b, Đ24.8, Đ30; NĐ 330/2026/NĐ-CP Đ80; Luật 91/2025/QH15 Đ21–Đ23, Đ38; NĐ 356/2025/NĐ-CP Đ18–Đ20, Đ41, Đ42; NQ 22/2026/NQ-CP Đ4, Đ6; Luật 143/2025/QH15 Đ51; Luật 122/2025/QH15 Đ40, Đ41; NĐ 147/2024/NĐ-CP; NĐ 163/2024/NĐ-CP · **Đối chiếu văn bản gốc:** 02/10/2026; mốc 2027–2030, NĐ 392 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 Tài liệu gồm hai phần: (A) **các mốc pháp lý** bắt buộc, có điều khoản; (B) **lộ trình triển khai đề xuất** cho một tổ chức mới bắt đầu. Phần B là khuyến nghị thực hành, thời lượng các giai đoạn là ước tính, không phải quy định.
 
@@ -8,15 +8,18 @@ Tài liệu gồm hai phần: (A) **các mốc pháp lý** bắt buộc, có đi
 
 ## A. Các mốc pháp lý
 
-### A.0. Mốc sắp tới (cập nhật 02/10/2026)
+### A.0. Mốc sắp tới (cập nhật 01/01/2027)
 
 | Khi nào | Việc cần làm | Ai | Căn cứ |
 |---|---|---|---|
 | **Ngay** (đã quá 19/8/2026) | HTTT đang vận hành chưa có cấp độ: xác định cấp độ, lập hồ sơ theo NĐ 331 Đ20 (không có điều khoản chuyển tiếp riêng — xem lưu ý khoảng trống chuyển tiếp dưới A.1) | Chủ quản, đơn vị vận hành | NĐ 331 Đ20, Đ38 |
 | **Trong 60 ngày** kể từ ngày bắt đầu xử lý DLCN | Lập, nộp hồ sơ đánh giá tác động (nếu không thuộc diện miễn) — cách tính với xử lý có từ trước 01/01/2026 **[CẦN ĐỐI CHIẾU]** | Bên kiểm soát, bên xử lý DLCN | Luật 91 Đ21; NĐ 356 Đ19.4 |
-| **14/12/2026 → 20/12 → 25/12/2026** | Chốt số liệu; báo cáo nội bộ; gửi Bộ Công an báo cáo năm đầu tiên (Mẫu 08) — kể cả HTTT cấp 1–2 | Chuyên trách, vận hành → chủ quản | NĐ 331 Đ35.3–35.4 |
-| **31/12/2026** (mốc an toàn) | HTTT đang đầu tư trước 01/7/2026 hoàn thành thẩm định, phê duyệt cấp độ | Chủ đầu tư, chủ quản | NĐ 331 Đ39.1 |
-| **01/3/2027** | NQ 22 hết hiệu lực — theo dõi thủ tục nộp hồ sơ DLCN thay thế | Bên kiểm soát DLCN | NQ 22 Đ6.1 |
+| **Đã qua: 14/12 → 20/12 → 25/12/2026** | Chưa gửi thì gửi ngay. Chốt số liệu; báo cáo nội bộ; gửi Bộ Công an báo cáo năm đầu tiên (Mẫu 08) — kể cả HTTT cấp 1–2 | Chuyên trách, vận hành → chủ quản | NĐ 331 Đ35.3–35.4 |
+| **Đã qua: 31/12/2026** (mốc an toàn) | HTTT đang đầu tư trước 01/7/2026 hoàn thành thẩm định, phê duyệt cấp độ | Chủ đầu tư, chủ quản | NĐ 331 Đ39.1 |
+| **Đã áp dụng từ 15/11/2026** | Thủ tục hồ sơ DLCN mới theo NĐ 392/2026: kết quả trong 11 ngày làm việc — rà lại quy trình, biểu mẫu đang dẫn NQ 22 | Bên kiểm soát, bên xử lý DLCN | NĐ 392 Đ42–Đ49 |
+| **01/3/2027** | **Danh mục ngành, nghề có điều kiện mới** (137 mục, đánh số lại) — rà STT trong phiếu xác định cấp độ; HTTT cấp 3 chỉ vì mục 108, 109 cũ thì xét lại | Chủ quản HTTT có dịch vụ trực tuyến | Luật 24/2026 Đ1.2, Đ2.1; NĐ 331 Đ13.2.a, Đ25 |
+| **Trước 20/4/2027** | Hạn trình nghị định chi tiết Luật An ninh dữ liệu | Theo dõi | QĐ 2427/QĐ-TTg Phụ lục mục 64 |
+| **01/7/2027** | **Luật An ninh dữ liệu 39/2026 có hiệu lực** — xem [tóm lược](../05-nghia-vu-lien-quan/luat-39-an-ninh-du-lieu.md) | Chủ quản dữ liệu | Luật 39 Đ27 |
 | **30/6/2027** (mốc an toàn) | HTTT đã có cấp độ cũ, HTTT đang đầu tư: đáp ứng đủ biện pháp ANM theo cấp độ; website, ứng dụng TMĐT làm lại thủ tục theo Luật 122 | Chủ quản; chủ website TMĐT | Luật 116 Đ45.1, Đ45.3; NĐ 331 Đ39.1; Luật 122 Đ41 |
 
 Bảng này lọc từ A.1–A.2 và được rà lại khi cập nhật định kỳ ([cap-nhat-dinh-ky](cap-nhat-dinh-ky/)).
@@ -35,9 +38,15 @@ Bảng này lọc từ A.1–A.2 và được rà lại khi cập nhật định
 | **19/8/2026** | NĐ 330, NĐ 331, NĐ 333 có hiệu lực | Xác định cấp độ theo NĐ 331; nghĩa vụ NĐ 333; mức phạt NĐ 330 áp dụng cho hành vi từ ngày này | NĐ 331 Đ38; NĐ 333 Đ30; NĐ 330 Đ80, Đ81.1 |
 | **06 tháng kể từ 01/7/2026** (mốc an toàn: **31/12/2026**) | HTTT **đang đầu tư, xây dựng trước 01/7/2026** phải hoàn thành thẩm định, phê duyệt cấp độ theo NĐ 85/2016 | Chủ đầu tư, chủ quản HTTT | NĐ 331 Đ39.1 câu 1 |
 | **Trước 15/01/2027** (và hằng năm) | Bộ Công an cập nhật, công bố danh mục HTTT theo loại hình | Chủ quản rà lại phân loại HTTT của mình khi danh mục được công bố | NĐ 331 Đ9.2.e |
-| **01/3/2027** | NQ 22 hết hiệu lực; hạn Bộ Công an trình văn bản/ban hành thông tư thay thế | Theo dõi thủ tục DLCN mới | NQ 22 Đ4.1.b–c, Đ6.1 |
+| **15/11/2026** | **NĐ 392/2026** sửa NĐ 356 (Đ17–Đ20, Đ25, Đ26) có hiệu lực | Nộp hồ sơ DLCN theo NĐ 356 đã sửa; hồ sơ tiếp nhận trước ngày này theo quy định cũ | NĐ 392 Đ48, Đ49.3 |
+| **01/3/2027** | NQ 22 hết hiệu lực (sau ngày này). Phần thủ tục DLCN đã được thay bằng NĐ 392 từ 15/11/2026 | Không còn việc phải làm với hồ sơ DLCN | NQ 22 Đ6.1; NĐ 392 Đ42–Đ47 |
 | **12 tháng kể từ 01/7/2026** (mốc an toàn: **30/6/2027**) | (1) HTTT **đã có cấp độ theo Luật 86/2015** giữ cấp độ nhưng phải đáp ứng điều kiện, tiêu chuẩn, biện pháp ANM tương ứng theo Luật 116. (2) HTTT đang đầu tư trước 01/7/2026 phải bảo đảm biện pháp theo NĐ 331. (3) Sản phẩm, giải pháp ATTT mạng đã đưa vào sử dụng phải đáp ứng điều kiện ANM | Chủ quản HTTT, đơn vị vận hành | Luật 116 Đ45.1, Đ45.3; NĐ 331 Đ39.1 câu 2 |
 | **Hết 30/6/2027** | Website, ứng dụng TMĐT đã thông báo, đăng ký trước 01/7/2026 chỉ được hoạt động theo hồ sơ cũ đến hết ngày này; tổ chức chứng thực hợp đồng điện tử đã đăng ký trước 01/7/2026 cũng hoạt động đến hết ngày này | Chủ website, ứng dụng TMĐT — làm lại thủ tục theo Luật 122 trước mốc | Luật 122 Đ41.1–41.2 |
+| **01/3/2027** | Danh mục ngành, nghề đầu tư kinh doanh có điều kiện mới: **137 mục, đánh số lại** | Hồ sơ cấp độ lập từ ngày này ghi STT mới — bảng chuyển đổi tại [tieu-chi-cap-do.md mục 6.2](../01-xac-dinh-cap-do/tieu-chi-cap-do.md) | Luật 24/2026 Đ1.2, Đ2.1 |
+| **01/3/2027** | Luật Văn bản QPPL 32/2026 thay Luật 64/2025 | Nguyên tắc áp dụng khi văn bản quy định khác nhau: Đ68.3 (trước là Luật 64 Đ58.3) | Luật 32 Đ81 |
+| **01/7/2027** | **Luật An ninh dữ liệu 39/2026** có hiệu lực; sửa Luật 116 Đ2.3, Đ26, Đ28 | Mọi chủ quản dữ liệu; HTTT vận hành mới từ ngày này không có chuyển tiếp | Luật 39 Đ26, Đ27.1 |
+| **01/7/2027** | Luật Phát triển DNNVV 28/2026 thay Luật 04/2017 | Tiêu chí DN nhỏ, siêu nhỏ (miễn trừ BVDLCN) chờ nghị định | Luật 28 Đ4, Đ31 |
+| **24 tháng kể từ 01/7/2027** (mốc an toàn: **30/6/2029**) | HTTT đã vận hành, có dữ liệu **từ cấp độ rủi ro 3**: hoàn thành xác định cấp độ, đánh giá tác động, khắc phục; dữ liệu cấp 4–5: kiểm toán lần đầu, giám sát, phương án khẩn cấp | Chủ quản dữ liệu. **DN nhỏ và vừa: 36 tháng** (30/6/2030) cho việc thứ nhất | Luật 39 Đ27.2 |
 | **24 tháng kể từ 19/8/2026** (19/8/2028) | Cơ quan, tổ chức, DNNN rà soát, tổ chức tập huấn cho người thuộc lực lượng bảo vệ ANM tại Luật 116 Đ34.1 | Bộ, ngành, UBND tỉnh, cơ quan quản lý HTTT quan trọng ANQG, DNNN | NĐ 333 Đ24.8.a |
 | **36 tháng kể từ 19/8/2026** (19/8/2029) | Chủ quản HTTT cấp 3–5 **trong cơ quan, tổ chức, doanh nghiệp Nhà nước** tổ chức tập huấn cho người trực tiếp quản trị, vận hành | Chủ quản HTTT cấp 3–5 khu vực nhà nước (doanh nghiệp tư nhân: xem vùng chưa rõ tại [nd-333](../05-nghia-vu-lien-quan/nd-333-nghia-vu-doanh-nghiep.md)) | Luật 116 Đ34.2; NĐ 333 Đ24.8.b |
 | **05 năm kể từ 01/01/2026** (mốc an toàn: **31/12/2030**) | Hết thời gian doanh nghiệp nhỏ, khởi nghiệp được **lựa chọn** không thực hiện đánh giá tác động DLCN, cập nhật hồ sơ, chỉ định nhân sự BVDLCN | DN nhỏ, khởi nghiệp (trừ trường hợp loại trừ) | Luật 91 Đ38.2; NĐ 356 Đ41.1 |
@@ -57,6 +66,7 @@ Bảng này lọc từ A.1–A.2 và được rà lại khi cập nhật định
 | **HTTT quan trọng về ANQG** | **Trước 01/10** hằng năm | Thông báo bằng văn bản kết quả tự kiểm tra ANM định kỳ cho lực lượng chuyên trách | Luật 116 Đ11.1.b ("trước tháng 10"); NĐ 333 Đ8.5.b ("trước ngày 01 tháng 10") |
 | **Sự cố ANM** | **24 giờ** kể từ khi phát hiện | Thông báo ban đầu sự cố ANM **nghiêm trọng** | NĐ 331 Đ31.2.d |
 | | **72 giờ** kể từ khi phát hiện | Báo cáo nguyên nhân, phạm vi ảnh hưởng, biện pháp khắc phục; sự cố phức tạp: báo cáo sơ bộ rồi báo cáo cập nhật, báo cáo kết thúc | NĐ 331 Đ31.2.d |
+| | **24 giờ** kể từ khi phát hiện | Nhà cung cấp dịch vụ, chủ quản HTTT báo cáo hành vi **tấn công mạng** xâm phạm hoặc đe dọa chủ quyền, lợi ích, an ninh quốc gia, gây tổn hại nghiêm trọng TTATXH | NĐ 327 Đ5.1.g |
 | | **Ngay khi phát hiện** | Sự cố có dấu hiệu xâm phạm ANQG, TTATXH hoặc gây gián đoạn nghiêm trọng | NĐ 331 Đ31.2.d; Luật 116 Đ41.3 (DN cung cấp dịch vụ: "báo cáo ngay") |
 | **Vi phạm DLCN** | **72 giờ** kể từ khi phát hiện | Thông báo cơ quan chuyên trách BVDLCN (vi phạm có thể gây tổn hại ANQG, TTATXH hoặc tính mạng, sức khỏe, danh dự, tài sản của chủ thể) | Luật 91 Đ23.1 |
 | | **72 giờ** | Thông báo chủ thể dữ liệu khi sự cố liên quan dữ liệu vị trí, sinh trắc học | NĐ 356 Đ29.1.a |
@@ -85,12 +95,17 @@ timeline
               : Phụ lục IV Luật Đầu tư 143 (198 ngành nghề có điều kiện) có hiệu lực
               : Luật TMĐT 122/2025 có hiệu lực
     19/8/2026 : NĐ 330, 331, 333 có hiệu lực
+    15/11/2026 : NĐ 392 sửa thủ tục DLCN của NĐ 356
     25/12/2026 : Hạn gửi báo cáo năm đầu tiên cho BCA (NĐ 331 Đ35.4.b)
     31/12/2026 : Mốc an toàn 06 tháng - HTTT đang đầu tư hoàn thành phê duyệt cấp độ (NĐ 331 Đ39.1)
-    01/3/2027 : NQ 22 hết hiệu lực
+    01/3/2027 : NQ 22 hết hiệu lực sau ngày này
+              : Danh mục ngành nghề có điều kiện mới, 137 mục (Luật 24/2026)
     30/6/2027 : Mốc an toàn 12 tháng - đáp ứng biện pháp theo cấp độ (Luật 116 Đ45, NĐ 331 Đ39.1)
               : Hết hạn hoạt động theo hồ sơ TMĐT cũ (Luật 122 Đ41)
+    01/7/2027 : Luật An ninh dữ liệu 39/2026 có hiệu lực
+              : Luật Phát triển DNNVV 28/2026 có hiệu lực
     19/8/2028 : Hạn tập huấn đối tượng Luật 116 Đ34.1 (NĐ 333 Đ24.8.a)
+    30/6/2029 : Mốc an toàn 24 tháng - dữ liệu từ cấp rủi ro 3 (Luật 39 Đ27.2)
     19/8/2029 : Hạn tập huấn quản trị HTTT cấp 3-5 khu vực nhà nước (NĐ 333 Đ24.8.b)
     31/12/2030 : Hết thời gian DN nhỏ, khởi nghiệp được chọn không làm DPIA, nhân sự BVDLCN (Luật 91 Đ38.2)
 ```

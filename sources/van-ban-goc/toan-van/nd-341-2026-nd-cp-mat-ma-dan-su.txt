@@ -1,0 +1,1446 @@
+NĐ 341/2026/NĐ-CP
+Nguồn: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/341_2026_nd-cp_01092026-signed.signed.pdf (chinhphu.vn docid 219343), tải 01/01/2027
+SHA-256 tệp PDF: 69d3a81b6280336c103310835dcc7de3c258f0f6235281f2c4545742b2e77a38
+CẢNH BÁO: bản PDF ký số là ảnh scan; text dưới đây là OCR (tesseract, vie), có lỗi chính tả, nhất là dấu và bảng biểu. Khi trích nguyên văn vào hồ sơ, đối chiếu bản PDF ký số.
+
+=== Trang 1 ===
+#$ Cơ quan phát hành: VĂN PHÒNG CHÍNH PHÙ
+đo, Người ký: CỤC THÔNG TIN VÀ TRUYÊN THÔNG CHÍNH PHỦ
+@.-- thongtinchinhphu(0chinhphu.vn
+Š VI 7 Cơ quan: VĂN PHÒNG CHÍNH PHÙ
+: NI. Thời gian ký: 03.02.2026 10:44:52 +07:00 - - „ ` á]
+- CHÍNH PHÙ CỌNG HOA XÃ HỌI CHU NGHIA VIỆT NAM
+— ~ Độc lập - Tự do - Hạnh phúc
+Số: 341/2026/NĐ-CP Hà Nội, ngày 01 tháng 9 năm 2026
+NGHỊ ĐỊNH
+Quy định chi tiết một số điều và biện pháp thi hành
+Luật An ninh mạng về hoạt động mật mã dân sự
+
+Căn cứ Luật Tổ chức Chính phủ số 63/2025/QH15;
+
+Căn cứ Luật An ninh mạng số 116/2025/QH15;
+
+Theo đề nghị của Bộ trưởng Bộ Quốc phòng;
+
+Chính phủ ban hành Nghị định quy định chi tiết một số điều và biện pháp thi
+hành Luật An ninh mạng về hoạt động mật mã dân sự.
+
+Chương I
+NHỮNG QUY ĐỊNH CHUNG
+
+Điều 1. Phạm vi điều chỉnh
+
+Nghị định này quy định chi tiết điểm a khoản 1, điểm c khoản 2, khoản 3 Điều 28,
+khoản 3 Điêu 29 và biện pháp thi hành Luật An ninh mạng về sản phâm mật mã
+dân sự, dịch vụ mật mã dân sự; điêu kiện kinh doanh sản phâm, dịch vụ mật mã
+dân sự, xuât khâu, nhập khâu sản phâm mật mã dân sự; thâm quyên, hô sơ, thủ
+tục cập, sửa đôi, bô sung, tạm đình chỉ, thu hôi Giây phép kinh doanh sản phâm,
+dịch vụ mật mã dân sự, Giây phép xuât khâu, nhập khâu sản phâm mật mã dân
+sự và trách nhiệm của cơ quan, tô chức, cá nhân có liên quan đên hoạt động mật
+mã dân sự.
+
+Điều 2. Đối tượng và nguyên tắc áp dụng
+
+1. Nghị định này áp dụng đối với:
+
+a) Cơ quan, tổ chức, cá nhân Việt Nam.
+
+b) Cơ quan, tổ chức, cá nhân nước ngoài tại Việt Nam và người gốc Việt
+Nam chưa xác định được quốc tịch đang sinh sông tại Việt Nam đã được cấp giấy
+chứng nhận căn cước.
+
+__©) Cơ quan, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan
+đên hoạt động mật mã dân sự tại Việt Nam.
+
+2. Bộ Quốc phòng quản lý về an ninh mạng đối với nhiệm vụ quân sự, quốc
+phòng; Bộ Công an quản lý về an ninh mạng đôi với các đơn vị Quân đội có
+hoạt động dân sự, kinh tê theo thâm quyên; đôi với các nội dụng giao thoa (nếu
+có), Bộ Công an và Bộ Quôc phòng thông nhất quy chế phôi hợp.
+
+=== Trang 2 ===
+2 :
+- Chương II :
+KINH DOANH SẢN PHÁM, DỊCH VỤ MẬT MÃ DÂN SỰ
+
+Điều 3. Sản phẩm, dịch vụ mật mã dân sự
+
+là Sản phẩm mật mã dân sự là sản phẩm phần cứng, phần mềm, tài liệu,
+trang thiết bị kỹ thuật và nghiệp vụ mật mã đê bảo vệ thông tin không thuộc phạm
+vi bí mật nhà nước.
+
+2. Dịch vụ mật mã dân sự gồm dịch vụ bảo vệ thông tin sử dụng sắn phẩm
+mật mã dân sự; đánh giá sản phâm mật mã dân sự; tư vân bảo mật, an ninh mạng
+sử dụng sản phâm mật mã dân sự.
+
+Điều 4. Kinh doanh sản phẩm, dịch vụ mật mã dân sự
+
+1. Doanh nghiệp phải có Giấy phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự khi kinh doanh sản phâm, dịch vụ mật mã dân sự thuộc Danh mục sản
+phâm, dịch vụ mật mã dân sự tại Phụ lục I kèm theo Nghị định này.
+
+2. Sản phẩm mật mã dân sự phải được kiểm tra, chứng nhận hợp quy trước
+khi lưu thông trên thị trường.
+
+3. Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự có thời hạn 10 năm.
+
+4. Doanh nghiệp được cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự phải nộp phí theo quy định của pháp luật vê phí và lệ phí.
+
+5. Bộ Công an cấp Giấy phép kinh doanh sản phẩm, dịch vụ an ninh mạng đối
+với sản phâm lưỡng dụng có tính năng mật mã dân sự và tính năng an ninh mạng.
+Trước khi cấp phép, Bộ Công an lấy ý kiến Ban Cơ yếu Chính phủ bằng văn bản về
+tính năng mật mã dân sự.
+
+Điều 5. Cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự
+
+1. Doanh nghiệp được cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật
+mã dân sự khi đáp ứng đủ các điêu kiện sau đây:
+
+a) Có tối thiểu 02 cán bộ kỹ thuật có bằng tốt nghiệp đại học trở lên thuộc
+một trong các ngành điện tử - viên thông, công nghệ thông tin, toán học, an toàn
+thông tin; 01 cán bộ quản lý, điêu hành có băng tôt nghiệp đại học thuộc một
+trong các ngành điện tử - viễn thông, công nghệ thông tin, toán học, an toàn
+thông tin hoặc có băng tôt nghiệp đại học chuyên ngành khác và có chứng chỉ
+đảo tạo về bảo mật, an toàn thông tin;
+
+b) Có hệ thống trang thiết bị, cơ sở vật chất phù hợp với phạm vi, đối tượng,
+lĩnh vực cung câp sản phâm, dịch vụ mật mã dân sự;
+
+c) Có phương án kỹ thuật phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật.
+
+=== Trang 3 ===
+: 3
+- 2: Hồ sơ đề nghị cấp mới Giấy phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự gôm:
+
+a) Đơn đề nghị cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân
+sự theo Mẫu số 01 Phụ lục III kèm theo Nghị định này;
+
+b) Bản sao văn bằng hoặc chứng chỉ chuyên môn về bảo mật, an toàn thông
+tin của đội ngũ quản lý, điêu hành, kỹ thuật;
+
+c) Phương án kỹ thuật gồm tài liệu về đặc tính kỹ thuật, tham số kỹ thuật
+của sản phâm; tiêu chuân, quy chuân kỹ thuật của sản phâm; tiêu chuẩn, chât
+lượng dịch Vụ; các biện pháp, giải pháp kỹ thuật; phương án bảo hành, bảo trì
+sản phâm theo Mẫu sô 03 Phụ lục III kèm theo Nghị định này.
+
+3. Hồ sơ đề nghị cấp mới Giấy phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự lập thành 01 bộ, nộp trực tiệp hoặc qua hệ thông bưu chính hoặc Công dịch
+vụ công quôc gia đên Ban Cơ yêu Chính phủ. Hồ sơ nộp trực tuyên phải được ký
+sô theo quy định của pháp luật vê chữ ký số.
+
+4. Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Ban Cơ yếu
+Chính phủ kiêm tra tính hợp lệ của hô sơ; trường hợp hô sơ không hợp lệ, thông
+báo bằng văn bản cho doanh nghiệp về nội dung cân sửa đôi, bô sung. Trong thời
+hạn 03 ngày làm việc kê từ ngày nhận được văn bản thông báo, doanh nghiệp có
+trách nhiệm hoàn thiện hô sơ. Trường hợp việc sửa đôi, bô sung hồ sơ vân không
+đáp ứng được các nội dung theo thông báo hoặc quá thời hạn hoàn thiện hô sơ,
+trong thời hạn 03 ngày làm việc, Ban Cơ yêu Chính phủ thông báo băng văn bản
+đên doanh nghiệp vê lý do không câp giây phép.
+
+Trong thời hạn 12 ngày kế từ ngày nhận đủ hồ sơ hợp lệ, Ban Cơ yêu Chính
+phủ thâm định hồ sơ và câp mới Giây phép kinh doanh sản phâm, dịch vụ mật mã
+dân sự. Trường hợp từ chôi câp phép, Ban Cơ yêu Chính phủ thông báo bắng văn
+bản và nêu TỐ lý do. Giây phép kinh doanh sản phâm, dịch vụ mật mã dân sự thực
+hiện theo Mẫu sô 04 Phụ lục II kèm theo Nghị định này.
+
+Điều 6. Sửa đổi Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự
+
+1. Việc sửa đổi Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự được
+thực hiện trong trường hợp doanh nghiệp đã được câp Giây phép có nhu câu thay
+đôi tên, thay đôi người đại diện theo pháp luật.
+
+2. Hồ sơ đề nghị cấp sửa đổi Giấy phép kinh doanh sản phẩm, dịch vụ mật
+mã dân sự lập thành 01 bộ, nộp theo quy định tại khoản 3 Điêu 5 Nghị định này,
+gôm: Đơn đê nghị sửa đôi Giây phép theo Mẫu sô 02 Phụ lục III kèm theo Nghị
+định này.
+
+3. Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Ban Cơ yếu
+Chính phủ kiêm tra tính hợp lệ của hô sơ; trường hợp hô sơ không hợp lệ, thông
+báo băng văn bản cho doanh nghiệp về nội dung cân sửa đôi, bổ sung. Trong thời
+hạn 02 ngày làm việc kê từ ngày nhận được văn bản thông báo, doanh nghiệp có
+
+=== Trang 4 ===
+4 ỷ
+trách nhiệm hoàn thiện hồ sơ. Trường hợp việc sửa đổi, bổ sung hồ sơ vẫn không
+đáp ứng được các nội dung theo thông báo hoặc quá thời hạn hoàn thiện hô sơ, .
+trong thời hạn 01 ngày làm việc, Ban Cơ yêu Chính phủ thông báo băng văn bản
+đên doanh nghiệp về lý do không câp giây phép.
+
+__ Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Ban Cơ
+yêu Chính phủ thâm định hô sơ và câp Giây phép kinh doanh sản phẩm, dịch vụ
+mật mã dân sự sửa đôi. Trường hợp từ chôi cấp phép, Ban Cơ yêu Chính phủ thông
+báo băng văn bản và nêu rõ lý do. Giây phép kinh doanh sản phâm, dịch vụ mật
+mã dân sự thực hiện theo Mẫu sô 04 Phụ lục III kèm theo Nghị định này.
+
+Trong thời hạn 02 ngày làm việc kê từ ngày được cấp Giấy phép kinh doanh
+sản phâm, dịch vụ mật mã dân sự sửa đôi, doanh nghiệp có trách nhiệm nộp lại
+Ban Cơ yêu Chính phủ bản chính Giây phép (bản giây) đã được câp trước đó.
+
+Điều 7. Bỗ sung Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự
+
+1. Việc bố sung Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự được
+thực hiện trong trường hợp doanh nghiệp đã được câp Giây phép có nhu câu thay
+đôi, bô sung sản phâm, dịch vụ mật mã dân sự.
+
+2. Hồ sơ đề nghị cấp bổ sung Giấy phép kinh doanh sản phẩm, dịch vụ mật
+mã dân sự lập thành 01 bộ, nộp theo quy định tại khoản 3 Điêu 5 Nghị định này,
+gôm:
+
+a) Đơn đề nghị bổ sung Giấy phép theo Mẫu số 02 Phụ lục III kèm theo Nghị
+định này;
+
+b) Phương án kỹ thuật đối với sản phâm, dịch vụ đề nghị bổ sung theo quy
+định tại điêm c khoản 2 Điêu 5 Nghị định này trong trường hợp doanh nghiệp đề
+nghị bô sung sản phâm, dịch vụ mật mã dân sự.
+
+3. Trong thời hạn 01 ngày làm việc kế từ ngày tiếp nhận hồ sơ, Ban Cơ yếu
+Chính phủ kiêm tra tính hợp lệ của hô sơ; trường hợp hô sơ không hợp lệ, thông
+báo băng văn bản cho doanh nghiệp vê nội dung cân sửa đôi, bô sung. Trong thời
+hạn 02 ngày làm việc kê từ ngày nhận được văn bản thông báo, doanh nghiệp có
+trách nhiệm hoàn thiện hô sơ. Trường hợp việc sửa đôi, bô sung hô sơ vân không
+đáp ứng được các nội dung theo thông báo hoặc quá thời hạn hoàn thiện hồ sơ,
+trong thời hạn 01 ngày làm việc, Ban Cơ yêu Chính phủ thông báo băng văn bản
+đên doanh nghiệp vê lý do không câp giây phép.
+
+__ Trong thời hạn 09 ngày làm việc kê từ ngày nhận đủ hồ sơ hợp lệ, Ban Cơ
+yêu Chính phủ thâm định hô sơ và câp Giây phép kinh doanh sản phâm, dịch vụ
+mật mã dân sự bô sung. Trường hợp từ chôi câp phép, Ban Cơ yêu Chính phủ
+thông báo băng văn bản và nêu rõ lý do. Giây phép kinh doanh sản phâm, dịch vụ
+mật mã dân sự thực hiện theo Mẫu số 04 Phụ lục II kèm theo Nghị định này.
+
+=== Trang 5 ===
+: 3
+- Điều 8. Tạm đình chỉ, thu hồi Giấy phép kinh doanh sản phẩm, dịch vụ
+mật mã dân sự
+
+1. Doanh nghiệp bị tạm đình chỉ hoạt động kinh doanh sản phẩm, dịch vụ mật
+mã dân sự có thời hạn không quá 06 tháng trong các trường hợp sau đây:
+
+a) Cung cấp sản phẩm, dịch vụ không đúng với nội dung ghi trên Giấy phép;
+
+b) Không đáp ứng được một trong các điều kiện quy định tại khoản 1 Điều 5
+Nghị định này;
+
+c) Các trường hợp khác theo quy định của pháp luật.
+
+2. Doanh nghiệp bị thu hồi Giấy phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự trong các trường hợp sau đây:
+
+a) Giả mạo hồ sơ hoặc cung cấp thông tin trong tài liệu không đúng thực tế đề
+nghị câp Giây phép; sửa chữa, tây xóa làm sai lệch nội dung ghi trong Giấy phép;
+
+b) Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự được cấp không
+đúng thâm quyên, hô sơ, thủ tục theo quy định tại Nghị định này;
+
+__©) Không triển khai cung cấp dịch vụ trong thời hạn 01 năm kể từ ngày được
+câp Giây phép mà không có lý do chính đáng;
+
+d) Giấy phép đã hết hạn;
+
+đ) Hết thời hạn tạm đình chỉ mà doanh nghiệp không khắc phục được các lý
+do quy định tại khoản I Điêu này;
+
+e) Ngừng kinh doanh sản phẩm, dịch vụ mật mã dân sự.
+
+3. Ban Cơ yếu Chính phủ xem xét, quyết định tạm đình chỉ, thu hồi Giấy
+phép kinh doanh sản phâm, dịch vụ mật mã dân sự đôi với doanh nghiệp thuộc
+một trong các trường hợp tạm đình chỉ, thu hôi Giây phép theo quy định tại
+khoản 1, khoản 2 Điêu này. Quyết định tạm đình chỉ, thu hôi được gửi cho cơ
+quan đăng ký kinh doanh, cơ quan hải quan.
+
+- : Chương -
+XUẤT KHẨU, NHẬP KHẨU SÁN PHẨM MẬT MÃ DÂN SỰ
+Điều 9. Xuất khẩu, nhập khẩu sản phẩm mật mã dân sự
+"- Khi xuất khẩu, nhập khẩu sản phẩm mật mã dân sự thuộc Danh mục sản
+phâm mật mã dân sự xuât khâu, nhập khâu theo giây phép tại Phụ lục II kèm
+theo Nghị định này, doanh nghiệp phải có Giây phép xuât khẩu, nhập khẩu sản
+phâm mật mã dân sự do Ban Cơ yêu Chính phủ cấp.
+
+2. Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự có thời hạn
+
+03 năm.
+
+=== Trang 6 ===
+6
+
+_ Áp dụng Danh mục sản phẩm mật mã dân sự xuất khẩu, nhập khẩu theo
+giây phép :
+
+a) Danh mục sản phẩm mật mã dân sự xuất khẩu, nhập khẩu theo giấy phép
+chỉ áp dụng đối với các sản phâm mật mã dân sự mà cả mã số HS, mô tả hàng
+hóa và mô tả đặc tính kỹ thuật mật mã trùng với mã sô HS, mô tả hàng hóa và
+mô tả đặc tính kỹ thuật mật mã của hàng hóa thuộc Danh mục.
+
+b) Trường hợp có sự khác biệt trong việc xác định mã số hàng hóa tại Danh
+mục ban hành kèm theo Nghị định này và Danh mục hàng hóa xuât khâu, nhập
+khâu Việt Nam, việc xác định mã sô hàng hóa thực hiện theo quy định của pháp
+luật về hải quan.
+
+__#. Bộ Công an cấp Giấy phép xuất khâu, nhập khẩu sản phẩm an ninh mạng
+đôi với sản phâm lưỡng dụng có tính năng mật mã dân sự và tính năng an ninh mạng.
+Trước khi cấp phép, Bộ Công an lây ý kiên Ban Cơ yêu Chính phủ băng văn bản vê
+tính năng mật mã dân sự. Các sản phâm lưỡng dụng có tính năng mật mã dân sự
+phải đáp ứng tiêu chuân, quy chuân kỹ thuật về mật mã dân sự.
+
+Điều 10. Cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự
+
+1. Doanh nghiệp được cấp Giấy phép xuất khẩu, nhập khâu sản phẩm mật
+mã dân sự khi đáp ứng đủ các điêu kiện sau đây:
+
+a) Có Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự;
+
+b) Sản phẩm mật mã dân sự nhập khâu phải được chứng nhận, công bố hợp quy;
+
+c) Đối tượng và mục đích sử dụng sản phẩm mật mã dân sự không gây
+phương hại đến quốc phòng, an ninh quôc gia và trật tự, an toàn xã hội.
+
+2. Hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã
+dân sự được lập thành 01 bộ, nộp theo quy định tại khoản 3 Điêu 5 Nghị định
+này, gôm: Đơn đê nghị câp Giây phép xuât khâu, nhập khâu sản phâm mật mã
+dân sự theo Mẫu sô 05 Phụ lục HII kèm theo Nghị định này.
+
+3. Trong thời hạn 01 ngày làm việc kể từ ngày tiếp nhận hồ sơ, Ban Cơ yếu
+Chính phủ kiêm tra tính hợp lệ của hô sơ; trường hợp hồ sơ không hợp lệ, thông
+báo băng văn bản cho doanh nghiệp về nội dung cân sửa đôi, bỗ sung. Trong thời
+hạn 01 ngày làm việc kê từ ngày nhận được văn bản thông báo, doanh nghiệp có
+trách nhiệm hoàn thiện hô sơ. Trường hợp việc sửa đôi, bô sung hô sơ vân không
+đáp ứng được các nội dung theo thông báo hoặc quá thời hạn hoàn thiện hô sơ,
+trong thời hạn 01 ngày làm việc, Ban Cơ yêu Chính phủ thông báo băng văn bản
+đến doanh nghiệp về lý do không câp giây phép.
+
+Trong thời hạn 06 ngày làm việc kẻ từ ngày nhận đủ hồ sơ hợp lệ, Ban Cơ yếu
+Chính phủ thâm định hồ sơ và cập Giây phép xuât khâu, nhập khâu sản phâm mật
+mã dân sự. Trường hợp từ chôi câp phép, Ban Cơ yêu Chính phủ thông báo băng
+văn bản và nêu rõ lý do. Giấy phép xuất khâu, nhập khâu sản phâm mật mã dân sự
+thực hiện theo Mẫu số 06 Phụ lục II kèm theo Nghị định này.
+
+=== Trang 7 ===
+ˆ 7
+. Điều 11. Thu hồi Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự
+
+1. Doanh nghiệp bị thu hồi Giấy phép xuất khẩu, nhập khâu sản phẩm mật
+mã dân sự nếu thuộc một trong các trường hợp sau đây:
+
+a) Giả mạo hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm mật
+mã dân sự hoặc sửa chữa, tẩy xóa làm thay đôi nội dung Giây phép;
+
+b) Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự được cấp không
+đúng thâm quyên, hô sơ, thủ tục theo quy định tại Nghị định này;
+
+c) Doanh nghiệp xuất khâu, nhập khẩu bị thu hồi Giấy chứng nhận đăng ký
+kinh doanh hoặc Giây chứng nhận đăng ký đầu tư hoặc châm dứt hoạt động hoặc
+không còn được ủy quyên của chủ sở hữu hoặc nhà sản xuât sản phâm mật mã dân
+sự mà chưa được chuyển quyền xuất khẩu, nhập khâu cho tô chức thay thê hoặc
+bị giải thể, phá sản theo quy định của pháp luật;
+
+d) Sản phẩm mật mã dân sự nhập khẩu hết thời hạn lưu hành theo thông báo của
+nhà sản xuât, chủ sở hữu hoặc cơ quan, tô chức có thâm quyên hoặc đang lưu hành trên
+thị trường có lỗi gây hậu quả cho người sử dụng mà không thê khắc phục lỗi;
+
+đ) Doanh nghiệp đã được cấp Giấy phép xuất khẩu, nhập khẩu sản phẩm mật
+mã dân sự mà không thực hiện xuất khâu, nhập khâu sản phâm mật mã dân sự
+trong thời hạn của giấy phép, trừ trường hợp doanh nghiệp đã thông báo tạm ngừng
+kinh doanh theo quy định của pháp luật;
+
+e) Doanh nghiệp không duy trì đáp ứng điều kiện xuất khẩu, nhập khẩu quy
+định tại Nghị định này trong quá trình thực hiện xuât khâu, nhập khâu;
+
+g) Doanh nghiệp bị thu hồi Giấy phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự.
+
+2. Ban Cơ yếu Chính phủ xem xét, quyết định thu hồi Giấy phép xuất khẩu,
+nhập khâu sản phâm mật mã dân sự đôi với doanh nghiệp thuộc một trong các
+trường hợp bị thu hôi Giây phép theo quy định tại khoản 1 Điều này. Quyêt định
+thu hôi được gửi cho cơ quan hải quan. Sau khi có Quyết định thu hôi Giây phép
+xuât khâu, nhập khẩu sản phẩm mật mã dân sự, doanh nghiệp có trách nhiệm thu
+hôi sản phâm mật mã dân sự được ghi trong Quyết định thu hôi và không được
+tiếp tục xuất khâu, nhập khâu sản phâm đó.
+
+: Chương IV
+TRÁCH NHIỆM CUA CÁC BỌ, CƠ QUAN NGANG BỘ,
+ỦY BAN NHÂN DÂN CÁP TỈNH VÀ DOANH NGHIỆP
+
+Điều 12. Trách nhiệm của doanh nghiệp, tô chức, cá nhân tham gia kinh
+
+doanh, sử dụng sản phẩm, dịch vụ mật mã dân sự
+1. Doanh nghiệp kinh doanh sản phẩm, dịch vụ mật mã dân sự có trách nhiệm
+sau đây:
+
+=== Trang 8 ===
+§
+
+a) Thực hiện đúng Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự,
+Giấy phép xuất khẩu, nhập khẩu sản phâm mật mã dân sự; tuân thủ quy định '
+của pháp luật về an ninh mạng, mật mã dân sự và quy định khác của pháp luật
+có liên quan;
+
+: b) Bảo đảm về chất lượng sản phẩm, dịch vụ mật mã dân sự phù hợp với tiêu
+chuân công bồ áp dụng, quy chuân kỹ thuật tương ứng theo quy định của pháp luật
+về chất lượng sản phẩm, hàng hóa, pháp luật về tiêu chuẩn và quy chuân kỹ thuật
+trước khi lưu thông trên thị trường;
+
+e) Lập, lưu giữ và bảo mật thông tin của khách hàng, tên, loại hình, số lượng
+và mục đích sử dụng của sản phâm, dịch vụ mật mã dân sự; quản lý hồ sơ, tài liệu
+về giải pháp kỹ thuật, công nghệ của sản phâm, hoạt động cung câp dịch vụ theo
+quy định của pháp luật;
+
+d) Từ chối cung cấp sản phẩm, dịch vụ mật mã dân sự khi phát hiện tổ chức,
+cá nhân vi phạm pháp luật về sử dụng sản phâm, dịch vụ mật mã dân sự, vi phạm
+cam kết đã thỏa thuận về sử dụng sản phâm, dịch vụ do doanh nghiệp cung cấp;
+
+đ) Phối hợp, tạo điều kiện cho cơ quan nhà nước có thâm quyền thực hiện
+các biện pháp nghiệp vụ khi có yêu câu;
+
+e) Định kỳ hằng năm báo cáo Ban Cơ yếu Chính phủ trước ngày 31 tháng 12 về
+tình hình kinh doanh sản phẩm, dịch vụ mật mã dân sự, xuât khâu, nhập khâu
+sản phẩm mật mã dân sự và tổng hợp thông tin khách hàng theo Mẫu sô 07 Phụ
+lục II kèm theo Nghị định này.
+
+2. Tổ chức, cá nhân sử dụng sản phẩm, dịch vụ mật mã dân sự có trách nhiệm
+sau đây:
+
+a) Tuân thủ các quy định đã cam kết với doanh nghiệp cung cấp sản phẩm
+mật mã dân sự về quản lý sử dụng khóa mã, chuyên nhượng, sửa chữa, bảo dưỡng,
+tiêu hủy sản phẩm mật mã dân sự và các nội dung khác có liên quan;
+
+b) Cung cấp các thông tin cần thiết liên quan tới khóa mã cho cơ quan nhà
+nước có thâm quyên khi có yêu câu;
+
+c) Phối hợp, tạo điều kiện cho cơ quan nhà nước có thâm quyền thực hiện các
+biện pháp ngăn ngừa tội phạm đánh cắp thông tin, khóa mã và sử dụng sản phâm
+mật mã dân sự vào những mục đích không hợp pháp;
+
+d) Tổ chức, cá nhân sử dụng sản phâm mật mã dân sự không do doanh nghiệp
+được cấp phép kinh doanh sản phẩm mật mã dân sự cung câp phải khai báo với
+Ban Cơ yêu Chính phủ theo Mẫu số 08 Phụ lục III kèm theo Nghị định này, trừ cơ
+quan đại diện ngoại giao, cơ quan lãnh sự của nước ngoài và cơ quan đại diện của
+tô chức quốc tê liên chính phủ tại Việt Nam.
+
+=== Trang 9 ===
+s 9
+Điều 13. Trách nhiệm của Ban Cơ yếu Chính phủ
+
+Ban Cơ yếu Chính phủ giúp Bộ trưởng Bộ Quốc phòng thực hiện quản lý
+nhà nước về mật mã dân sự, có nhiệm vụ sau đây:
+
+1. Xây dựng, trình cấp có thâm quyền ban hành văn bản quy phạm pháp
+luật về quản lý mật mã dân sự.
+
+2. Chủ trì, phối hợp với bộ, ngành có liên quan xây dựng, trình cơ quan
+nhà nước có thâm quyền công bố tiêu chuẩn quốc gia, ban hành quy chuân kỹ
+thuật quốc gia đối với sản phâm, dịch vụ mật mã dân sự.
+
+3. Quản lý hoạt động kinh doanh, sử dụng mật mã dân sự; cấp, sửa đổi, bổ
+sung, tạm đình chỉ, thu hôi Giấy phép kinh doanh sản phâm, dịch vụ mật mã
+dân sự, Giấy phép xuất khâu, nhập khâu sản phâm mật mã dân sự.
+
+4. Xây dựng, trình cấp có thâm quyền ban hành Danh mục sản phẩm, dịch
+vụ mật mã dân sự và Danh mục sản phâm mật mã dân sự xuât khâu, nhập khâu
+theo giây phép.
+
+5. Quản lý chất lượng sản phẩm, dịch vụ mật mã dân sự; chỉ định và quản
+lý hoạt động của tô chức đánh giá, chứng nhận sự phù hợp sản phâm mật mã dân
+sự; xem xét, quyết định thừa nhận đơn phương kêt quả đánh giá sự phù hợp sản
+phẩm mật mã dân sự của tổ chức đánh giá sự phù hợp quốc tê, tô chức đánh giá
+sự phù hợp nước ngoài để phục vụ hoạt động quản lý nhà nước về mật mã dân
+sự theo quy định của pháp luật.
+
+6. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp
+luật trong hoạt động mật mã dân sự.
+
+7. Hợp tác quốc tế về mật mã dân sự.
+
+Điều 14. Trách nhiệm của Bộ Tài chính
+
+Bộ Tài chính có trách nhiệm phối hợp với Ban Cơ yếu Chính phủ trong thực
+hiện nhiệm vụ quản lý nhà nước về kinh doanh sản phâm, dịch vụ mật mã dân sự,
+xuất khẩu, nhập khâu sản phâm mật mã dân sự.
+
+Điều 15. Trách nhiệm của các bộ, cơ quan ngang bộ, Ủy ban nhân dân
+tỉnh, thành phố
+
+Trong phạm vi chức năng, nhiệm vụ, quyền hạn của mình, các bộ, cơ
+quan ngang bộ, Uy ban nhân dân các tỉnh, thành phố có trách nhiệm phối hợp
+với Ban Cơ yêu Chính phủ trong thực hiện nhiệm vụ quản lý nhà nước về kinh
+doanh sản phâm, dịch vụ mật mã dân sự, xuât khâu, nhập khẩu sản phẩm mật
+mã dân sự.
+
+=== Trang 10 ===
+10 :
+Điều 16. Kiểm tra
+1. Cơ quan có thầm quyền thực hiện kiểm tra khi phát hiện doanh nghiệp có
+vi phạm hoặc có dâu hiệu vi phạm pháp luật về mật mã dân sự; có đơn khiêu nại,
+tố cáo của tô chức hoặc cá nhân vê vi phạm pháp luật liên quan đên hoạt động
+mật mã dân sự của doanh nghiệp; theo chỉ đạo của cơ quan có thâm quyên.
+
+Việc kiểm tra chuyên đề được thực hiện theo yêu cầu quản lý nhà nước về
+mật mã dân sự khi cân thiêt.
+
+2. Nội dung kiểm tra
+
+8) Kiểm tra các giấy tờ trong hồ sơ pháp lý; nội dung kinh doanh ghi trong
+Giây phép kinh doanh sản phâm, dịch vụ mật mã dân sự, Giây phép xuât khâu,
+nhập khẩu sản phẩm mật mã dân sự với thực tê hoạt động tại doanh nghiệp;
+
+b) Kiểm tra việc chấp hành các quy định tại Nghị định này và các quy định
+tại văn bản quy phạm pháp luật khác có liên quan;
+
+c) Kiểm tra sản phẩm kinh doanh, dịch vụ liên quan đến hoạt động của doanh
+nghiệp theo quy định của pháp luật.
+
+3. Thẩm quyền kiểm tra
+
+Trưởng ban Ban Cơ yếu Chính phủ, cơ quan quản lý mật mã dân sự thuộc
+Ban Cơ yếu Chính phủ có thầm quyên kiêm tra theo quy định tại khoản ] Điêu này.
+
+4. Việc kiểm tra phải lập biên bản, trong đó ghi rõ kết quả và tồn tại hoặc
+vi phạm (nếu có). Các hành vi vi phạm được phát hiện trong quá trình kiêm tra
+phải được xử lý theo quy định của pháp luật.
+
+- ChươnV -
+ĐIÊU KHOAN THỊ HÀNH
+
+Điều 17. Hiệu lực thi hành
+
+Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 9 năm 2026.
+
+Điều 18. Điều khoản chuyển tiếp
+
+1. Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự, Giấy phép xuất
+khẩu, nhập khâu sản phẩm mật mã dân sự đã được câp trước ngày 01 tháng 7 năm
+2026 tiếp tục có giá trị sử dụng đên hết thời hạn được ghi trên Giây phép.
+
+2. Hồ sơ đề nghị cấp mới, sửa đổi, bổ sung Giấy phép đã được Ban Cơ
+yếu Chính phủ tiếp nhận trước ngày 01 tháng 7 năm 2026, nhưng chưa được
+giải quyết và từ ngày 01 tháng 7 năm 2026 đên trước ngày Nghị định này có
+hiệu lực thi hành, thực hiện quy trình, thủ tục, điêu kiện theo quy định tại Nghị
+định này.
+
+=== Trang 11 ===
+h lãi
+. Điều 19. Trách nhiệm thi hành
+Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân
+tỉnh, thành phố và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành
+Nghị định này.
+Nơi nhận: TM. CHÍNH PHỦ
+- Ban Bí thư Trung ương Đảng; : ˆ
+- Thủ tướng, các Phó Thủ tướng Chính phủ; KT. THƯ TƯƠNG
+- Các bộ, cơ quan ngang bộ; . „===PHO THU TƯỜNG
+- HĐND, UBND các tỉnh, thành phố; Z6 HỒA VN
+- Văn phòng Trung ương và các Ban của Đảng; ỨC Z7 `Nv \\ )
+- Văn phòng Tổng Bí thư; ©/ Nà l6) Tư, l¬
+HH Lót Sun "ã \S: \bÈ4\ 42 U
+- Văn phòng Chủ tịch nước; „ EIN:4 N¿¿a65ã
+- Hội đồng Dân tộc và các Ủy ban của Quôc hội; | Su „ S2 j
+- Văn phòng Quốc hội; \ 2 Nà G / 7
+- Tòa án nhân dân (Ôi cao; \?> ` ñxế Văn Gi
+- Viện kiểm sát nhân dân tối cao; N71 x 1 van triang
+- Kiêm toán nhà nước; ¬ "=G
+- Ủy ban Trung ương Mặt trận Tô quôc Việt Nam;
+- Cơ quan trung ương của các tô chức chính trị - xã hội;
+- Ban Cơ yêu Chính phủ; :
+- VPCP: BTCN, các PCN, Trợ lý TTg,
+các Vụ, Cục, Công báo;
+- Lưu: VT, NC (2b). 45
+
+=== Trang 12 ===
+HÔN
+- . *⁄⁄⁄⁄Z 1m?
+© /@ XN N
+(S/0 3 VỀ\z
+. 2Ñ M450 | : . Phụ lục I ¬=
+ĐANH MỤC SẢN PHẢM, DỊCH VỤ MẬT MÃ DÂN SỰ
+đò — / (Kèm theo Nghị định số 341/2026/NĐ-CP
+: ngày 01 tháng 9 năm 2026 của Chính phủ)
+I. DANH MỤC SẢN PHẢM MẬT MÃ DÂN SỰ :
+Sản phẩm sinh khóa mật mã, quản lý hoặc lưu trữ khóa mật mã.
+Sản phẩm bảo mật dữ liệu lưu giữ.
+Sản phẩm bảo mật dữ liệu trao đổi trên mạng. :
+Sản phẩm bảo mật luồng IP.
+Sản phẩm bảo mật thoại tương tự và thoại SỐ.
+mã Sản phẩm bảo mật thông tin vô tuyến. l
+Sản phâm bảo mật fax, điện báo.
+Giải thích:
+1. Sản phẩm mật mã dân sự được mô tả là các hệ thống, thiết bị, các mô-đun
+và mạch tích hợp, các phân mêm được thiệt kê chuyên dụng đê bảo vệ thông tin
+băng kỹ thuật mật mã sử dụng “thuật toán mật mã đôi xứng” hoặc “thuật toán
+mật mã không đôi xứng”.
+2. Danh mục sản phẩm mật mã dân sự kinh doanh có điều kiện không bao
+gồm các sản phâm sau đây:
+
+1 | Hệ điều hành, trình duyệt Internet, phần mềm đã được tích hợp các thành
+phân mật mã có săn (chức năng bảo vệ thông tin băng kỹ thuật mật mã
+không phải là chức năng chính), được sử dụng rộng rãi và được xây dựng
+đề người dùng tự cài đặt mà không cân sự hồ trợ từ nhà cung câp.
+
+2_ | Sản phẩm công nghệ thông tin được sử dụng rộng rãi, trong đó chức
+năng bảo vệ thông tin băng kỹ thuật mật mã không phải là chức năng
+chính và được cài đặt săn, không cân sự hô trợ từ nhà cung cập, gồm:
+Máy tính bảng, DVD player, máy ảnh kỹ thuật sô, camera, sản phâm
+điện tử dân dụng tương tự khác.
+
+Điện thoại di động không có khả năng mã hóa đầu cuối.
+Thẻ thông minh (smart card) và đầu đọc/ghi chỉ sử dụng để truy cập
+chung và được chê tạo đặc biệt, chỉ có khả năng bảo vệ các thông tin
+
+=== Trang 13 ===
+2 / ⁄4 ` ~ :
+4 đ \
+Tên sản phẩm _ ")
+_ lamm —————— T7 |
+5 |Sản phẩm bảo vệ bản quyền và sở hữu được thiết kế để thức hiện một
+trong các tính năng sau:
+a) Chống sao chép bản quyền phần mềm;
+b) Chống tiếp cận đến phương tiện được bảo vệ ở dạng cho phép đọc;
+c) Chống tiếp cận đến thông tin được lưu giữ ở dạng mã hóa trên phương
+tiện truyền thông khi phương tiện truyền thông được bán công khai;
+d) Chống tiếp cận đến thông tin được lưu giữ để bảo vệ bản quyền một
+lân đôi với dữ liệu âm thanh/video.
+Sản phẩm có chức năng chỉ dùng đề xác thực định danh, không có chức năng
+mã hóa.
+7 |Sản phẩm sử dụng kỹ thuật mật mã nhằm mục đích truy cập từ xa, quản
+trị thiết bị.
+Ô cứng lưu giữ sử dụng công nghệ mã hóa SED (Self-Encrypting Drive),
+được sử dụng rộng rãi.
+Sản phẩm sử dụng kỹ thuật mật mã nhằm mục đích giám sát, ngăn chặn,
+phát hiện tân công mạng.
+10 | Mạch tích hợp sử dụng công nghệ TPM (Trusted Platform Module) để
+nhận dạng thiệt bị, xác thực thông tin, bảo vệ mật khâu.
+II |Sản phẩm sử dụng kỹ thuật mật mã nhằm mục đích bảo vệ truy cập
+không dây.
+12 |Sản phẩm được thiết kế đặc biệt chỉ để sử dụng phía đầu cuối trong lĩnh
+vực y tê.
+II. DANH MỤC DỊCH VỤ MẬT MÃ DÂN SỰ
+Dịch vụ bảo vệ thông tin sử dụng sản phâm mật mã dân sự.
+Dịch vụ đánh giá sản phẩm mật mã dân sự.
+3 | Dịch vụ tư vấn bảo mật, an toàn thông tin mạng sử dụng sản phẩm mật
+mã dân sự.
+
+=== Trang 14 ===
+G HÒ,
+SN
+(W2 * Nà Š
+H 2ˆ  ... |
+S\w/ĐW H:MỤC SÀN PHẢÁM MẠT MA DAÀN SỰ XUẤT KHẨU,
+CN „>2; NHẬP KHẨU THEO GIẦY PHÉP
+\ 7m5 x9 (Kèm theo Nghị định số 341/2026/NĐ-CP
+ngày 01 tháng 9 năm 2026 của Chính phủ)
+Tên sản Mô tả đặc tính & ' Ghi
+mỊ TH” |öedekal xem | msme | dị |
+Máy xử lý dữ liệu tự động và
+các khối chức năng của
+chúng: đầu đọc từ tính hoặc
+đầu đọc quang học, máy
+truyền dữ liệu lên các phương
+tiện truyền dữ liệu dưới dạng
+mã hóa và máy xử lý những
+dữ liệu này, chưa được chi tiết
+hoặc ghi ở nơi khác gồm:
+- Loại khác của hàng hóa là
+. HD cảng máy xử lý đữ liệu tự động loại
+Sản phẩm về Chữ xách tay, có trọng lượng
+HÃNG SH, hp bài không quá 10 kg, gồm ít nhất
+bà ND bụ khoá một đơn vị xử lý dữ liệu trung
+Iặt „no THẾ tâm, một bàn phím và một
+Sản phẩm hoái giải nh sự 8471.30.90 màn hình, trừ máy tính xách
+sinh khóa mật sÔ/xác thực đữ xẻ tay thuộc mã số 8471.30.20;
+ọ' ._ ,„ | liệu bao gôm các | 8471.41.90 TA 1Ã :
+
+I1 |mã, quản lý AI : ' - Loại khác của hàng hóa chứa
+hoãn lùn #ñ KHÙI ÔN, bảo mật | 8471.49.90 trong cùng một vỏ có ít nhất
+..¬arma | Phần cứng H§M, | 8471.80.90 | a ¡ xử lớ Ậ
+khóa mật mã PKI USBToken set đơn v mi lý tung tâm,
+
+PKI Smartcar d một đơn vị nhập và một đơn
+: .ˆ vị xuât, kêt hợp hoặc không
+nà NÓ An : bu boy kết hợp với nhau, trừ máy tính
+nà> phẩm có chức cá nhân thuộc mã số
+
+Xokosokbi 8471.41.10;
+
+- Loại khác, ở dạng hệ thống,
+trừ máy tính cá nhân thuộc mã
+số 8471.49.10;
+
+- Loại khác của hàng hóa là
+các bộ máy khác của máy xử
+lý dữ liệu tự động, trừ bộ điều
+khiển và bộ thích ứng thuộc
+mã số 8471.80.10 và card âm
+thanh hoặc card hình ảnh
+thuộc mã số 8471.80.70.
+
+=== Trang 15 ===
+2 : ` :
+Các thiết bị lưu trữ bền vững, :
+thê răn của'hàng hóa là đĩa,
+băng, các thiết bị lưu trữ bền
+vững, thể rắn, “thẻ thông
+minh” và các phương tiện lưu
+trữ thông tin khác để ghi âm
+thanh hoặc các nội dung, hình
+thức thể hiện khác, đã hoặc
+chưa ghi, kể cả bản khuôn
+mẫu và bản gốc để sản xuất
+8523.51.11 | ghỉ băng đĩa, nhưng không
+8523.51.21 bao gồm các sản phẩm của vật
+8523.51.09 liệu ảnh hoặc điện ảnh gôm:
+- Loại dùng cho máy vi tính
+của loại chưa ghi;
+- Loại dùng cho máy vi tính
+Sản phẩm có chức của loại để tái tạo các hiện
+năng mã hoá/giải tượng trừ âm thanh hoặc
+mã dữ liệu lưu giữ hình ảnh;
+dưới dạng thẻ - Loại khác với hàng hóa thuộc
+Sản phẩm bảo | thông minh, USB, nhóm 8523.51.11, 8523.51.19,
+2 |mật dữ liệu | bộ nhớ của mạch 8523.51.21, 8523.51.30,
+lưu giữ điện tử tích hợp 8523.51.91, 8523.51.92.
+giữ chuyên dụng | 8Š23.52.00 | - "Thẻ thông minh”. ma
+toán đám mây hợp.
+Máy xử lý dữ liệu tự động và
+các khối chức năng của
+chúng; đầu đọc từ tính hoặc
+đầu đọc quang học, máy
+truyền dữ liệu lên các phương
+tiện truyền dữ liệu dưới dạng
+mã hóa và máy xử lý những
+dữ liệu này, chưa được chi tiết
+8471.80.90 hoặc ghi ở nơi khác gồm:
+- Loại khác của hàng hóa là
+các bộ máy khác của máy xử
+lý dữ liệu tự động, trừ bộ điều
+khiển và bộ thích ứng thuộc
+mã số 8471.80.10 và card âm
+thanh hoặc card hình ảnh
+thuộc mã số 8471.80.70.
+
+=== Trang 16 ===
+: 3
+Máy xử lý đữ liệu tự động và |_ Sản
+các khối chức năng của chúng: phẩm
+máy truyền đữ liệu lên các | có tính
+phương tiện truyền dữ liệu | năng
+dưới dạng mã hóa và máy xử lý | mật mã
+những dữ liệu này, chưa được | dân sự
+chi tiết hay ghỉ ở nơi khác gồm: | và tính
+- Loại khác của hàng hóa là | năng
+máy xử lý dữ liệu tự động loại | an ninh
+xách tay, có trọng lượng | mạng
+không quá 10 kg, gồm ít nhất | do Bộ
+8471.30.90 một đơn vị xử lý dữ liệu trung Công
+tâm, một bàn phím và một | an cấp
+Sản phẩm có chức 8471129 | màn hình, trừ máy tính xách |_ phép.
+năng mã hoá/giải 8471.49.20 | tay thuộc mã số 8471.30.20; | Trước
+mã, ký số/xác - Loại khác của hàng hóa chứa | Khi câp
+thực dữ liệu trong cùng một vỏ có ít nhất phép,
+truyền, nhận trên một đơn vị xử lý trung tâm, Bộ
+môi trường mạng một đơn vị nhập và một đơn Công
+dưới dạng thiết bị, vị xuất, kết hợp hoặc không | 3ñ lầy
+Sản phẩm bảo | phần mềm bảo kết hợp với nhau, trừ máy tính | Ý kiên
+mật dữ liệu |mật mà không cá nhân thuộc mã số Ban Cơ
+trao đổi trên | được phân loại 8471.41.10; yêu
+mạng vào nhóm sản - Loại khác, ở dạng hệ thống, | Chính
+phâm bảo mật trừ máy tính cá nhân thuộc mã phủ về
+luồng IP (trừ sản số 8471.49.10. HH
+phẩm có tính năng Thiết bị đùng cho hệ thống |2. 2z
+mật mã dân sự và hữu tuyến sóng mang hoặc hệ ni =-
+h 5 : HC ề 8 hoá€ B€ | đân sự
+tính năng an ninh thông hữu tuyên kỹ thuật sô :
+mạng). của hàng hóa là máy thu, đổi
+và truyền hoặc tái tạo âm
+thanh, hình ảnh hoặc dạng dữ
+liệu khác, kể cả thiết bị
+8517.62.42 chuyên mu và thiết bị định
+tuyên gôm:
+8517.62.43. Í _ Bộ tập trung hoặc bộ dồn kênh;
+851746242 |. Bộ điều khiển và bộ thích
+ứng (adaptor), kế cả cổng nối,
+cầu nói, bộ định tuyến và các
+thiết bị tương tự khác được
+thiết kế chỉ để kết nối với máy
+xử lý dữ liệu tự động thuộc
+nhóm 84.71;
+- Loại khác.
+
+=== Trang 17 ===
+4 LÃ
+Thiết bị truyền dẫn khác kết :
+hợp với thiết bị thu của hàng
+hóa là máy thu, đổi và truyền
+hoặc tái tạo âm thanh, hình
+ảnh hoặc dạng dữ liệu khác,
+8517.62.51 | kể cả thiết bị chuyển mạch và
+8517.62.53 thiết bị định tuyến gồm:
+8517.62.59 | - Thiết bị mạng nội bộ không
+dây;
+- Thiết bị phát khác dùng cho
+điện báo hoặc điện thoại truyền
+dẫn dưới dạng sóng vô tuyến;
+- Loại khác.
+Thiết bị truyền dẫn khác của
+hàng hóa là máy thu, đổi và
+truyền hoặc tái tạo âm thanh,
+hình ảnh hoặc dạng dữ liệu
+khác, kể cả thiết bị chuyên mạch
+và thiết bị định tuyến gồm:
+- Dùng cho điện báo hoặc điện
+thoại truyền dẫn dưới dạng
+sóng vô tuyến;
+8517.62.61 | Loại khác với loại dùng cho
+8517.62.69 điện báo hoặc điện. thoại
+8517.62.91 truyền dân dưới dạng sóng vô
+tuyên;
+8517.62.22 | 1 oại khác là thiết bị thu xách
+8517.62.99 tay để gọi, báo hiệu hoặc nhắn
+tin và thiết bị cảnh báo bằng
+tin nhắn, kế cả máy nhắn tin;
+- Loại khác dùng cho điện báo
+hoặc điện thoại truyền dẫn
+dưới dạng sóng vô tuyến;
+- Loại khác với hàng hóa
+thuộc nhóm 8Š§17.62.61,
+8517.62.69, 8517.62.91,
+8517.62.92.
+Sản phẩm có chức Máy xử lý dữ liệu tự động và|_ Sản
+- năng mã hoá/giải 8471.30.90 các khối chức năng của chúng; phẩm
+Ạ Sản phâm bảo | mã, ký sô/xác | s11 41,o0 máy truyền dữ liệu lên các có tính
+mật luôngIP |thục dữ liệu phương tiện truyền dữ liệu | năng
+truyền, nhận trên là nhớ dưới dạng mã hóa và máy xử | mật mã
+môi trường mạng lý những dữ liệu này, chưa | dân sự
+
+=== Trang 18 ===
+k 5
+: dưới dạng thiết bị, được chi tiết hay ghi ở nơi | và tính
+phần mềm bảo khác gồm: năng
+mật sử dụng các - Loại khác của hàng hóa là | an ninh
+công nghệ mạng máy xử lý dữ liệu tự động loại | mạng
+riêng ảo có bảo xách tay, có trọng lượng | do Bộ
+mật bao gôm không quá 10 kg, gồm ít nhất | Công
+IPsec VPN, TLS một đơn vị xử lý dữ liệu trung | 4n câp
+VPN, MACsec và tâm, một bàn phím và một | Phép.
+các sản phâm có màn hình, trừ máy tính xách Trước
+chức năng tương tay thuộc mã số 8471.30.20; _ | khỉ cấp
+tự (trừ sản phâm - Loại khác của hàng hóa chứa phép h
+có tính năng mật trong cùng một vỏ có ít nhất Bộ
+mã dân sự và tính một đơn vị xử lý trung tâm, băn 2
+năng an ninh một đơn vị nhập và một đơn - ly
+mạng). vị xuất, kết hợp hoặc không Lễ hóc,
+h : Xe Ban Cơ
+kêt hợp với nhau, trừ máy tính yếu
+cá nhân thuộc mã sô Chính
+8471.41.10; phủ về
+- Loại khác, ở dạng hệ thông, | tịnh
+trừ máy tính cá nhân thuộc mã năng
+sô 8471.49.10. mật mã
+dân sự
+Thiết bị dùng cho hệ thống
+hữu tuyến sóng mang hoặc hệ
+thống hữu tuyến kỹ thuật số
+của hàng hóa là máy thu, đổi
+và truyền hoặc tái tạo âm
+8517.62.42 thanh, hình ảnh hoặc dạng dữ
+liệu khác, kể cả thiết bị
+chuyển mạch và thiết bị định
+tuyến gồm:
+- Bộ tập trung hoặc bộ dồn kênh.
+Thiết bị dùng cho hệ thống
+hữu tuyến sóng mang hoặc hệ
+thống hữu tuyến kỹ thuật số
+của hàng hóa là máy thu, đổi
+và truyện hoặc tái tạo âm
+lào obia thanh, hình ảnh hoặc dạng dữ
+8517.6242 | liêu khác, kế cả thiết bị chuyển
+mạch và thiết bị định tuyến
+gồm:
+- Bộ điều khiển và bộ thích
+ứng (adaptor), kể cả cổng nối,
+
+=== Trang 19 ===
+6 š
+cầu nối, bộ định tuyến và các \
+thiết bị tương tự khác được
+thiết kế chỉ để kết nối với máy
+xử lý dữ liệu tự động thuộc
+nhóm 84.71;
+
+- Loại khác.
+Thiết bị truyền dẫn khác kết
+hợp với thiết bị thu của hàng
+hóa máy thu, đổi và truyền
+hoặc tái tạo âm thanh, hình
+ảnh hoặc dạng dữ liệu khác,
+8517.62.51 | kể cả thiết bị chuyển mạch và
+8517.62.53 | thiết bị định tuyến gồm:
+8517625 |- Thiết bị mạng nội bộ
+không dây;
+- Thiết bị phát khác dùng cho
+điện báo hoặc điện thoại truyền
+dẫn dưới dạng sóng vô tuyến;
+- Loại khác.
+Thiết bị truyền dẫn khác của
+hàng hóa máy thu, đổi và truyền
+hoặc tái tạo âm thanh, hình ảnh
+hoặc dạng dữ liệu khác, kể cả
+thiết bị chuyển mạch và thiết bị
+định tuyến gồm:
+- Dùng cho điện báo hoặc điện
+thoại truyền dẫn dưới dạng
+sóng vô tuyến;
+8517.62.61 | - Loại khác với loại dùng cho
+8517.62.69 | điện báo hoặc điện thoại truyền
+8517.62.91 | dẫn dưới dạng sóng vô tuyến;
+8517.62.92 | - Loại khác là thiết bị thu xách
+8517.62.99 | tay để BỌI, báo hiệu hoặc nhắn
+tin và thiệt bị cảnh báo băng
+tin nhắn, kể cả máy nhắn tin;
+- Loại khác dùng cho điện báo
+hoặc điện thoại truyền dẫn
+dưới dạng sóng vô tuyến;
+- Loại khác với hàng hóa
+thuộc nhóm 8517.62.61,
+8517.62.69, 8517.62.91,
+8517.62.92.
+
+=== Trang 20 ===
+: 7
+: Sản phẩm có chức Bộ điện thoại, kể cả điện thoại
+năng bảo mật tín thông minh và điện thoại khác
+hiệu âm thanh, cho mạng di động tế bào hoặc
+hình ảnh, video mạng không dây khác, trừ loại
+, truyền, nhận trên thiết bị truyền hoặc thu của
+Sản phẩm bảo | môi trường mạng | 8Š17.11.00 | nhạm 84.43, 85.25, §5.27
+s | mật thoại | dưới dạng thiết bị, | 8517.13.00 | hoặc 85.28 gồm:
+tương tự và | phân mêm bảo | 8517.14.00 |. Bộ điện thoại hữu tuyến với
+thoại số mật sử đụng các | 8517.18.00 điện thoại cầm tay không đây;
+SẠC (R2 naei - Điện thoại thông minh;
+SRTP. WebRTC, _ : d HAT SuẾ
+SIPS và các giao - Điện thoại cho mạng đi động tổ
+thức bảo mật bào hoặc mạng không dây khác;
+tương tự khác. - Loại khác.
+Thiết bị phát dùng cho phát
+thanh sóng vô tuyến hoặc
+truyền hình, có hoặc không gắn
+8525.50.00 | với thiết bị thu hoặc ghi hoặc
+8525.60.00. | tái tạo âm thanh gồm:
+- Thiết bị phát;
+, - Thiết bị phát có gắn với thiết
+Sản phâm có chức bi thu.
+năng bảo mật dữ —..—=-= : :
+
+, .. [liệu thông tin vô Các . bị dẫn đường bằng
+Sản phẩm bảo tuyến sử dụng các sóng vô tuyển và các thiệt bị
+mật thông tin (huẬt triển miệt điều khiến từ xa băng vô
+vô tuyên mã, kỹ thuật một tuyên BÔm: _
+
+mã - Thiết bị dân đường băng
+8526.91.10 | sóng vô tuyên, loại dùng trên
+8526.91.90 | máy bay dân dụng hoặc chỉ
+8526.92.00 | dùng cho tàu thuyền đi biển;
+- Loại khác của hàng hóa là
+thiết bị dẫn đường bằng sóng
+vô tuyến;
+- Thiết bị điều khiển từ xa
+bằng sóng vô tuyến.
+Sản phẩm có chức Máy kết hợp hai hoặc nhiều
+: năng bảo mật dữ | 8443.31.31 chức năng in, copy hoặc fax,
+Sản phẩm bảo | liệu fax, dữ liệu | gạz3 +¡ 4g | ©Ó khả năng kết nội với máy
+7 | mật fax, điện | điện báo tại chỗ "3; .a;_ | Xử lý dữ liệu tự động hoặc kết
+báo hoặc trên đường ST s1 | nội mạng gồm:
+truyền sử dụng 84/2.31.99 |„ Loại màu của hàng hóa là
+các thuật toán mật máy In-copy-fax kết hợp;
+
+=== Trang 21 ===
+8
+mã, kỹ thuật mật - Loại khác của hàng hóa là ¡
+mã máy in-copy-fax kết hợp;
+
+- Loại khác là máy in-copy-
+
+scan-fax kết hợp;
+
+- Loại khác với hàng hóa
+
+thuộc nhóm 8443.31.31,
+
+8443.31.39, 8443.31.91.
+
+Máy fax loại khác có khả năng
+8443.32.40. | kết nối với máy xử lý dữ liệu tự
+
+động hoặc kết nối mạng.
+
+=== Trang 22 ===
+SG HÓA
+/ px TA v2
+2 Ế — Ì< ¬. `.
+© s@ ĐẤU lÙ SƠ, THỦ TỤC CÁP GIẦY PHÉP KINH DOANH
+C~ ẤN Đf HẠM, DỊCH VỤ MẬT MÃ DÂN SỰ, GIAY PHÉP
+“$UÁ}⁄ HẦU, NHẬP KHẨU SẢN PHÁM MẬT MÃ DẦN SỰ
+(Kèm theo Nghị định sô 341/2026/NĐ-CP
+ngày 01 tháng 9 năm 2026 của Chính phủ)
+Đơn đê nghị câp Giây phép kinh doanh sản phẩm, dịch vụ mật mã
+dân sự
+X.# Đơn đề nghị sửa đổi/bổ sung Giấy phép kinh doanh sản phẩm,
+Mẫu sô 02 |... TS AI
+dịch vụ mật mã dân sự
+Phương án kỹ thuật
+Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự
+Đơn đê nghị câp Giây phép xuât khâu/nhập khẩu sản phẩm mật mã
+dân sự
+Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự
+Báo cáo tình hình kinh doanh sản phẩm, dịch vụ mật mã dân sự,
+Mẫu số 07 | xuất khẩu, nhập khâu sản phẩm mật mã dân sự và tông hợp thông
+tin khách hàng
+Phiếu khai báo việc sử dụng sản phẩm mật mã dân sự không do
+Mẫu số 08 | doanh nghiệp được cấp phép kinh doanh sản phẩm, dịch vụ mật
+mã dân sự cung cấp
+
+=== Trang 23 ===
+. 2
+. - _ - ` _ - - Mẫu số 01
+TEN DOANH NGHIỆP. CỌNG HOA XÃ HỘI CHÚ NGHĨA VIỆT NAM
+———— Độc lập - Tự do - Hạnh phúc
+Số:...... ....„, HĐÀJ ... tháng ... năm...
+ĐƠN ĐÈ NGHỊ
+Cấp Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự
+Kính gửi: Ban Cơ yếu Chính phủ.
+Tên doanh nghiệp đề nghị cấp phép (wiếr bằng tiếng Việt):.....................
+Tên doanh nghiệp viết bằng tiếng nước ngoài (nếu có):..................--.-:
+Tên doanh nghiệp viết tắt (uẾw đÓJ):.................... -c c1 1E E216
+Địa chỉ trụ sở chính:...........................‹ c0 21212021 n 1n nh tr sxy
+Điện tHÔA ca các su s6 bá Hư Gà 000141404 T N4 GA dà S48 Sà s55 1b la sssessesesdevvea
+Email:........................................... M€SIẨ?............... 2c cà,
+Giấy chứng nhận đăng ký doanh nghiệp/Giấy chứng nhận đăng ký đầu
+tư/Giây tờ khác có giá trị tương đương:........................‹c c2 cà,
+J7 ---Ã................«
+Họ và tên người đại diện theo pháp luật của doanh nghiệp:....................
+Số CCCD/Số định danh cá nhân/Hộ chiếu:........................ +22: 22 22 2£ 2£2
+“in 088 "số. ...ẽ......L
+Đề nghị Ban Cơ yếu Chính phủ cấp Giấy phép kinh doanh sản phẩm, dịch
+vụ mật mã dân sự như sau:
+1. Danh mục các sản phẩm mật mã dân sự đề nghị cấp phép kinh doanh
+Tên nhóm Tiêu chuẩn, đặc tính | Phạm vi, đối tượng, lĩnh
+TT z Ầ Z & £
+sản phầm kỹ thuật vực cung cầp
+1" TT |1. 1
+Ea ma na a an Ea
+
+=== Trang 24 ===
+3
+2. Danh mục các dịch vụ mật mã dân sự đề nghị cấp phép kinh doanh -
+Phạm vi, đối tượng, lĩnh vực cung cấp
+Ì.- 1 ...........
+3 |] |
+Tô1/chúng tôi xin chịu trách nhiệm trước pháp luật về sự chính xác của các
+thông tin đã cung câp và cam kết thực hiện đúng các quy định về kinh doanh sản
+phâm, dịch vụ mật mã dân sự tại Luật An ninh mạng, Nghị định SỐ......... ngày
+..... tháng ..... năm 2026 của Chính phủ quy định chỉ tiệt một sô điêu và biện pháp
+thi hành Luật An ninh mạng về hoạt động mật mã dân sự.
+ĐẠI ĐIỆN THEO PHÁP LUẬT CỦA
+DOANH NGHIỆP „
+(Ký, ghi rõ họ tên, đóng dáu)
+
+=== Trang 25 ===
+. 4
+. Mẫu số 02
+TÊN DOANH NGHIỆP. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+— — Độc lập - Tự do - Hạnh phúc
+Số:....... ...., HOÀV ... tháng ... HĂM...
+¬ : ĐƠN ĐÈ NGHỊ
+Sửa đôi/bô sung Giây phép kinh doanh sản phâm, dịch vụ mật mã dân sự
+Kính gửi: Ban Cơ yếu Chính phủ.
+
+Tên doanh nghiệp đề nghị cấp phép (viết bằng tiếng Việt):......................
+
+Tên doanh nghiệp viết tắt (nếu có):..................- ¿+ c2 222222211135 215.
+
+Địa Chỉ tTỤ SỞ GHH?ssxs o6 gà 056 62965 tá 06 töá tá 0Á 0066/14 4/6003060 16A SN Ki90W/40486606% E086
+
+0)Ts8i100115157878.... 3...
+
+BINÌ 5s not 6i 15060068 01688 0646568683865 St NNGDS1LĐ .a cec6xs-se LÊ s4 xss4esnsbeseae
+
+Giấy chứng nhận đăng ký doanh nghiệp/Giấy chứng nhận đăng ký đầu
+tư/Giây tờ khác có giá trị tương đương:.............................«-ccccscccveereeeeeeees
+
+KHE ouan mg nga b«dea sa. BEITƯỜN v22 xeeevessiesssnil Lien leeirsesrToee
+
+Giấy phép kinh doanh sản _phẩm, dịch vụ mật mã dân sự số:
+ksxsxkssassssxssess seo đÓ Bạn Gợ yêu Chính phủ gầp BBầY! si L0ccccecososlasee
+
+Họ và tên người đại diện theo pháp luật của doanh nghiệp:....................
+
+Số CCCD/Số định danh cá nhân/Hộ chiếu:.....................----- ...--..- Cấp
+;1 PP ẽốốố ẻốố................
+
+Lý do đề nghị:...................-c 0122222122211 11112211 11115221111 11 1H x ke
+
+(ghi rõ lý do đề nghị sửa đồi/bồ sung Giấy phép)
+
+Đề nghị Ban Cơ yếu Chính phủ ....................-¿¿c c5 5c 222k sss se
+
+(ghỉ rõ yêu cầu sửa đồi/bồ sung Giáy phép)
+
+Tôi/chúng tôi xin chịu trách nhiệm trước pháp luật về sự chính xác của các
+thông tin đã cung câp và cam kêt thực hiện đúng các quy định về kinh doanh sản
+phâm, dịch vụ mật mã dân sự tại Luật An ninh mạng, Nghị định SỐ......... ngày
+..... tháng ..... năm 2026 của Chính phủ quy định chi tiêt một sô điêu và biện pháp
+thi hành Luật An ninh mạng về hoạt động mật mã dân sự.
+
+ĐẠI DIỆN THEO PHÁP LUẬT
+CUA ĐOANH NGHIỆP
+(Ký, ghỉ rõ họ tên, đóng dâu)
+
+=== Trang 26 ===
+: 5
+5 Mẫu số 03
+TÊN DOANH NGHIỆP
+PHƯƠNG ÁN KỸ THUẬT
+(Kèm theo Đơn đê nghị sô ....... ngày...... tháng ..... năm...... )
+I. SẢN PHÁM XIN CÁP PHÉP
+1. Giới thiệu chung
+Giới thiệu chung về sản phẩm cần xin cấp phép, bao gồm thông tin chung
+về sản phâm; các chức năng, đặc tính kỹ thuật của sản phâm.
+2. Đặc tính kỹ thuật mật mã
+- Nêu rõ các thuật toán mật mã, tham số mật mã được sử dụng trong sản
+phâm (tham chiêu kêt quả đánh giá, chứng nhận của cơ quan, tô chức có thâm
+quyên đôi với các đặc tính kỹ thuật mật mã của sản phâm).
+3. Mô hình triển khai
+Mô tả mô hình triển khai sản phẩm và nguyên lý chung của việc sử dụng
+sản phâm nhắm bảo mật, xác thực thông tin trong hệ thông.
+4. Cầu hình tham số mật mã
+—_ Môtả việc thiết lập, cấu hình các tham số mật mã được sử dụng trong sản
+phâm và tài liệu tham chiêu (nêu có).
+II. PHƯƠNG ÁN BẢO HÀNH, BẢO TRÌ SẢN PHÁM MẬT MÃ DÂN SỰ
+1. Tổng quan.
+2. Phạm vi bảo hành, bảo trì.
+3. Quy trình bảo hành.
+4. Địa chỉ bảo hành./.
+
+=== Trang 27 ===
+: 6
+
+: - : - Mẫu số 04
+BAN CƠ YÊU CHÍNH PHỦ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+— _ Độc lập - Tự do - Hạnh phúc
+
+Số:........GPKD-MMDS ......, ngày ... thẳng ... năm...
+
+. GIÁY PHÉPKINH DOANH -
+SẢN PHẢM, DỊCH VỤ MẬT MÃ DÂN SỰ
+TRƯỞNG BAN BAN CƠ YÉU CHÍNH PHỦ
+
+Căn cứ Luật An ninh mạng số 116/2025/QH15;
+
+Căn cứ Nghị định SỐ.......... ngày .... tháng..... năm 2026 của Chính phủ
+quy định chi tiệt một sô điêu và biện pháp thi hành Luật An ninh mạng về hoạt
+động mật mã dân sự;
+
+Xét hồ sơ đề nghị cáp/sửa đổi/bồ sung Giấy phép kinh doanh sản phẩm, dịch
+vụ mật mã dân sự của...................................-......
+
+Theo đề nghị của Cục Quản lý mật mã dân sự và Kiểm định sản phẩm mật mã.
+
+QUYÉT ĐỊNH:
+
+D0"...
+
+Địa chỉ trụ sở chínH::ö:cs‹: các 01646686 tá GÀ 0n g1 G9815 0A | S55 068 2455k s[ksese
+
+Điện thoại:.......................................EÂ T200 22H nh nh ky
+
+: Giấy chứng nhận đăng ký doanh nghiệp/Giấy chứng nhận đăng ký đầu tư
+SỐ:............ (O ........................ GẦD ngày........ tháng ....... Hăm.........:
+
+Được kinh doanh sản phẩm, dịch vụ mật mã dân sự theo Danh mục kèm
+theo Giây phép này.
+
+Điều 2. BợchieeoygogpnổTeuoseesmed phải thực hiện đúng các quy định của Luật An ninh
+mạng và Nghị định sô......... ngày ..... tháng ..... năm 2026 của Chính phủ quy
+định chi tiêt một sô điêu và biện pháp thi hành Luật An ninh mạng về hoạt động
+mật mã dân sự.
+
+Điều 3. Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự này có thời
+hạn từ ngày ..... tháng ...... năm ..... đên hệt ngày ..... tháng ..... năm......; thay
+thê cho Giây phép kinh doanh sản phâm, dịch vụ mật mã dân sự sô ..........GPKD-
+.... Igày ..... tháng .... năm...... cỦa ........................./.
+
+Nơi nhận: TRƯỞNG BAN
+KU ThS” (Ký tên và đóng dâu)
+
+=== Trang 28 ===
+F 7
+. DANH MỤC CÁC SẢN PHÁM, DỊCH VỤ MẬT MÃ DÂN SỰ
+ĐƯỢC PHÉP KINH DOANH
+(Kèm theo Giáy phép kinh doanh sản phâm, dịch vụ mật mã dân sự
+số ........ŒPKD-MMDS ngày.... tháng ... năm ...
+của Trưởng ban Ban Cơ yêu Chính phủ)
+1. Danh mục các sản phẩm mật mã dân sự được phép kinh doanh
+.^ F x z . . ~
+TT lTên nhóm sản phẫ Tiêu chuân, đặc tính | Phạm vi, đôi tượng, lĩnh
+kỹ thuật vực cunø câầp
+óc Tỉ ca ST | l2]. -Í
+2. Danh mục các dịch vụ mật mã dân sự được phép kinh doanh
+Phạm vi, đối tượng, lĩnh vực cung cấp
+BS SS  S ————=—=—-—-—-.—
+..1. 1... ằ.ẽxằằằằaằaaằ{ằeẽốmnaẽnäa
+'Tên doanh nghiệp được cấp phép. -
+? Sử dụng trong trường hợp cấp sửa đổi/bỗ sung Giấy phép.
+
+=== Trang 29 ===
+: §
+Ẹ ¬ - _ Mẫu số 05
+TÊN DOANH NGHIỆP. CỌNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+—= Độc lập - Tự do - Hạnh phúc
+Số:...... ....,„ HØÀJ ... tháng ... HĂM...
+__ ĐƠNĐÈNGH -
+Cấp Giấy phép xuất khẩu/nhập khẩu sản phẩm mật mã dân sự
+Kính gửi: Ban Cơ yếu Chính phủ.
+
+Tên doanh nghiệp đề nghị cấp phép (viết bằng tiếng Việt):........................
+
+Tên doanh nghiệp viết bằng tiếng nước ngoài (Ếu €ó):....................--cc:
+
+Tên doanh nghiệp viết tắt (/IẾw Œó):............ 1222115113
+
+Địa chỉ trụ sở chính:....................... --- co cung [ky vn vn ky ke ly say
+
+Điện tHOÁÍ:szccsgớ sinh gối se ae ptdong DN ta 414A G8465 t6 Hầ Hóa |n:50863064 gà414| sua
+
+Email:................................... W€DSIE?......... Hình nà sưu
+
+Giấy chứng nhận đăng ký doanh nghiệp/Giấy chứng nhận đăng ký đầu
+tư/Giây tờ khác có giá trị tương ƯƠDE:.:‹.¡‹c‹cc 04160666666 06 12066 dc dá 6 tá v45 64C ás
+
+O:......................------------CẤP TBẦYT....... 2Q ST n Hs nn Tnhh rêu
+
+Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự số:.....................
+0666 snnsslesssasgstsesessaseastasseooe GA: TM 1xx cá 44 04000 0006
+
+Giấy chứng nhận hợp quy sản phẩm số ........................... 13222552
+
+""ÔÔÔ"ộ"ỞỞỌốÔỌÔÔớốớnNổGỐốÔỐ. ngày.........................(yẾM có).
+
+Đề nghị Ban Cơ yếu Chính phủ cấp Giấy phép xuất khâu/nhập khẩu sản phẩm
+mật mã dân sự theo Danh mục kèm theo đơn này.
+
+Tôi/chúng tôi xin chịu trách nhiệm trước pháp luật về sự chính xác của các
+thông tin đã cung câp và cam kết thực hiện đúng các quy định về kinh doanh, xuât
+khâu, nhập khâu sản phâm mật mã dân sự tại Luật An ninh mạng, Nghị định
+SÔ......... ngày ..... tháng ..... năm 2026 của Chính phủ quy định chỉ tiệt một sô
+điêu và biện pháp thi hành Luật An ninh mạng về hoạt động mật mã dân sự.
+
+ĐẠI DIỆN THEO PHÁP LUẬT
+CUA DOANH NGHIỆP
+(Ký, ghi rõ họ tên, đóng dâu)
+
+=== Trang 30 ===
+. 9
+- BẢN KÊ KHAI DANH MỤC CÁC SẢN PHÁM MẬT MÃ DÂN SỰ
+ĐÈ NGHỊ CÁP PHÉP XUẤT KHẨU/NHẬP KHẨU
+(Kèm theo Đơn đê nghị cấp Giầy phép xuất khẩu/nhập khẩu sản phẩm
+mật mã dân sự số. ............ của ............... ')
+Tiêu
+_ z v chuẩn,| Đặc 8 Ẩ
+Tên ^_ |Model/[ .„. | Nước| Năm £ ;› |IMục đích xuât
+: Tên Mãi. : S | quy | tính Ậ ^
+TTỊ sản |, „ Part sản | sản Š BỊ khâu/nhập
+z_ | hãng HS £ z„| lượng| chuân| kỹ Jmn
+phâm numbe xuât | xuât _ khâu
+kỹ | thuật
+thuật
+l1j go | | JÐ j J | “| DỊ | d1
+Ea --
+! Tên doanh nghiệp
+? Quy chuẩn kỹ thuật chỉ áp dụng đối với trường hợp nhập khẩu (nếu có)
+
+=== Trang 31 ===
+: 10
+. : : - ¬ _—_ Mẫusố 06
+BAN CƠ YEU CHÍNH PHỦ _ CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+———— Độc lập - Tự do —- Hạnh phúc
+Số:  /GPXNK-MMDS ...., Ngày ... thẳng ... năm...
+¬ GIÁY PHÉP .
+XUÁT KHẨU, NHẬP KHẨU SẢN PHẨM MẬT MÃ DÂN SỰ
+TRƯỞNG BAN BAN CƠ YÊU CHÍNH PHỦ
+
+Căn cứ Luật An ninh mạng số 116/2025/QH15;
+
+Căn cứ Nghị định số...... ngày .... tháng..... năm 2026 của Chính phủ quy
+định chi tiết một sô điêu và biện pháp thi hành Luật An ninh mạng về hoạt động
+mật mã dân sự;
+
+Xét hồ sơ đề nghị cấp Giấy phép xuất khẩu/nhập khẩu sản phẩm mật mã dân
+Sự CỦa.....................
+
+- Theo đề nghị của Cục trưởng Cục Quản lý mật mã dân sự và Kiểm định sản
+phâm mật mã,
+QUYÉT ĐỊNH:
+
+Điều 1......................... LH kkeeloseessseeeces level
+
+Địa chỉ trụ sở chính:........................‹- --.cc ccnnnn HS SH ng nh na ngeeg
+
+Điện thoại:................................c.c co FT gQn 11t nh nh nh nh nen
+
+__ Giấy chứng nhận đăng ký doanh nghiệp/Giây chứng nhận đăng ký đầu tư
+SỐ:........... cớ. (O ......................,0Ÿp ngày,....... tháng.......năm........;
+
+Được xuất khẩu/nhập khẩu sản phâm mật mã dân sự theo Danh mục kèm
+theo Giây phép này.
+
+Điều 2. =1. phải thực hiện đúng các quy định của Luật An ninh
+mạng và Nghị định sô ............ ngày ..... tháng... năm 2026 của Chính phủ quy
+định chi tiết một số điêu và biện pháp thi hành Luật An ninh mạng về hoạt động
+mật mã dân sự.
+
+Điều 3. Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự này có
+giá trị đến hêt ngày ... tháng .. . năm....../.
+
+Nơi nhận: TRƯỞNG BAN
+Kec: (Ký tên và đóng dâu)
+
+=== Trang 32 ===
+. lãi
+: DANH MỤC CÁC SẢN PHÁM MẬT MÃ DÂN SỰ
+ĐƯỢC XUẤT KHẨU/NHẬP KHẨU
+(Kèm theo Giấy phép xuất khẩu, nhập khẩu sản phẩm mật mã dân sự
+SỐ .........(ŒPXNK-MMDS ngày .... tháng ... năm...
+của Trưởng ban Ban Cơ yêu Chính phủ)
+Tiêu
+Z : _ chuẩn, ,
+Tên | Tên |ModelPari Mã | Nước Năm| sí | quy |Đặc tính| Mục đích
+TTỊ sản |,„ sản | sản š lh „| Xuât khâu/
+4z. Ihãng| number | HS £ z„ | lượng| chuân |kỹ thuật N h
+phầm xuât | xuât kỹ nhập khâu
+thuật
+ESIRBINSH SEN TOEmHSESSEESRSE5SEUSLIRTRHEBBR
+KYREHRETIGGSG.Grl 65 BS EHIIER SEISNR.NSSEEINNNG
+'' E—L————k_—_—_—
+! Tên doanh nghiệp. „ ¬¬
+? Quy chuẩn kỹ thuật chỉ áp dụng đối với trường hợp nhập khẩu (nếu có).
+
+=== Trang 33 ===
+: 12
+: : ” : . ` __ Mẫu số 07
+TÊN DOANH NGHIỆP CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập - Tự do - Hạnh phúc
+Số:........... san có HØÂẦY..... tHING..... HẤM....
+BÁO CÁO
+Tình hình kinh doanh sản phẩm, dịch vụ mật mã dân sự, xuất khẩu,
+nhập khẩu sản phẩm mật mã dân sự và tông hợp thông tin khách hàng
+Kính gửi: Ban Cơ yếu Chính phủ.
+Tên doanh nghiỆp: ..........................-- SH nhỲ nhe.
+Địa chỉ trụ sở chính: ............................ ch nh nh re
+Điện thoại: ............................ FAXI ........... nh nh nh.
+Email: ................................ WeDSIẨ€:............... nh nhe nh nh.
+__ Giấy chứng nhận đăng ký doanh nghiệp/ Giấy chứng nhận đăng ký đầu tư/
+Giây tờ khác có giá trị tương đương............‹.. con 02062166 ác kso
+”ì mm... 5... ốc
+Số Giấy phép kinh doanh SPDVMMDS: .................... cấp ngày: ........
+L. TÌNH HÌNH KINH DOANH SẢN PHẢM, DỊCH VỤ MẬT MÃ DÂN SỰ
+(NAM..... —.....)
+1. Tình hình kinh doanh sản phâm mật mã dân sự
+a
+Tên Mue
+Tr | nhóm Số Tên đích Tên Mục đích, | Ghi
+sản lượng | khách '* | khách phạm vi chú
+Ậ ` phạm vi " P
+phâm hàng sử đụng hàng sử dụng
+IẸP? NGGII BEENG NESSENIIE - :2 11652500 II) NEENGG NHI
+IEnRRmIRSBR Đa nSSER 6n nann na ẽănn
+lBHH | NREE NET ïx::- - 8m swn san Ban ¡ NEAEnN RE
+bai IS. se =7 c5 sẽ — —. .—.—__-
+2. Tình hình kinh doanh dịch vụ mật mã dân sự
+5
+Tên Muc
+rr | nhóm Số Tên đích Tên Mục đích, | Ghi
+sản lượng | khách kẻ ° , | khách phạm vi sử | chú
+hẳm hàng ng. hàng dụng
+E=:eẽ=—_—ẽ_mh
+3S RHNERR RE THÊC
+šỉ 35RNNERDN tPEN WESEI ĐRE l7 BRN BENN RE *IEsBSI
+BPNPNNES: - ”TIRBNEIIESZE NGA NHAN EES 1W
+EONINEEGL:. - SEEHEIN. TT A2 INNEBRINNNH Si TN
+
+=== Trang 34 ===
+13 h
+II. TÌNH HÌNH XUẤT KHẨU, NHẬP KHÁU SẢN PHÁM MẬT MÃ DÂN :
+SỰ (NAM.....—...)
+1. Tình hình xuất khâu sản phâm mật mã dân sự
+Số Giấy phép xuất khâu, nhập khẩu SPMMDS: ...... cấp ngày: ...............
+(Nội dung kê khai theo từng Giáy phép xuất khẩu, nhập khẩu đã được cáp).
+BS S3 R Model £ h F
+TT Tên sản Tên Đmk Mã HS Số lượng Số lượng ñ Mục đích
+phâm hãng BuỦïBSP cập phép | xuât thực tê xuât khâu
+II] TL CT |}L | | |} — —|
+L2}, |} |} |} |} | |}  — |
+La | —ÌL — | ——Ì—— ————————'—_--
+2. Tình hình nhập khẩu sản phâm mật mã dân sự
+l- 8 Model/ £
+TT Tên sản Tên = Mã HS Số lượng Số lượng ñ Mục đích
+phâm hãng wũiibEE câp phép | nhập thực tê nhập khâu
+INIm PB Hi nan nan nang cốc
+Ca có —— =ẽ_=_:.—__-=.=.-_—=.ằ ống
+man. ms=amăaansanaaa nnanc<aa.5ẻ<.
+NGƯỜI LẬP BÁO CÁO ĐẠI DIỆN THEO PHÁP LUẬT
+(Ký, ghi rõ họ tên) CUA DOANH NGHIỆP
+(Ký, ghi rõ họ tên, đóng đâu)
+
+=== Trang 35 ===
+, 14
+, Mẫu số 08
+CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+Độc lập —- Tự do - Hạnh phúc
+....., Ngày ...... tháng ...... HĂH......
+_PHIẾU KHAI BÁO
+Việc sử dụng sản phẩm mật mã dân sự không do doanh nghiệp
+được cấp phép kinh doanh sản phẩm, dịch vụ mật mã dân sự cung cấp
+Kính gửi: Ban Cơ yếu Chính phủ.
+
+Tên tổ chức/cá nhân: .............................----ccse1..1..00 010.000.000. ..le
+
+IU§ ¡0/3/06 6090 200078787 7... ...
+
+Địa chỉ trụ sở/chỗ ở: ......................-..--:ccccshenehehhrrrrrdrdrdrrrrrrrrrrrrrdee
+
+Điện thoại: .............................-..- ETAlÏL ............àccceeererirrrtrrrrrrrrrrrrrrrre
+
+Họ và tên người đại diện theo pháp luật của tô chức: ...................-.-------------
+
+Số CCCD/Số định danh cá nhân /Hộ chiêu:.................--------------++++++++trerere>+
+cấp ngày................... BH cttihthhhdrdrdtrrrrririrdrrdrrrrrrrrrtrrire
+Hiện nay, tôi/chúng tôi đang sử dụng sản phâm mật mã dân sự không do doanh
+nghiệp được cấp phép kinh doanh sản phâm, dịch vụ mật mã dân sự cung câp sau:
+Nguôn % Tiêu h ñ "
+TT Tên sản | gốc sản vang Nước ĐH Số | chuẩn, Duy kia The hi Quy meni
+Ä Ä art | „ ⁄j| sản - „` | đích sử |điểm sử|sử dụng|sử dụng
+phâm | _ phâm sản xuât `“, |lượng| đặc tính
+1 numbe xuât kỹ thuật dụng | dụng (@2) (3)
+FT—T——__-k-}}.
+[21 | — |} TT TT | |} |} | }} |} —
+IERIEBUOE PUEGI NHAN Ban Ea  É:NH NHI im sms
+
+Đánh giá an toàn thông tin (nếu có): Mức độ an toàn, biện pháp bảo đảm an
+toàn thông tin. -
+
+Tôi/chúng tôi xin chịu trách nhiệm trước pháp luật về sự chính xác của các
+thông tin đã cung cấp và cam kết sử dụng sản phâm mật mã theo đúng quy định
+pháp luật về mật mã dân sự và an ninh mạng; không sử dụng vào mục đích vi
+phạm pháp luật./.
+
+tài liệu gửi kèm theo: (1) Tài liệu kỹ thuật sản phẩm, (2) Sơ đồ hệ thống sử dụng; (3)
+Giải trình nguồn gốc đổi với sản phẩm là mã nguôn mở hoặc tự phái triên)
+
+ĐẠI DIỆN TỎ CHỨC/CÁ NHÂN
+(Ký, ghi rõ họ tên, đóng dâu (nêu có))
+
+1. Nguồn gốc sản phẩm: Tự nghiên cứu, phát triển/Sử dụng mã nguồn mở/Nhận/Chuyền
+giao từ tổ chức, cá nhân nước ngoài/Hình thức khác. „
+
+2. Phạm vi sử dụng: Nội bộ/Kết nôi bên ngoài/Cung câp dịch vụ.
+
+3. Quy mô sử dụng: Người sử dụng/Hệ thông/Ứng dụng triên khai.
+

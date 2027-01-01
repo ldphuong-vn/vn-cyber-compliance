@@ -1,6 +1,6 @@
 # Kiểm tra, đánh giá an ninh mạng định kỳ
 
-> **Căn cứ:** Luật 116/2025/QH15 Đ7.3, Đ7.5, Đ10.1.c, Đ10.2.e, Đ11.1.b, Đ12, Đ29.1; NĐ 331/2026/NĐ-CP Đ26, Đ27, Đ28.3, Đ28.5, Đ31.2.c, Đ32.5, Đ33.3, Đ34.1.đ, Đ36.8; NĐ 333/2026/NĐ-CP Đ8; NĐ 330/2026/NĐ-CP Đ23.2.a, Đ27.1, Đ35.4.a; TCVN 14423:2026 mục 3.1/4.1/5.1/6.1/7.1, 3.7–7.7, 3.8–7.8, 5.16, 6.17, 7.17, 5.18, 6.18, 7.18 · **Đối chiếu văn bản gốc:** 24/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** Luật 116/2025/QH15 Đ7.3, Đ7.5, Đ10.1.c, Đ10.2.e, Đ11.1.b, Đ12, Đ29.1; NĐ 331/2026/NĐ-CP Đ26, Đ27, Đ28.3, Đ28.5, Đ31.2.c, Đ32.5, Đ33.3, Đ34.1.đ, Đ36.8; NĐ 333/2026/NĐ-CP Đ8; NĐ 330/2026/NĐ-CP Đ23.2.a, Đ27.1, Đ35.4.a; TCVN 14423:2026 mục 3.1/4.1/5.1/6.1/7.1, 3.7–7.7, 3.8–7.8, 5.16, 6.17, 7.17, 5.18, 6.18, 7.18 · **Đối chiếu văn bản gốc:** 24/09/2026; NĐ 332 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 > Phần diễn giải TCVN 14423:2026 trong tài liệu này là **tóm lược để tra cứu; khi lập hồ sơ phải đối chiếu bản chính thức TCVN 14423:2026 (mua tại VSQI).**
 
@@ -99,7 +99,7 @@ flowchart TD
 ```
 
 Lưu ý khi thuê ngoài:
-- Doanh nghiệp cung cấp dịch vụ kiểm tra, đánh giá ANM phải **có giấy phép kinh doanh sản phẩm, dịch vụ ANM** (Luật 116 Đ28.2.a, Đ29.1); kinh doanh không giấy phép bị phạt 150–200 tr với tổ chức (NĐ 330 Đ35.4.a). Giấy phép cấp theo Luật 86/2015 còn giá trị đến hết hạn (Luật 116 Đ45.2). Quy định cấp phép mới: NĐ 332/2026 **[CẦN ĐỐI CHIẾU]**.
+- Doanh nghiệp cung cấp dịch vụ kiểm tra, đánh giá ANM phải **có giấy phép kinh doanh sản phẩm, dịch vụ ANM** (Luật 116 Đ28.2.a, Đ29.1); kinh doanh không giấy phép bị phạt 150–200 tr với tổ chức (NĐ 330 Đ35.4.a). Giấy phép cấp theo Luật 86/2015 còn giá trị đến hết hạn (Luật 116 Đ45.2). Quy định cấp phép mới — **NĐ 332/2026** (hiệu lực 19/8/2026): giấy phép do Bộ Công an cấp, thời hạn 10 năm (Đ5.2, Đ9.5); nhà cung cấp dịch vụ kiểm tra, tư vấn ANM phải có ít nhất **05** nhân sự kỹ thuật, dịch vụ giám sát ANM ít nhất **12** người có trình độ đại học hoặc chứng chỉ ANM; người đại diện theo pháp luật có quốc tịch Việt Nam (Đ8.1–8.2). Hợp đồng ký trước 19/8/2026 được tiếp tục thực hiện (Đ21.1). Khi chọn nhà cung cấp, đối chiếu **loại hình dịch vụ ghi trên giấy phép** với phạm vi thuê.
 - Đơn vị chuyên trách ANM phối hợp đơn vị vận hành dò quét, kiểm thử xâm nhập (NĐ 331 Đ32.5) — dù thuê ngoài vẫn cần đầu mối nội bộ.
 - Hợp đồng: phạm vi, hình thức (hộp đen/xám/trắng), bảo mật kết quả, xử lý dữ liệu thu được, xóa dữ liệu sau hợp đồng — xem [`../04-chinh-sach-quy-trinh/quy-trinh-quan-ly-nha-cung-cap.md`](../04-chinh-sach-quy-trinh/quy-trinh-quan-ly-nha-cung-cap.md).
 

@@ -1,6 +1,6 @@
 # Nghĩa vụ theo Nghị định 333/2026/NĐ-CP
 
-> **Căn cứ:** NĐ 333/2026/NĐ-CP Đ1–Đ31 (chi tiết Luật 116/2025/QH15 Đ5.1, Đ25.2–25.4, Đ34.5, Đ41.5); đối chiếu mức phạt tại NĐ 330/2026/NĐ-CP Đ7, Đ12, Đ21, Đ23, Đ26, Đ29, Đ30, Đ32, Đ33, Đ34 · **Đối chiếu văn bản gốc:** 24/09/2026 · **Trạng thái:** Bản khung v0.1
+> **Căn cứ:** NĐ 333/2026/NĐ-CP Đ1–Đ31 (chi tiết Luật 116/2025/QH15 Đ5.1, Đ25.2–25.4, Đ34.5, Đ41.5); đối chiếu mức phạt tại NĐ 330/2026/NĐ-CP Đ7, Đ12, Đ21, Đ23, Đ26, Đ29, Đ30, Đ32, Đ33, Đ34 · **Đối chiếu văn bản gốc:** 24/09/2026; mục 3a (NĐ 327) 01/01/2027 · **Trạng thái:** Bản khung v0.1
 
 NĐ 333 (hiệu lực 19/8/2026 — Đ30) quy định: trình tự áp dụng các biện pháp bảo vệ ANM (Chương II), **bảo đảm an ninh thông tin mạng** với doanh nghiệp cung cấp dịch vụ (Chương III), **định danh địa chỉ IP** (Chương IV) và **tập huấn chuyên sâu** về ANM (Chương V). Tài liệu này liệt kê nghĩa vụ của **tổ chức, doanh nghiệp** (không liệt kê nhiệm vụ của cơ quan nhà nước trừ khi cần để hiểu thời hạn).
 
@@ -109,6 +109,22 @@ Không thấy hành vi xử phạt riêng về tập huấn trong NĐ 330. Khung
 | 3.7 | Thời gian lưu nhật ký: 12 tháng (NĐ 333 Đ16.6.c, Đ20.3) vs 90 ngày (NĐ 330 Đ34.1.c — thông tin thiết bị, IP, thời gian đăng nhập tài khoản số) vs 01–12 tháng theo cấp (TCVN 14423:2026 mục 4.8/5.8/6.8/7.8) | Các văn bản điều chỉnh đối tượng khác nhau | Áp mức cao nhất: **≥ 12 tháng** cho log đăng nhập và log xử lý nội dung của dịch vụ cung cấp cho người dùng |
 | 3.8 | Thời hạn lưu dữ liệu người dùng sau khi kết thúc dịch vụ (Luật 116 Đ25.2.d) | Luật giao "thời gian theo quy định của pháp luật", NĐ 333 không quy định riêng | Tạm áp ≥ 24 tháng (Đ20.1) cho dữ liệu tại dòng 19. **[CẦN ĐỐI CHIẾU]** |
 
+### 3a. Nghĩa vụ bổ sung theo NĐ 327/2026/NĐ-CP (chi tiết Luật 116 Đ14; hiệu lực 19/8/2026)
+
+NĐ 327 áp dụng với **chủ quản HTTT** và **nhà cung cấp dịch vụ** (Đ2.2). "Nhà cung cấp dịch vụ" được định nghĩa rất rộng: viễn thông, lưu trữ, máy chủ, tên miền, VPN, proxy, cloud, mạng xã hội, trang thông tin điện tử, ngân hàng, trung gian thanh toán, sàn TMĐT, trò chơi, trí tuệ nhân tạo và dịch vụ khác trên không gian mạng (Đ3.1).
+
+| Nghĩa vụ | Thời hạn | Căn cứ | Ghép với |
+|---|---|---|---|
+| Định danh, xác thực người sử dụng trước và trong khi cung cấp dịch vụ; phát hiện, ngăn chặn tài khoản không chính chủ | Liên tục | NĐ 327 Đ5.1.a | NĐ 333 Đ16.2 |
+| **Báo cáo hành vi tấn công mạng** xâm phạm hoặc đe dọa xâm phạm chủ quyền, lợi ích, an ninh quốc gia, gây tổn hại nghiêm trọng TTATXH | **24 giờ** kể từ khi phát hiện | NĐ 327 Đ5.1.g | NĐ 331 Đ31.2.d ("ngay khi phát hiện" với sự cố có dấu hiệu xâm phạm ANQG) → làm theo mốc ngắn hơn |
+| Xử lý ngay theo cảnh báo, hướng dẫn của lực lượng chuyên trách | Ngay | NĐ 327 Đ5.1.e | Quy trình tiếp nhận yêu cầu |
+| Chủ động có biện pháp kỹ thuật, quản lý kiểm soát thông tin; rà soát, giám sát, kênh tiếp nhận phản ánh; phân quyền, lưu nhật ký | Liên tục | NĐ 327 Đ6.1, Đ6.2.a–d | NĐ 333 Đ16 |
+| Biện pháp bảo vệ trẻ em, người cao tuổi, người khuyết tật; cảnh báo lừa đảo | Liên tục | NĐ 327 Đ6.2.e | Điều khoản dịch vụ |
+| Khi phát hiện dấu hiệu vi phạm: hạn chế hậu quả, **bảo toàn dữ liệu điện tử**, thông báo lực lượng chuyên trách | Ngay, kịp thời | NĐ 327 Đ6.3 | Quy trình sự cố |
+| Xóa thông tin vi phạm theo yêu cầu; quá hạn thì lực lượng chuyên trách được truy cập xóa bỏ | **24 giờ** (khẩn cấp **06 giờ**) | NĐ 327 Đ7.2.h | NĐ 333 Đ16.4.b |
+
+Không thực hiện có thể bị phong tỏa, hạn chế hoạt động HTTT, thu hồi tên miền (NĐ 327 Đ7.3). Vùng chưa rõ về phạm vi chủ quản HTTT: [điểm C21](../00-tong-quan/diem-can-doi-chieu.md).
+
 ## 4. Checklist nhanh cho doanh nghiệp cung cấp dịch vụ trực tuyến
 
 - [ ] Xác định dịch vụ có thuộc "dịch vụ trên mạng viễn thông, Internet, dịch vụ gia tăng tại VN" (vùng 3.5; bảng quyết định tại [luu-tru-du-lieu-tai-viet-nam-website-saas.md](luu-tru-du-lieu-tai-viet-nam-website-saas.md) mục 3).
@@ -117,5 +133,6 @@ Không thấy hành vi xử phạt riêng về tập huấn trong NĐ 330. Khung
 - [ ] Nhật ký có đủ trường tối thiểu (tài khoản, đăng nhập/đăng xuất, IP, cổng nguồn, xử lý nội dung) và truy xuất được ≥ 12 tháng (NĐ 333 Đ16.6, Đ20.3).
 - [ ] Dữ liệu tại NĐ 333 Đ19.1 lưu tại Việt Nam (DN trong nước) — ghi rõ vị trí trong sơ đồ luồng dữ liệu.
 - [ ] Có phương án ứng cứu khẩn cấp; báo cáo ngay khi có sự cố (Luật 116 Đ41.2–41.3).
+- [ ] Quy trình sự cố có nhánh báo cáo 24 giờ với tấn công mạng đe dọa ANQG, TTATXH; có kênh nhận phản ánh vi phạm của người dùng (NĐ 327 Đ5.1.g, Đ6.2.b).
 - [ ] Đối chiếu với nghĩa vụ DLCN (thông tin tài khoản số là DLCN cơ bản — NĐ 356 Đ3.10; IP, log gắn với một người cụ thể có thể là DLCN theo Đ3.11; lịch sử giao dịch tài khoản ngân hàng, dữ liệu theo dõi hành vi sử dụng dịch vụ là DLCN nhạy cảm — NĐ 356 Đ4.1.k, Đ4.1.l): [dlcn-giao-thoa-anm.md](dlcn-giao-thoa-anm.md).
 - [ ] Lưu bằng chứng theo [../06-kiem-tra-bao-cao/ho-so-luu-tru-bang-chung.md](../06-kiem-tra-bao-cao/ho-so-luu-tru-bang-chung.md).
